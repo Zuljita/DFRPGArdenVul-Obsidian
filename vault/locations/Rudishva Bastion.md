@@ -24,6 +24,7 @@ Includes the Chamber of the Tablet of the Beacon.
 - The yellow identity plaque can be used to activate the complex's teleporter panels.
 - This area is a fragment of the crashed *Beacon*, containing quarters for the Captain, the First Officer, and the Security Officer (Akla-Chah).
 - Contains a library with Rudishva Glyphik scrolls and a translation work in progress for approximately 250 glyphs.
+- **Upper Bastion & Weapons Module:** A huge multi-level chamber with force bridges leading to three pillar platforms (each with a small square plaque), high platforms with flashing lights, and northern double stone doors was identified by [[npcs/Akla-Chah.md|Akla-Chah]] (Discord `#town-rolls`, Dec 7, 2026) as the **Upper Bastion**, which Captain Leil-Jor had the security officers design to protect access to the **Weapons Module**. Akla-Chah advises against visiting the Weapons Module because the [[npcs/Weapons Module AI.md|Weapons Module AI]] running it has gone insane. (The [[npcs/Computer of the Beacon.md|Computer of the Beacon]] had no information on the Upper Bastion.)
 
 ## Maps
 - ![[attachments/discord/screenshots/1502514827984240700-image.png]] — A dungeon map of Rudishva Bastion and the Chamber of the Tablet of the Beacon.
