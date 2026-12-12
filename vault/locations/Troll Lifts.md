@@ -40,3 +40,6 @@ TBD
 - The Upper Lift Station is located at the top of the lifts.
 - The cross-chasm ferry travels to a garden island floating in the center of the Chasm.
 - A Pathfinder check regarding the "right" way to the troll lifts yielded no sensed path.
+- A senior operator at the far west control station was observed carrying a gold baton of office.
+- A route to the Troll Lifts and Arena exists through the acid pool room and tunnels.
+- [[locations/Halls of the Troll Thegn.md|Halls of the Troll Thegn]] is connected via lift.

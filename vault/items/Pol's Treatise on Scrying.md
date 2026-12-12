@@ -10,6 +10,7 @@ tags:
   - book
   - media/book
 aliases:
+  - Pol's Book of Scrying
   - The Cursed Scrying Book
 ---
 
@@ -29,3 +30,4 @@ As of [[notes/Discord Summary 2026-W02.md|Discord Summary 2026-W02]], it was kep
 ## Content
 > Pages that showed interesting scenes from within Arden Vul. Sarcophagi, a puppet theater (?), piles of treasure, some large human in red robes on a red couch surrounded by sickly-looking guys, and a room with  beds and treasure and demon statue and some humans walking about.
 - Looking at a blank page results in the loss of eyes. ([[notes/Discord Summary 2026-W02.md|Discord Summary 2026-W02]])
+- The book is connected to the Eyes of Pol, which were found in a bowl of liquid metal. ([[sessions/Session 69 - Clearing the Path to the Forum.md|Session 69]])

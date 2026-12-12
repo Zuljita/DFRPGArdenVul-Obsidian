@@ -33,3 +33,5 @@ TBD
 - [[Crallicarus]] organizes dramatic readings here.
 - Located near the tomb of [[Marius Tricotor]]
 - [[Marius Tricotor]] defeated the heqeti (hoppers) in 1051 AEP.
+- Located near the home of the varumani hermit [[npcs/Gog.md|Gog]].
+- Connected to the [[locations/Inn of the Lost.md|Inn of the Lost]] via a passage.

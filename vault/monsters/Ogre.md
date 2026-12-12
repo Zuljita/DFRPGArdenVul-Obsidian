@@ -26,3 +26,5 @@ Often found in lairs with treasure, sometimes accompanied by other monstrous hum
 - An ogre boatman offers passage underneath the Halls.
 
 ## Sessions
+- [[sessions/Session 15 - The Great Cavern Re-Revisited.md|Session 15 - The Great Cavern Re-Revisited]]
+- [[sessions/Session 55 - Varboka the Varumani Thegn.md|Session 55 - Varboka the Varumani Thegn]]

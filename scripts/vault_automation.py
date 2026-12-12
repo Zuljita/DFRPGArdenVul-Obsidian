@@ -2429,6 +2429,14 @@ def _parse_llm_json(content: str) -> dict:
         except json.JSONDecodeError as exc:
             last_err = exc
             continue
+    # Models sometimes copy LaTeX from sources into strings ("$\dots$"); a
+    # backslash JSON doesn't allow is meant literally, so double it and retry.
+    for cand in candidates:
+        try:
+            return json.loads(re.sub(r'\\(?![\\"/bfnrtu])', r"\\\\", cand))
+        except json.JSONDecodeError as exc:
+            last_err = exc
+            continue
     if YAML_AVAILABLE:
         for cand in candidates:
             try:
@@ -4515,7 +4523,10 @@ def cmd_apply_verified_new_entities(args: argparse.Namespace) -> int:
 
 # ---- vault walk cursor (rotates through every article over time) ----
 
-VAULT_WALK_CURSOR_PATH = AUTOMATION_DIR / "vault_walk_cursor.json"
+def vault_walk_cursor_path() -> Path:
+    return AUTOMATION_DIR / "vault_walk_cursor.json"
+
+
 VAULT_WALK_DIRS = ("npcs", "pcs", "locations", "factions", "items", "monsters", "spells")
 
 
@@ -4534,18 +4545,20 @@ def vault_walk_eligible_articles() -> list[str]:
 
 
 def vault_walk_load_cursor() -> dict:
-    if not VAULT_WALK_CURSOR_PATH.exists():
+    cursor_path = vault_walk_cursor_path()
+    if not cursor_path.exists():
         return {"last_path": "", "wraps": 0, "started_at": datetime.now(timezone.utc).isoformat()}
     try:
-        return json.loads(VAULT_WALK_CURSOR_PATH.read_text(encoding="utf-8"))
+        return json.loads(cursor_path.read_text(encoding="utf-8"))
     except Exception:
         return {"last_path": "", "wraps": 0, "started_at": datetime.now(timezone.utc).isoformat()}
 
 
 def vault_walk_save_cursor(cursor: dict) -> None:
-    VAULT_WALK_CURSOR_PATH.parent.mkdir(parents=True, exist_ok=True)
+    cursor_path = vault_walk_cursor_path()
+    cursor_path.parent.mkdir(parents=True, exist_ok=True)
     cursor["updated_at"] = datetime.now(timezone.utc).isoformat()
-    write_json(VAULT_WALK_CURSOR_PATH, cursor)
+    write_json(cursor_path, cursor)
 
 
 def vault_walk_next(n: int, save: bool = True) -> list[str]:
@@ -4608,13 +4621,13 @@ METADATA_IDENTITY_TAGS = {"identity/uncertain", "identity/possible-alias", "iden
 
 def metadata_edit_proposer_prompt(item: ArticleQueueItem, article_text: str, source_chunks: list[dict]) -> str:
     evidence = "\n\n---\n\n".join(
-        f"[{chunk.get('path','?')} §{chunk.get('section','?')}]\n{(chunk.get('text') or '')[:1400]}"
+        f"[{chunk.get('path','?')} §{chunk.get('section','?')}]\n{(chunk.get('text') or '')[:2500]}"
         for chunk in source_chunks
     )
     return (
         "You maintain retrieval metadata for one canonical Obsidian page in an Arden Vul campaign vault.\n\n"
         f"PAGE: {item.path}\nTITLE: {item.title}\nKIND: {item.kind}\n\n"
-        f"CURRENT PAGE:\n---\n{article_text[:4000]}\n---\n\n"
+        f"CURRENT PAGE:\n---\n{article_text}\n---\n\n"
         f"CITABLE VAULT EVIDENCE:\n{evidence}\n\n"
         "Propose only small metadata additions that make related campaign evidence easier to retrieve. "
         "Every proposal must be supported by the current page or cited vault evidence. Tags and relationships are "
@@ -4720,7 +4733,7 @@ def build_metadata_edit_proposals(
                 continue
             sources = []
             for src in raw.get("sources") or []:
-                if isinstance(src, dict) and is_citable_article_source(str(src.get("path", ""))):
+                if isinstance(src, dict) and is_citable_article_source(str(src.get("path", "")), allow_derived=True):
                     sources.append({
                         "path": str(src.get("path", "")),
                         "section": str(src.get("section", "")),
@@ -4925,11 +4938,12 @@ def article_edit_proposer_prompt(
     article_title: str,
     article_kind: str,
 ) -> str:
-    article_excerpt = article_text[:2000]
+    article_excerpt = article_text
     blocks = []
     for c in source_chunks:
+        max_chars = int(c.get("max_chars") or 2500)
         blocks.append(
-            f"[{c.get('path','?')} §{c.get('section','?')} kind={c.get('kind','?')}]\n{(c.get('text') or '')[:900]}"
+            f"[{c.get('path','?')} §{c.get('section','?')} kind={c.get('kind','?')}]\n{(c.get('text') or '')[:max_chars]}"
         )
     sources_text = "\n\n---\n\n".join(blocks)
     hint_blocks = []
@@ -5054,6 +5068,21 @@ def _wikilink_targets(text: str) -> list[str]:
 
 def _assemble_polished_article(original: str, rewritten_prose: str) -> tuple[str | None, str | None]:
     """Validate LLM output and reinsert preserved sections at their original positions."""
+    original_sections = _split_article_sections(original)
+    rewritten_sections = _split_article_sections(rewritten_prose)
+    # Programmatically preserve the exact original YAML frontmatter and H1 header block
+    # whenever the LLM altered or omitted them in the pre-H2 preamble.
+    if (
+        _frontmatter_block(rewritten_prose) != _frontmatter_block(original)
+        or _h1_heading(rewritten_prose) != _h1_heading(original)
+    ):
+        if original_sections and original_sections[0][0] == "":
+            if rewritten_sections and rewritten_sections[0][0] == "":
+                rewritten_sections[0] = ("", original_sections[0][1])
+            else:
+                rewritten_sections.insert(0, ("", original_sections[0][1]))
+            rewritten_prose = "".join(content for _, content in rewritten_sections)
+
     if _frontmatter_block(rewritten_prose) != _frontmatter_block(original):
         return None, "frontmatter changed or was omitted"
     if _h1_heading(rewritten_prose) != _h1_heading(original):
@@ -5066,8 +5095,6 @@ def _assemble_polished_article(original: str, rewritten_prose: str) -> tuple[str
         if parsed is not None and not isinstance(parsed, dict):
             return None, "frontmatter must parse as a mapping"
 
-    original_sections = _split_article_sections(original)
-    rewritten_sections = _split_article_sections(rewritten_prose)
     original_prose_headings = [
         heading for heading, _ in original_sections
         if not any(heading.startswith(prefix) for prefix in _POLISH_PRESERVED_HEADINGS)
@@ -5361,7 +5388,7 @@ def media_article_edit_proposer_prompt(
     return (
         "You maintain one library/media page in an Obsidian campaign vault.\n\n"
         f"PAGE: {article_path}\nTITLE: {article_title}\n\n"
-        f"CURRENT PAGE:\n---\n{article_text[:2200]}\n---\n\n"
+        f"CURRENT PAGE:\n---\n{article_text}\n---\n\n"
         "CITABLE CURATED EVIDENCE:\n"
         f"{evidence}\n\n"
         "PRIVATE AUTOMATION HINTS (local raw Discord; never cite these and never publish a fact supported only here):\n"
@@ -5413,12 +5440,15 @@ def gather_article_research_chunks(
     top_k_per_query: int = 5,
     max_chunks: int = 12,
     sessions_only: bool = False,
+    primary_only: bool = True,
 ) -> list[dict]:
     """Collect candidate research chunks from vault-rag for an article.
     Reorders results so chunks that literally mention the article title come first,
     since multi-topic chunks often bury the most relevant evidence below pure name-similarity.
     When sessions_only=True, Discord summary chunks are skipped and only vault/sessions/ chunks
-    are returned — use this for session-first enrichment to avoid Discord contamination."""
+    are returned — use this for session-first enrichment to avoid Discord contamination.
+    When primary_only=True (default), only Tier 1 canonical primary sources are returned so
+    derived entity pages cannot circularly cite each other."""
     seen: set[tuple] = set()
     if sessions_only:
         chunks = []
@@ -5426,15 +5456,19 @@ def gather_article_research_chunks(
         chunks = curated_summary_literal_hits(item)
     for hit in chunks:
         seen.add((hit.get("path"), hit.get("section")))
+    search_k = max(top_k_per_query * 5, 15) if primary_only else max(top_k_per_query * 3, 9)
     for q in list(item.queries)[:6]:
         try:
-            hits = vault_rag_search(q, top_k=max(top_k_per_query * 3, 9))
+            hits = vault_rag_search(q, top_k=search_k)
         except Exception:
             continue
         for h in hits:
-            if h.get("path") == item.path:
+            h_path = str(h.get("path") or "")
+            if h_path == item.path:
                 continue
-            if sessions_only and not (h.get("path") or "").startswith("vault/sessions/"):
+            if sessions_only and not h_path.startswith("vault/sessions/"):
+                continue
+            if primary_only and not is_primary_citable_source(h_path):
                 continue
             key = (h.get("path"), h.get("section"))
             if key in seen:
@@ -5555,7 +5589,34 @@ def gather_private_discord_hints(item: ArticleQueueItem, max_hits: int = 6) -> l
     return hints
 
 
-def is_citable_article_source(path: str) -> bool:
+PRIMARY_CITABLE_VAULT_PREFIXES = (
+    "vault/sessions/",
+    "vault/notes/",
+    "vault/lore/",
+)
+
+
+def is_primary_citable_source(path: str) -> bool:
+    """Return True only for Tier 1 canonical primary sources (Hierarchy of Truth).
+    Derived entity pages (npcs, items, locations, factions, library stubs, etc.)
+    must not be cited circularly as primary evidence for other entity pages."""
+    if path == "data/automation/sources/group_spreadsheet_snapshot.md":
+        return (ROOT / path).exists()
+    if not path.startswith("vault/"):
+        return False
+    full_path = ROOT / path
+    if not (full_path.exists() and full_path.is_relative_to(VAULT)):
+        return False
+    if path.startswith(PRIMARY_CITABLE_VAULT_PREFIXES):
+        return True
+    if path.startswith("vault/pcs/") and "changelog" in path.lower():
+        return True
+    return False
+
+
+def is_citable_article_source(path: str, allow_derived: bool = False) -> bool:
+    if not allow_derived:
+        return is_primary_citable_source(path)
     if path.startswith("vault/"):
         full_path = ROOT / path
         return full_path.exists() and full_path.is_relative_to(VAULT)
@@ -5566,30 +5627,74 @@ def normalize_vault_wikilinks(text: str) -> str:
     return text.replace("[[vault/", "[[")
 
 
+def _normalize_heading_title(title: str) -> str:
+    s = re.sub(r"^#{1,6}\s+", "", title.strip())
+    s = re.sub(r"\[\[(?:[^\]|]+\|)?([^\]]+)\]\]", r"\1", s)
+    s = re.sub(r"[*`_~]", "", s)
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def _find_section_span(text: str, target_section: str) -> tuple[int, int, int] | None:
+    """Locate an H2 or H3 section matching target_section (exact or normalized).
+    Returns (heading_end_offset, section_end_offset, heading_level) or None."""
+    clean_target = re.sub(r"^#{1,6}\s+", "", target_section.strip())
+    if not clean_target:
+        return None
+    norm_target = _normalize_heading_title(clean_target)
+    headings = list(re.finditer(r"^(#{2,3})\s+(.+?)\s*$", text, flags=re.MULTILINE))
+    matched_idx: int | None = None
+    for idx, m in enumerate(headings):
+        if m.group(2).strip() == clean_target:
+            matched_idx = idx
+            break
+    if matched_idx is None and norm_target:
+        for idx, m in enumerate(headings):
+            if _normalize_heading_title(m.group(2)) == norm_target:
+                matched_idx = idx
+                break
+    if matched_idx is None:
+        return None
+    match = headings[matched_idx]
+    level = len(match.group(1))
+    rest_start = match.end()
+    section_end = len(text)
+    for next_m in headings[matched_idx + 1:]:
+        if len(next_m.group(1)) <= level:
+            section_end = next_m.start()
+            break
+    return rest_start, section_end, level
+
+
 def remove_section_todo(text: str, target_section: str) -> str:
-    pattern = re.compile(
-        rf"(^## {re.escape(target_section)}\s*$)(.*?)(?=^## |\Z)",
-        flags=re.MULTILINE | re.DOTALL,
-    )
-    match = pattern.search(text)
-    if not match:
+    span = _find_section_span(text, target_section)
+    if not span:
         return text
-    body = re.sub(r"(?m)^TODO:.*\n?", "", match.group(2))
-    return text[:match.start(2)] + body + text[match.end(2):]
+    rest_start, section_end, _ = span
+    body = re.sub(r"(?m)^TODO:.*\n?", "", text[rest_start:section_end])
+    return text[:rest_start] + body + text[section_end:]
 
 
-def expand_article_research_chunks(chunks: list[dict], queries: list[str], top_k_per_query: int, max_chunks: int = 20) -> list[dict]:
+def expand_article_research_chunks(
+    chunks: list[dict],
+    queries: list[str],
+    top_k_per_query: int,
+    max_chunks: int = 20,
+    primary_only: bool = True,
+) -> list[dict]:
     seen = {(hit.get("path"), hit.get("section"), hit.get("text")) for hit in chunks}
     expanded = list(chunks)
+    search_k = max(top_k_per_query * 5, 15) if primary_only else max(top_k_per_query * 3, 9)
     for query in queries[:3]:
         query = normalize_space(query)
         if not query:
             continue
         try:
-            hits = vault_rag_search(query, top_k=max(top_k_per_query * 3, 9))
+            hits = vault_rag_search(query, top_k=search_k)
         except Exception:
             continue
         for hit in hits:
+            if primary_only and not is_primary_citable_source(str(hit.get("path") or "")):
+                continue
             key = (hit.get("path"), hit.get("section"), hit.get("text"))
             if key in seen:
                 continue
@@ -5598,6 +5703,99 @@ def expand_article_research_chunks(chunks: list[dict], queries: list[str], top_k
             if len(expanded) >= max_chunks:
                 return expanded
     return expanded
+
+
+def resolve_session_paths(session_names: list[str]) -> list[Path]:
+    """Resolve full or partial session names/paths to existing files in vault/sessions/."""
+    sessions_dir = VAULT / "sessions"
+    if not sessions_dir.exists():
+        return []
+    resolved: list[Path] = []
+    seen: set[Path] = set()
+    for raw_name in session_names:
+        name_clean = str(raw_name or "").strip().strip("\"'")
+        if not name_clean:
+            continue
+        if name_clean.startswith("vault/"):
+            candidate = ROOT / name_clean
+            if candidate.exists() and candidate not in seen:
+                seen.add(candidate)
+                resolved.append(candidate)
+                continue
+            name_clean = Path(name_clean).stem
+        if name_clean.endswith(".md"):
+            name_clean = name_clean[:-3]
+        exact = sessions_dir / f"{name_clean}.md"
+        if exact.exists():
+            if exact not in seen:
+                seen.add(exact)
+                resolved.append(exact)
+            continue
+        matches = sorted(
+            p for p in sessions_dir.glob("*.md")
+            if name_clean.lower() in p.stem.lower()
+        )
+        if matches and matches[0] not in seen:
+            seen.add(matches[0])
+            resolved.append(matches[0])
+    return resolved
+
+
+def extract_appears_in_sessions(article_text: str) -> list[str]:
+    """Extract session names from YAML frontmatter `appears_in:`."""
+    fm_match = re.match(r"^---\n(.*?)\n---\n", article_text, re.DOTALL)
+    if not fm_match:
+        return []
+    fm = fm_match.group(1)
+    block = re.search(r"^appears_in:\s*\n((?:[ \t]*-[ \t]*.+\n)+)", fm, re.MULTILINE)
+    if not block:
+        return []
+    out: list[str] = []
+    for line in block.group(1).splitlines():
+        val = re.sub(r"^[ \t]*-[ \t]*", "", line).strip().strip("\"'")
+        if val:
+            out.append(val)
+    return out
+
+
+def load_inline_session_chunks(
+    item: ArticleQueueItem,
+    session_names: list[str],
+    existing_chunks: list[dict],
+    max_sessions: int = 2,
+) -> list[dict]:
+    """Load full session recap markdown inline for Round 2 when requested via
+    context_sessions or uncited appears_in frontmatter."""
+    seen_full_paths = {
+        str(c.get("path") or "")
+        for c in existing_chunks
+        if c.get("match_type") == "inline-full-session"
+    }
+    out = list(existing_chunks)
+    added = 0
+    for session_path in resolve_session_paths(session_names):
+        rel = session_path.relative_to(ROOT).as_posix()
+        if rel in seen_full_paths:
+            continue
+        raw_text = read_text(session_path)
+        body = re.sub(r"\A---\n.*?\n---\n*", "", raw_text, flags=re.DOTALL).strip()
+        if not body:
+            continue
+        out.append({
+            "path": rel,
+            "section": "Full Recap",
+            "kind": "session",
+            "title": session_path.stem,
+            "distance": -0.5,
+            "match_type": "inline-full-session",
+            "text": body,
+            "max_chars": 25000,
+        })
+        seen_full_paths.add(rel)
+        added += 1
+        if added >= max_sessions:
+            break
+    return out
 
 
 def build_article_edit_proposals(
@@ -5658,27 +5856,43 @@ def build_article_edit_proposals(
             response = llm_chat_json(prompt, timeout=120)
         except Exception:
             continue
-        research_queries = response.get("research_queries") or []
-        if isinstance(research_queries, list) and research_queries:
+        raw_proposals = list(response.get("proposals") or [])
+        research_queries = [str(q) for q in (response.get("research_queries") or []) if q]
+        context_sessions = [str(s) for s in (response.get("context_sessions") or []) if s]
+        # If Round 1 produced no proposals and the article lists appears_in sessions
+        # whose full recaps haven't been loaded, pull up to 2 of them inline for Round 2.
+        if not raw_proposals and not context_sessions:
+            context_sessions = extract_appears_in_sessions(article_text)[:2]
+
+        expanded_chunks = list(chunks)
+        if research_queries:
             expanded_chunks = expand_article_research_chunks(
-                chunks,
-                [str(query) for query in research_queries],
+                expanded_chunks,
+                research_queries,
                 top_k_per_query=top_k_per_query,
             )
-            if len(expanded_chunks) > len(chunks):
-                try:
-                    response = llm_chat_json(
-                        article_edit_proposer_prompt(article_text, expanded_chunks, private_hints, item.path, item.title, item.kind),
-                        timeout=120,
-                    )
-                except Exception:
-                    continue
-        # If LLM flagged specific sessions needed and produced no proposals, write context_needed marker.
-        context_sessions = [str(s) for s in (response.get("context_sessions") or []) if s]
-        raw_proposals = response.get("proposals") or []
-        if context_sessions and not raw_proposals:
-            _write_context_needed(path, context_sessions)
-        for raw in raw_proposals[:max_additions_per_article]:
+        if context_sessions:
+            expanded_chunks = load_inline_session_chunks(
+                item,
+                context_sessions,
+                expanded_chunks,
+                max_sessions=2,
+            )
+        if len(expanded_chunks) > len(chunks):
+            try:
+                round2_response = llm_chat_json(
+                    article_edit_proposer_prompt(article_text, expanded_chunks, private_hints, item.path, item.title, item.kind),
+                    timeout=150,
+                )
+                for p2 in (round2_response.get("proposals") or []):
+                    raw_proposals.append(p2)
+            except Exception:
+                pass
+        seen_article_pids: set[str] = set()
+        article_added = 0
+        for raw in raw_proposals:
+            if article_added >= max_additions_per_article:
+                break
             if not isinstance(raw, dict):
                 continue
             addition_type = str(raw.get("addition_type", "")).strip()
@@ -5700,6 +5914,10 @@ def build_article_edit_proposals(
             proposal_id = hashlib.sha1(
                 f"{item.path}|{addition_type}|{target_section}|{proposed_text}".encode("utf-8")
             ).hexdigest()[:12]
+            if proposal_id in seen_article_pids:
+                continue
+            seen_article_pids.add(proposal_id)
+            article_added += 1
             proposals.append(ArticleEditProposal(
                 article_path=item.path,
                 article_title=item.title,
@@ -5783,11 +6001,11 @@ def research_agent_round_prompt(
     max_rounds: int,
     max_additions: int,
 ) -> str:
-    article_excerpt = article_text[:2500]
+    article_excerpt = article_text
     evidence_blocks = []
     for c in chunks:
         evidence_blocks.append(
-            f"[{c.get('path','?')} §{c.get('section','?')} kind={c.get('kind','?')}]\n{(c.get('text') or '')[:1600]}"
+            f"[{c.get('path','?')} §{c.get('section','?')} kind={c.get('kind','?')}]\n{(c.get('text') or '')[:2500]}"
         )
     evidence_text = "\n\n---\n\n".join(evidence_blocks) or "(none yet)"
     hint_blocks = []
@@ -6172,16 +6390,13 @@ def apply_article_edit_to_text(text: str, edit: dict) -> tuple[str, bool, str]:
                 if shorter and len(inter) / len(shorter) >= 0.80:
                     return text, False, "near-duplicate content already present"
     if addition_type == "append_bullet_to_section":
-        pat = re.compile(rf"^## {re.escape(target_section)}\s*$", re.MULTILINE)
-        m = pat.search(text)
-        if not m:
+        span = _find_section_span(text, target_section)
+        if not span:
             return text, False, f"section '{target_section}' not found"
-        rest_start = m.end()
-        next_h2 = re.search(r"^## ", text[rest_start:], re.MULTILINE)
-        if next_h2:
-            insert_at = rest_start + next_h2.start()
-            before = text[:insert_at].rstrip()
-            after = text[insert_at:]
+        rest_start, section_end, _ = span
+        if section_end < len(text):
+            before = text[:section_end].rstrip()
+            after = text[section_end:]
             new = before + "\n" + proposed_text + "\n\n" + after
         else:
             new = text.rstrip() + "\n" + proposed_text + "\n"
@@ -7217,9 +7432,80 @@ def cmd_audit_content_claims(args: argparse.Namespace) -> int:
     return 0
 
 
-def build_newest_article_paths(limit: int) -> list[Path]:
+def walk_rotation_path() -> Path:
+    return AUTOMATION_DIR / "walk_rotation.json"
+
+
+def load_walk_rotation() -> dict:
+    path = walk_rotation_path()
+    if not path.exists():
+        return {"paths": {}}
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {"paths": {}}
+    if not isinstance(payload, dict) or not isinstance(payload.get("paths"), dict):
+        return {"paths": {}}
+    return payload
+
+
+def is_walk_path_on_cooldown(
+    rel_path: str,
+    rotation_paths: dict,
+    cooldown_hours: float,
+    now: datetime,
+) -> bool:
+    if cooldown_hours <= 0:
+        return False
+    prior = rotation_paths.get(rel_path, {})
+    attempted_at = parse_datetime(str(prior.get("attempted_at", "")))
+    if not attempted_at:
+        return False
+    elapsed_hours = (now - attempted_at.astimezone(timezone.utc)).total_seconds() / 3600.0
+    return elapsed_hours < cooldown_hours
+
+
+def update_walk_rotation(
+    attempted_paths: list[str],
+    applied_by_path: dict[str, int],
+    proposed_by_path: dict[str, int] | None = None,
+    attempted_at: datetime | None = None,
+) -> None:
+    attempted_at = attempted_at or datetime.now(timezone.utc)
+    payload = load_walk_rotation()
+    paths = payload.setdefault("paths", {})
+    proposed_by_path = proposed_by_path or {}
+    for rel_path in attempted_paths:
+        if not rel_path:
+            continue
+        applied = applied_by_path.get(rel_path, 0)
+        proposed = proposed_by_path.get(rel_path, 0)
+        if applied > 0:
+            status = "applied"
+        elif proposed > 0:
+            status = "proposed_only"
+        else:
+            status = "no_proposals"
+        paths[rel_path] = {
+            "attempted_at": attempted_at.isoformat(),
+            "status": status,
+            "applied": applied,
+            "proposed": proposed,
+        }
+    payload["updated_at"] = attempted_at.isoformat()
+    write_json(walk_rotation_path(), payload)
+
+
+def build_newest_article_paths(
+    limit: int,
+    cooldown_hours: float = 0.0,
+    now: datetime | None = None,
+) -> list[Path]:
     """Return the most recently modified entity vault pages by filesystem mtime.
-    Used by --newest-first mode to focus on recently created/updated content."""
+    Used by --newest-first mode to focus on recently created/updated content.
+    When cooldown_hours > 0, skips pages recently inspected by vault-walk-step."""
+    now = now or datetime.now(timezone.utc)
+    rotation_paths = load_walk_rotation().get("paths", {}) if cooldown_hours > 0 else {}
     entity_dirs_to_scan = ["npcs", "locations", "factions", "items", "monsters", "concepts", "spells"]
     paths: list[tuple[float, Path]] = []
     for folder in entity_dirs_to_scan:
@@ -7228,11 +7514,83 @@ def build_newest_article_paths(limit: int) -> list[Path]:
             continue
         for p in d.glob("*.md"):
             try:
+                rel = p.relative_to(ROOT).as_posix()
+                if cooldown_hours > 0 and is_walk_path_on_cooldown(rel, rotation_paths, cooldown_hours, now):
+                    continue
                 paths.append((p.stat().st_mtime, p))
             except OSError:
                 continue
     paths.sort(reverse=True)
     return [p for _, p in paths[:limit]]
+
+
+def select_walk_step_articles(
+    limit: int,
+    newest_first: bool,
+    cooldown_hours: float = 72.0,
+    now: datetime | None = None,
+) -> tuple[list[Path], dict]:
+    """Select up to `limit` articles combining cooldown-filtered queue/newest items
+    with round-robin cursor advancement so the walk never loops on the same files."""
+    now = now or datetime.now(timezone.utc)
+    rotation_paths = load_walk_rotation().get("paths", {})
+    selected_rels: list[str] = []
+    seen_rels: set[str] = set()
+    deferred_cooldown = 0
+    cursor_slots = max(1, limit // 3) if limit >= 3 else 0
+    primary_slots = max(1, limit - cursor_slots)
+
+    if newest_first:
+        all_newest = build_newest_article_paths(limit=1000, cooldown_hours=0.0, now=now)
+        for p in all_newest:
+            rel = p.relative_to(ROOT).as_posix()
+            if is_walk_path_on_cooldown(rel, rotation_paths, cooldown_hours, now):
+                deferred_cooldown += 1
+                continue
+            if rel not in seen_rels:
+                seen_rels.add(rel)
+                selected_rels.append(rel)
+                if len(selected_rels) >= primary_slots:
+                    break
+    else:
+        queue = build_article_queue(limit=1000)
+        for item in queue:
+            rel = item.path
+            # Allow newest-source mentions a shorter 6h cooldown; otherwise use cooldown_hours
+            has_newest_mention = any("named in newest source" in r for r in item.reasons)
+            effective_cd = min(6.0, cooldown_hours) if has_newest_mention else cooldown_hours
+            if is_walk_path_on_cooldown(rel, rotation_paths, effective_cd, now):
+                deferred_cooldown += 1
+                continue
+            if rel not in seen_rels:
+                seen_rels.add(rel)
+                selected_rels.append(rel)
+                if len(selected_rels) >= primary_slots:
+                    break
+
+    # Fill remaining slots (up to `limit`) by advancing the round-robin vault walk cursor
+    remaining = limit - len(selected_rels)
+    cursor_added = 0
+    if remaining > 0:
+        cursor_candidates = vault_walk_next(max(remaining * 3, 6), save=True)
+        for rel in cursor_candidates:
+            if rel in seen_rels:
+                continue
+            if is_walk_path_on_cooldown(rel, rotation_paths, cooldown_hours, now):
+                continue
+            if (ROOT / rel).exists():
+                seen_rels.add(rel)
+                selected_rels.append(rel)
+                cursor_added += 1
+                if len(selected_rels) >= limit:
+                    break
+
+    return [ROOT / rel for rel in selected_rels], {
+        "primary_selected": len(selected_rels) - cursor_added,
+        "cursor_selected": cursor_added,
+        "cooldown_deferred": deferred_cooldown,
+        "cooldown_hours": cooldown_hours,
+    }
 
 
 def cmd_vault_walk_step(args: argparse.Namespace) -> int:
@@ -7244,41 +7602,61 @@ def cmd_vault_walk_step(args: argparse.Namespace) -> int:
     newest_first: bool = getattr(args, "newest_first", False)
     sessions_only: bool = getattr(args, "sessions_only", False)
     limit: int = args.limit
+    sources = load_local_sources()
+    cooldown_hours = float(sources.get("walk_cooldown_hours", 72.0) or 72.0)
 
-    # --- Propose ---
-    if newest_first:
-        article_paths = build_newest_article_paths(limit)
-        print(f"Vault walk step: newest-first mode, {len(article_paths)} articles", file=sys.stderr)
-    else:
-        article_paths = None
-        print(f"Vault walk step: score-queue mode, limit={limit}", file=sys.stderr)
+    # --- Select & Propose ---
+    article_paths, selection_meta = select_walk_step_articles(
+        limit=limit,
+        newest_first=newest_first,
+        cooldown_hours=cooldown_hours,
+    )
+    attempted_rels = [p.relative_to(ROOT).as_posix() for p in article_paths]
+    mode_label = "newest-first+cursor" if newest_first else "score-queue+cursor"
+    print(
+        f"Vault walk step: {mode_label}, {len(article_paths)} articles "
+        f"(cursor={selection_meta['cursor_selected']}, deferred={selection_meta['cooldown_deferred']})",
+        file=sys.stderr,
+    )
 
     proposals = build_article_edit_proposals(
         article_paths=article_paths,
         limit=limit,
-        max_additions_per_article=3,
+        max_additions_per_article=2,
         top_k_per_query=5,
         sessions_only=sessions_only,
     )
     write_article_edit_proposal_report(proposals, batch_id=batch_id)
 
-    # --- Verify ---
-    verifications = verify_article_edit_proposals(limit=3, batch_id=batch_id)
+    # --- Verify all proposals generated in this batch ---
+    verify_budget = max(len(proposals), 1)
+    verifications = verify_article_edit_proposals(limit=verify_budget, batch_id=batch_id)
 
-    # --- Apply ---
+    # --- Apply all verified proposals in this batch ---
     result = apply_verified_article_edits(
         apply_changes=True,
-        limit=3,
+        limit=verify_budget,
         batch_id=batch_id,
-        max_files=3,
+        max_files=max(limit, 1),
     )
 
+    proposed_by_path: dict[str, int] = {}
+    for p in proposals:
+        proposed_by_path[p.article_path] = proposed_by_path.get(p.article_path, 0) + 1
+    applied_by_path: dict[str, int] = {
+        r["article_path"]: int(r.get("applied", 0))
+        for r in result.get("results", [])
+        if r.get("article_path")
+    }
+    update_walk_rotation(attempted_rels, applied_by_path, proposed_by_path)
+
     elapsed = int(time.time() - t0)
-    status_counts = {v.get("verifier_status", "unknown") for v in verifications}
     print(json.dumps({
         "ok": True,
         "batch_id": batch_id,
-        "mode": "newest-first" if newest_first else "score-queue",
+        "mode": mode_label,
+        "articles_walked": attempted_rels,
+        "selection": selection_meta,
         "proposals_generated": len(proposals),
         "verified": len(verifications),
         "applied": result.get("total_applied", 0),
@@ -8406,7 +8784,16 @@ def cmd_polish_queue(args) -> int:
         rewritten, validation_error = _assemble_polished_article(article_text, rewritten_prose)
         if validation_error or rewritten is None:
             print(f"  rejected: {validation_error}", file=sys.stderr)
-            results.append({"path": item.path, "ok": False, "error": validation_error})
+            results.append({
+                "path": item.path,
+                "ok": True,
+                "changed": False,
+                "error": validation_error,
+                "verification": {
+                    "status": "rejected",
+                    "rationale": f"structural validation failed: {validation_error}",
+                },
+            })
             continue
 
         diff = list(difflib.unified_diff(

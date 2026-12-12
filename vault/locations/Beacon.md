@@ -68,6 +68,7 @@ In [[sessions/Session 40 - Taking Command.md|Session 40]], Vael found the **Comm
 - **Laser weapons**: Laser rifles and pistols, functional; Vael practiced on a wall in Session 41.
 - The iris doors possess a safety mechanism: if an object or living being is placed within the door's path, the door will cease its closing motion to prevent injury.
 - The structure is situated on a low island within the river; vertical tunneling beneath it is known to cause immediate flooding.
+- A mapping expedition has targeted specific teleporter pads within the network, including R-J, R-L, R-M, R-N, and R-O. [[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]]
 
 ## Teleporter Route (Discovered Session 45)
 A Rudishva command chamber south-east of the Beacon area contains four teleporters:
@@ -75,6 +76,7 @@ A Rudishva command chamber south-east of the Beacon area contains four teleporte
 - One leads to an unknown Rudishva room south on the same level.
 - Two lead down several hundred feet to other unknown rooms.
 The cloister teleporter, combined with the treasury's yellow-ID teleporter, creates an indoor route from the Beacon to the known Halls without going outside.
+- A route exists using Rugs to reach the Beacon, then utilizing the Rudishva Teleportation Network to reach the floating island. [[notes/Discord Summary 2026-W43.md|Discord Summary 2026-W43]]
 
 ## Pool of Green Liquid (Session 45)
 In the Rudishva command chamber, a pool of green liquid with 24 labeled buttons shows camera feeds when buttons are pressed. Ten of the 24 buttons were functional and showed:

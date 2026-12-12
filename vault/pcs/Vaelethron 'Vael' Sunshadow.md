@@ -79,6 +79,7 @@ Vaelitharon "Vael" Sunshadow is a 47-year-old half-elven mage who studied magic 
 - **Decode Rudishva technology and history**: Vael spent a week at the Beacon learning spoken Rudishva from Akla-Chah (they began with Mithric as common ground) and has translated at least one Rudishva crisis hologram. Further fluency and understanding of the ship's systems — including the Repli-Cube and the Point Defense Array — remain unfinished business.
 - **Pursue magical research**: Vael holds Tresti's spellbook, which contains the [[The Bracteros Effect|Bracteros Effect]] — a Light and Darkness spell that renders a light source invisible to observers more than seven hexes away — along with Basil's Torch Treatment and Frigg's Elephant Ears. Integration of these into his repertoire is ongoing.
 - **Identify and deal with his Gift from Set**: An item acquired from the [[Cult of Set]] was identified as "Vael's Gift from Set"; it required identification work. The status of this item and whether it represents an obligation or threat is unresolved.
+- **Identity of Target**: Intelligence suggests that [[npcs/Kerbog Khan.md|Kerbog Khan]] was formerly known as Cerbactos.
 
 ## Relationships
 

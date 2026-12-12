@@ -27,6 +27,9 @@ A fortified tower complex connected to the caverns south of the [[locations/Howl
 - In a middle level of the tower, the party encountered the bodies of approximately twelve Disciplined and several baboons.
 - The tower contains a magical cold storage room filled with fresh meat.
 - The prisoners in the cells had been captured by Settite slavers and sold to Tikun Thane, having been forced to fight each other with sticks as part of their training.
+- Vael detected a low-mana zone surrounding the tower during his approach via the balcony. [[sessions/Session 34c - Burglary and Death.md|Session 34c]]
+- Searching the library revealed that approximately half of the books were missing.
+- Uvash Edzuson fell in combat during the encounter at the tower.
 
 ## Sessions
 - [[sessions/Session 34a - Hunting the Thane.md|Session 34a - Hunting the Thane]]

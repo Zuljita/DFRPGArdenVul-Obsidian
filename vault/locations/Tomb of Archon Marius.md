@@ -33,6 +33,7 @@ A room containing the corpses of ancient knights, magical armor and weapons, a k
 
 ### Spiral Stairs
 Lead up hundreds of feet to a cellar beneath the surface on the northern island containing the Donjon — a Thothian teleportation ring is present. The island is reportedly guarded by deadly constructs and patrolled near a dragon.
+- Thothian teleportation ring code: `GR-RE-YE-BL-BK-WH`
 
 ### Straight Stairs
 Lead to a shorter passage ending in a flooded area. Fishman corpses found; narrow stairs lead down into water.
@@ -50,6 +51,7 @@ A door marked "Entrance Forbidden — This means you!" (Varumani script) leads s
 - Three maps were found and copied by Vael using the Copy spell.
 - Confirmed connection to the Drowned Canyon via a constructed spillway visible from a passage near the Varumani Lifts barrier.
 - The tomb's map indicates undiscovered rooms located to the south, within the cold region of the Halls.
+- After testing the copied key in the door, Vallium gave it to the Knight Commander.
 
 ## Sessions
 - [[sessions/Session 54 - The Tomb of Marius.md|Session 54 - The Tomb of Marius]]

@@ -42,6 +42,7 @@ The standard attire for [[npcs/Demma.md|Demma]]'s clergy consists of a long tuni
 ## Associated Locations
 - **[[locations/Temple of Demma|Temple of Demma]]:** The temple in [[locations/Gosterwick|Gosterwick]] is a modest but well-maintained structure that serves as a center for healing, wisdom, and rural devotion. It is a frequent destination for the [[factions/Right for Riches Company|Right for Riches Company]] to receive healing and find refuge. The temple contains areas of 'Continual Light' and provides services at a 'book rate' under certain conditions.
 - **Demmasday Market:** The central market in [[locations/Gosterwick|Gosterwick]] is held on Totsday and all of [[The Archontean Calendar#Demmasday|Demmasday]], with the latter being the largest market of the week.
+- Services at the [[locations/Temple of Demma|Temple of Demma]] are prioritized for true believers and those in genuine need.
 
 ## History & Key Events
 [[npcs/Demma.md|Demma]]'s influence is felt frequently in the party's adventures, primarily through her cleric, [[pcs/Ioannes Grammatikos Byzantios|Ioannes]]. The [[locations/Temple of Demma|Temple in Gosterwick]] has proven to be a crucial resource, providing vital services like curse removal on multiple occasions.

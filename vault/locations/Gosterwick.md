@@ -32,6 +32,7 @@ The hill in the NW is called the **Hill of the Gods**, home to all temples. Wate
 - **Guard Houses** — Large wooden structures located in empty areas.
 - **Temple of Mitra** — A circular stone structure with a portico and a pediment depicting the god in mail. Inside, a statue of Mitra holds scales of justice where worshippers place offerings; apartments and bureaucratic offices ring the outer wall.
 - **Temple of Lucreon** — A three-chamber structure (ante-cella, cella, postern/offices) housing a massive granite statue holding a money bag. Coins placed in an offering chest appear to fall from the air into the statue's bag; clerics empty the bag nightly.
+- **Silent Factor** — A merchant factor that commands the highest storage fee in Gosterwick but offers the highest security and privacy. ([[lore/Factors Overview.md|Factors Overview]])
 
 ## Notable Establishments
 
@@ -66,6 +67,8 @@ Source: `#worldbuilding / Gosterwick`, dripton, 2025-03-16 (messages `1351034478
 - [[npcs/Azgallatu.md|Azgallatu]] the cleric is back here. [[pcs/Uvash Edzuson.md|Uvash]] is the Theological Leader of Zorradrim here. ([[notes/Discord Summary 2025-W45.md|Discord Summary 2025-W45]])
 - [[pcs/Ioannes Grammatikos Byzantios.md|Ioannes]] failed to find any written record of the teleportation rings here. ([[notes/Discord Summary 2025-W48.md|Discord Summary 2025-W48]])
 - The Collegium is not yet established here. ([[notes/Discord Summary 2025-W13.md|Discord Summary 2025-W13]])
+- A company charter for Gosterwick is routine but requires approval. ([[notes/company charter.md|company charter]])
+- Other merchant factors operating in the area include the Prosperity Factor (medium storage fees) and the Silent Factor (highest security/privacy). ([[lore/Factors Overview.md|Factors Overview]])
 
 ## Discord Insights
 

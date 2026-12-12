@@ -84,6 +84,7 @@ The area also hosts food stalls, such as one managed by [[npcs/Dworm.md|Dworm]].
 - **Pantry**: An area found north of the main forum.
 - **Library of Set**: Located northwest of the pantry.
 - **Pantry**: An area located north of the Forum.
+- The chasm in the South Central area can be scouted via levitation or flight ([[notes/Discord Summary 2026-W12.md|Discord Summary 2026-W12]]).
 
 ## Current Status (Session 44+)
 Now generally called the **Goblin Forum**. Under goblin control. [[npcs/Gribble.md|Gribble]] (Lord of the Goblin Forum), the brother of King [[npcs/Weskenim.md|Weskenim]], oversees security with a dozen goblin guards. The goblins are focused on making the route from [[locations/Upper Goblintown.md|Upper Goblintown]] to the Forum safe. A food stall is operated by [[npcs/Dworm.md|Dworm]] (standing in until a proper merchant moves in). Varumani ambassadors are buying food from the surface and providing economic support. Several surface merchants (including [[npcs/Galadnor.md|Galadnor]], [[npcs/Horace Trych.md|Horace Trych]], and Claudine of Narsileon) have stalls here.
@@ -108,6 +109,7 @@ Now generally called the **Goblin Forum**. Under goblin control. [[npcs/Gribble.
 - Location where red guardsmen were overheard whispering about escaped slaves. ([[notes/Discord Summary 2025-W29.md|Discord Summary 2025-W29]])
 - The goblin prophet Gislu was spotted near this location. ([[notes/Discord Summary 2025-W40.md|Discord Summary 2025-W40]])
 - In Session 34c prisoner testimony, Settite slavers sold captives to Tikun Thane through a slave market operating in/through the forum.
+- A legend exists regarding a gem-eyed dragonfly in the Forum of Set that cursed a man named Theo after an attempted theft involving a goblin ([[notes/Discord Summary 2026-W21.md|Discord Summary 2026-W21]]).
 
 ## Maps
 - ![[attachments/discord/screenshots/1499971072261623928-Forum_of_Set_South_Central_-_To_Do.png]] — A dungeon map of the Forum of Set South Central area.

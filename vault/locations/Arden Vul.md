@@ -26,6 +26,9 @@ aliases:
 - The [[factions/Second Chance Company.md|Second Chance Company]] is an adventuring party operating in the Arden Vul area.
 - The city founded at the site was later named in honor of Arden and Vul.
 - An insignia of the II Legion (a sheep's head) was found on a cave floor under the stalls in the Varumani market.
+- A legal document (a writ) exists authorizing Asrotelion to apprehend the Rogue Wizard Cerbactos (also known as Kerbog Khan). ([[notes/Discord Summary 2026-W42.md|Discord Summary 2026-W42]])
+- The ruins include the Great Chasm and the Well of Light, which contains baboons and giant 4-armed baboons.
+- A ruined tower near the base of the waterfall is inhabited by a ghost.
 
 ## Discord Insights
 

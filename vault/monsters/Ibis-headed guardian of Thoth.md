@@ -26,3 +26,4 @@ related_entities:
 
 ## Notes
 - Travelers are warned not to enter the Temple of Thoth without a holy symbol of Thoth due to hostile Ibis Guardians.
+- Moving the arms of the Ibis-headed statue forward can trigger a floor door to slide open.

@@ -17,6 +17,7 @@ related_entities:
 - Fought wars with the [[factions/Varumani.md|Varumani]].
 - Fought a civil war against the [[factions/Sortians.md|Sortians]].
 - The civil war against the Sortians resulted in reduced borders.
+- The old empire expanded across nearby islands and parts of Irthuin, while the current empire is re-occupying old territories.
 
 ## Notes
 - Controls the Great Cavern.

@@ -32,6 +32,7 @@ A rug teleports you **off** it to its partner; **you cannot carry a rug through 
 - In Session 34c, a rug survived collateral fire damage in the party's Gosterwick apartment and enabled emergency casualty movement between [[locations/Arden Vul.md|Arden Vul]] and Gosterwick during Uvash's resurrection response.
 - A second set of these rugs was recovered from a hidden storeroom near the goblin market. ([[sessions/Session 35 - The Scepter - Flute of the Goblins.md|Session 35 - The Scepter / Flute of the Goblins]])
 - The party has used the rugs to descend toward the [[locations/Well of Light.md|Well of Light]].
+- The network is used to map the Rudishva teleporter pad network, specifically targeting R-J, R-L, R-M, R-N, and R-O. [[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]]
 
 ## History
 - Approximately 1400 years ago, a rug was used by [[npcs/Sligo the Devious.md|Sligo the Devious]] to send assassins to kill [[npcs/Leonidas of Archontos.md|Leonidas of Archontos]].

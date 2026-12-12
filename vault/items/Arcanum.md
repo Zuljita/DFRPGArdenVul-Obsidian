@@ -17,12 +17,16 @@ A mysterious substance or energy source mentioned in relation to the [[Beacon]] 
 - Used to enrich/enhance magical components
 - Orange metallic appearance
 - Raw material for the [[The Forge of Creation]] (alongside lava)
+- Used in creation molds for components such as struts, plates, and jewelry.
+- A finite resource that cannot be manufactured
+- Can act as a reagent to recharge depleted items
 
 ## Known History
 TBD
 
 ## Notes
 The exact nature and source of [[items/Arcanum.md|Arcanum]] are unknown.
+- The *Diary of Hellas* records that attempting to master arcanum led to a loss of sanity and coherence.
 
 ## Sessions
 

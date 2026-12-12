@@ -19,6 +19,8 @@ The Arena Lord is the [[Rudishva]] being who presides over the [[locations/Arena
 
 The [[locations/Arena.md|Arena]] he presides over is located near the Varumani Lifts and the [[locations/Inn of the Lost.md|Inn of the Lost]].
 
+Gribble indicates that a direct path exists from the Goblin Market to the [[locations/Arena.md|Arena]] via the stairs.
+
 ## Aliases
 - **The Arena Lord** — his title
 - **Rudishva** — referred to by this name in the session (his species)
@@ -28,12 +30,15 @@ The [[locations/Arena.md|Arena]] he presides over is located near the Varumani L
 - Larger and thinner than a human.
 - Two small horns on his head.
 - Wears a purple jumpsuit.
-- Wears a white scarf.
+- Wears a **white silk scarf**.
 - Wears a **red bracelet** (possibly a Rudishva Command Bracelet).
+- Taller and thinner than a human.
 
 ## Known Activities
 - Hosts "Spectacle Days" at the [[locations/Arena.md|Arena]], announcing matches from his box across the arena sands.
 - Presides over gladiatorial combat between fighters and arena monsters (e.g., giant beetles, manticores, chimeras, owlbears, hell hounds).
+- The arena contains cages housing various monsters, including mephits.
+- His box is located on the far side of the [[locations/Arena.md|Arena]].
 
 ## Identification
 In [[sessions/Session 46 - The Arena Lord and the Inn of the Lost.md|Session 46]], Ioannes went through the Beacon's crew roster with [[npcs/Akla-Chah.md|Akla-Chah]] and believed he recognized the Arena Lord as **Entertainment Officer Crellik-Var**. Akla-Chah confirmed that not all Beacon crew members were accounted for and that it was possible some were still alive, though the Beacon crashed a very long time ago.

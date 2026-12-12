@@ -36,6 +36,7 @@ The Beacon's facility relies on her machine for food and drink.
 - **Nataraja Properties:** The owner of the statue can perceive through its eyes.
 - The facility's [[Nutri-vore 2500]] dispenses nutritional cakes and Rudishva aquavit.
 - Uses reading materials provided by [[npcs/Basil.md|Basil]] and the party.
+- **Communication Tracking:** The ship computer tracks Rudishva Communication Bracelets via Akla-Chah for emergency paging of the party.
 
 ## Relationships
 - [[npcs/Computer of the Beacon.md|Computer of the Beacon]] — Distinct bridge/ship-operations AI aboard the [[locations/Beacon.md|Beacon]]; Akla-Chah distinguishes herself from it in [[sessions/Session 40 - Taking Command.md|Session 40]] and serves as its translator while it learns Archontean.

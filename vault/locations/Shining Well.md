@@ -47,6 +47,9 @@ The party also encountered an undead librarian during their time in the well.
 - An Ever-Full Inkwell was found on an illiterate baboon in this area.
 - During Session 22, the mirror was restored and the full Litany of Light was performed.
 - The party members involved in this session included Ioannes Grammatikos Byzantios, Michael J. Dundee, Uvash Edzuson, and Vaelethron 'Vael' Sunshadow.
+- An inscription on the wall at the bottom of the well reads, "Let the Faithful Render Honor and Glory to the Light Which Reveals All" in Mithric.
+- The mirror at the bottom of the well has been found covered in debris and baboon feces.
+- The party earned the "Iconic Location: Well of Light" achievement during Session 3 for being the first to find it.
 
 ## Level
 TBD

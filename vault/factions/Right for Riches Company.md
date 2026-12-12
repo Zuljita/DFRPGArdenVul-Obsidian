@@ -116,6 +116,8 @@ The patches are worn on clothing, functioning as a visible record of company his
 
 - **[[Kerbog Khan]]** — Archmage operating inside Arden Vul, able to control or inhabit constructs including dragonfly automata. Possesses unparalleled knowledge of the Halls and trades information only for blood pacts with "principals." Conducted unauthorized medical experiments on Varumani. The company has committed to killing him; he is now their primary active threat and target simultaneously.
 - **[[Five Fingers of Destiny]]** / [[Roger the Rapier]] — Rival adventuring company. Were caught scouting above the Beacon in Session 46. The company negotiated a working truce in Session 47: Vallium and Ioannes warned Roger's group away from the Beacon, trading enough information about the ankh-key puzzle to make the danger credible. Roger showed R4R the approach to the Thothian treasury in exchange for an ankh key. Status: managed truce, not alliance.
+- **The Eight Adventurers** — A group that recently forced the company's retreat, including a woman wearing a purple eye patch.
+- The group includes a halfling, a human cleric with a handlebar mustache, a large Wiskin warrior, a Khumus warrior, a Khumus wizard, and a cleric who paints his face like a skull.
 
 ## Origins
 

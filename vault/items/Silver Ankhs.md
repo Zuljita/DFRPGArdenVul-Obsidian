@@ -20,6 +20,7 @@ Small, symbolic representations of the ankh, the ancient Egyptian hieroglyphic c
 Found by the party during an exploration.
 
 ## Notes
+- They are larger than the iron ankh recovered during recent delves. [[notes/Discord Summary 2025-W19.md|Discord Summary 2025-W19]]
 
 ## Sessions
 - [[sessions/Session 3 - Dragons and Baboons and Beastmen, Oh My!.md|Session 3 - Dragons and Baboons and Beastmen, Oh My!]]

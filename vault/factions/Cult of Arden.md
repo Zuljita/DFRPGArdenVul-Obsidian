@@ -23,6 +23,7 @@ Unknown.
 
 ## Notes
 - The cult is said to have built its own headquarters within the [[Halls of Arden Vul]].
+- Their attempts to replicate the Twelve Labors were conducted within the cliff faces of Arden Vul.
 
 ## Members
 

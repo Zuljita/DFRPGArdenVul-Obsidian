@@ -69,6 +69,8 @@ His wife is [[npcs/Maat.md|Maat]], often symbolized by a feather.
 - [[sessions/Session 31 - I Want to Believe.md|Session 31 - I Want to Believe]]
 - [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]
 - [[sessions/Session 52a - Ichthelon and the Temple of Thoth.md|Session 52a - Ichthelon and the Temple of Thoth]]
+- [[sessions/Session 56b - Searching for Kerbog Khan.md|Session 56b - Searching for Kerbog Khan]]
+- [[sessions/Session 71 - Exploring the Rudishva Teleportation Network.md|Session 71 - Exploring the Rudishva Teleportation Network]]
 
 ## History
 - [[sessions/Session 5 - Parleys and The Great Cavern.md|Session 5 - Parleys and The Great Cavern]] — # DFRPG [[locations/Arden Vul.md|Arden Vul]] Session 5: Parleys and [[locations/Great Cavern.md|The Great Cavern]] Date: Demmasday, 11th of Lucrios, 2993 AEP Weather: Cool, overcast, rainy Player Char...
@@ -101,6 +103,12 @@ His wife is [[npcs/Maat.md|Maat]], often symbolized by a feather.
 - The first priests of the Ibis Lord utilized a three-part ritual involving specific poses of the three main images of the God to reveal the treasury.
 - Gnaeus, a Thothian cleric, founded the temple in Arden and later became Ptoh-Ristus.
 - The book *Thoth in All His Forms* (by Gaufridus magister) contains an alphabetical list of Thoth's forms and four secret names.
+- A new incarnation of Thoth known as 'The Tentacled One' was the subject of perverse rituals performed in Arden Vul.
+- The Precincts of Thoth contain at least two pyramids; the topmost causes premature aging, while a lower one is occupied by "depraved inhabitants," and a third structure, a cursed ziggurat, lies even deeper.
+- *Thothian Records* (from *Property of Eustachious the Cantor*) contains Thothian liturgies, instructions for summoning the Guardians of Thoth, and a history of the Temple of Thoth in Arden Vul.
+- Paratus, a former logothete, served as the Head of Thoth.
+- A vision from Thoth revealed that the archon Kentillian constructed a secret research compound in caves near the precincts of Set.
+- Ichthelon is a mummy priest of Thoth.
 
 ## Discord Insights
 

@@ -22,3 +22,6 @@ The Red Bridge of Set is a red granite bridge that spans a chasm within the doma
 - The torchlit balcony contains levers that can release poison gas depending on the combination used.
 - A hanging chest containing platinum bars, a magic helmet, and wrapped stone was suspended in the chasm here, protected by a wind trap.
 - On the north side of the bridge, there is a plaque with a riddle.
+- Hallways exist between the bridge and the basket elevator.
+- A previously unexplored area containing a pool of clear water is located northwest of the chasm's edge.
+- A specific permutation of teleportation activation squares (black-red-blue-white-yellow-green) can transport travelers to an area just south of the bridge.

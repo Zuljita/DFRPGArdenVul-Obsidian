@@ -40,6 +40,7 @@ According to [[Akla-Chah]], the [[factions/Rudishva.md|Rudishva]] have several f
 - [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]: Akla-Chah, a Rudishva hologram therapist, has been tutoring Vaelitharon Sunshadow in the written script and vocabulary of the [[factions/Rudishva.md|Rudishva]].
 - [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]: The party attempted to open a round door on the Arden level using Rudishva IDs; Vael's orange ID worked, but Vallium's brown ID did not.
 - Akla-Chah believes Salorikus (one of the survivors named in *The Ancient Ones*) is probably Psalor-Ki, the first Rudishva born on this planet — a very big deal at the time.
+- Uvash undertook research on Rudishva artifacts. ([[lore/Rudishva Artifact Research.md|Rudishva Artifact Research]])
 
 ## Notes
 

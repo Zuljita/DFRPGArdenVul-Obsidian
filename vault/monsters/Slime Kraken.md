@@ -12,6 +12,7 @@ aliases:
 - TODO: Short description.
 
 The Slime Kraken's pool has been used for Settite sacrifices.
+- A collection of rotting, mangled bodies (including humans, goblins, and beastmen) was discovered near its pool, stripped of equipment and missing parts.
 
 ## Appears In
 - [[sessions/Session 22 - The Oracle of Thoth and The Litany of Light.md|Session 22 - The Oracle of Thoth and The Litany of Light]]

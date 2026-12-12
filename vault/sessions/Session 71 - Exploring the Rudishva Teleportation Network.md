@@ -64,7 +64,7 @@ Many [[factions/Goblins.md|goblins]]
 
 [[npcs/Ichthelon.md|Ichthelon]], [[npcs/Ptoh-Ristus.md|Ptoh-Ristus]] of Thoth
 
-Remagis, priest of Thoth
+[[npcs/Remagis.md|Remagis]], priest of Thoth
 
 2 Guardians of Thoth
 
@@ -101,7 +101,7 @@ The room at the top contained another fountain full of the sparkly liquid, plus 
 
 From there they visited a couple of storage closets and took a few items.  They also found the Rudishva forge that Vael had seen a video about, and looked at a lot of lava, but didn't try to manipulate any controls.  They continued west to the fire nataraja, which was dismissed when Vael waved his yellow identity plaque at it.  They stepped through the hole into the transport nexus room and took the teleporter that led to the Cloister.  From there they took the well-known path past the slime pit, through a hole in the ceiling up to the Temple of Set, then over to the Temple of Thoth.  There they gave the ghost's ring to Ichthelon, who told Remagis to hold onto it for him.
 
-With the ghost's task complete, Vallium suggested going to the Varumani level to get a reward for all the kaliyani fangs they'd just found.  They went east past the Glory of Weskenim to the room with the Thothian teleportation circle, then used the correct sequence of glass activation tiles to teleport to the former vampire lair.  From there they went southeast through the Varumani caves to the Varumani court.  One of the ogre guards checked their passport.  They spoke with a Varumani courtier, who said that Trijax, the overseer of the [[locations/Varumani Lifts.md|Varumani Lifts]], could take the fangs and give them their reward.  They went over to the lift and showed the fangs to Trijax.  He said he didn't quite have enough gold on him for 32 fangs, but sent an ogre running to another part of the complex to get more.  The ogre returned a few minutes later with a pouch containing the rest of their reward.
+With the ghost's task complete, Vallium suggested going to the Varumani level to get a reward for all the kaliyani fangs they'd just found.  They went east past the Glory of Weskenim to the room with the [[lore/Thothian.md|Thothian]] teleportation circle, then used the correct sequence of glass activation tiles to teleport to the former vampire lair.  From there they went southeast through the Varumani caves to the Varumani court.  One of the ogre guards checked their passport.  They spoke with a Varumani courtier, who said that Trijax, the overseer of the [[locations/Varumani Lifts.md|Varumani Lifts]], could take the fangs and give them their reward.  They went over to the lift and showed the fangs to Trijax.  He said he didn't quite have enough gold on him for 32 fangs, but sent an ogre running to another part of the complex to get more.  The ogre returned a few minutes later with a pouch containing the rest of their reward.
 
 They Levitated off the Varumani Lift platform into the [[locations/Great Chasm.md|Great Chasm]], exploring southeast.  Vael's See Secrets spell spotted a concealed door on the edge of the Chasm.  This led to a rough passage, ending in a secret door.  Opening it, they reached the quarters of the Varumani Hunters.  Several hunters confronted them.  Surprisingly, the hunters forgave their trespassing and apologized for not being allowed to hunt kaliyani near the [[locations/Forum of Set.md|Goblin Forum]], due to the Thegn's new peace treaty with the goblins.
 

@@ -5,6 +5,7 @@ tags:
   - monster
   - sentience/sapient
 aliases:
+  - fungal forester
   - mushroom folk
 ---
 # Mushroom People
@@ -26,3 +27,4 @@ Described as small with spotted caps.
 - Willing to trade Cloud Cap mushrooms in exchange for a living wheelbarrow.
 
 ## Sessions
+- [[sessions/Session 25 - Looking for the Back Door to the Forum of Set.md|Session 25 - Looking for the Back Door to the Forum of Set]]

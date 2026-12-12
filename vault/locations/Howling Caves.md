@@ -18,6 +18,9 @@ A major baboon-held cave network east of the [[locations/Well of Light.md|Well o
 - A room further north of the entrance contained a dead halfling and a note regarding the use of a small pyramid to access the caves.
 - A room with a door spiked slightly ajar contained a heavy magic spear with Mithric writing and a pouch of coins and small green gems.
 - Giant centipedes were encountered in the entrance room.
+- The party encountered several groups of large, aggressive-looking albino baboons in the caves, which were intimidated away using *Thunderclap*.
+- The caves contain pools of water, one of which held a silver ring inscribed "To Guivrel, with love from Lankios."
+- A passage connects the Howling Caves to [[locations/Goblin Market.md|Goblin Market]].
 
 ## Sessions
 - [[sessions/Session 10 - Baboons, Ghouls, and a Mule.md|Session 10 - Baboons, Ghouls, and a Mule]]

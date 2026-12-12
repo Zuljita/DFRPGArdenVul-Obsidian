@@ -25,6 +25,7 @@ Massive four‑armed baboon chieftain encountered near the [[locations/Howling C
 - [[sessions/Session 34a - Hunting the Thane.md|Session 34a]]: Guided the party south through the caves but would not accompany them into rival territory.
 - Fellow baboon leader to [[npcs/Trefko.md|Trefko]], coordinating at a distance.
 - In Session 34a, guided the party south through the caves but refused to accompany them into rival territory.
+- Received 200 lbs. of meat from the party as a consolation prize in [[sessions/Session 33 - Nyema.md|Session 33]].
 
 ## Roles & Influence
 - Local leader among the baboons; controls access and behavior near key choke points.

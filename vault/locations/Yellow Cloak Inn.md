@@ -20,3 +20,6 @@ appears_in:
 - The inn features an upper-class common room that offers better, but more expensive, food.
 - The establishment is managed by Margot the Red (a Thorcin) and her husband Bricwine, with Helle (a Wiskin) tending the main bar. - [[notes/Discord Summary 2025-W12.md|Discord Summary 2025-W12]]
 - Individual guest rooms have a maximum occupancy of 3. - [[lore/Yellow Cloak Inn Details.md|Yellow Cloak Inn Details]]
+- Dormitories are equipped with bunkbeds. [[lore/Yellow Cloak Inn Details.md|Yellow Cloak Inn Details]]
+- While once a frequent residence for party members, Vael and Ioannes now stay in the Arcane Practitioners' Club. ([[lore/Yellow Cloak Inn Details.md|Yellow Cloak Inn Details]])
+- The investigation of Susarra's murder at the inn noted that the decapitation involved multiple heavy blows from a large axe, leaving dents in the bedding. ([[notes/Discord Summary 2025-W35.md|Discord Summary 2025-W35]])

@@ -35,6 +35,8 @@ Basil is a young Archontean man from [[locations/Narsileon.md|Narsileon]], rescu
 - [[sessions/Session 36 - Rescuing Deino's Kids.md|Session 36 - Rescuing Deino's Kids]]
 - [[sessions/Session 70 - Shopping in Archontos.md|Session 70 - Shopping in Archontos]]
 - [[sessions/Session 67 - Tuftwillig and Kerbog Khan's Kids.md|Session 67 - Tuftwillig and Kerbog Khan's Kids]]
+- [[sessions/Session 55 - Varboka the Varumani Thegn.md|Session 55 - Varboka the Varumani Thegn]]
+- [[sessions/Session 68 - Ambushed!.md|Session 68 - Ambushed!]]
 
 ## Session Notes
 

@@ -15,6 +15,8 @@ Underground in [[Assassin Vine]]s
 
 ## Notes
 A bioluminescent ecosystem, filled with strange and dangerous plant life.
+- A pond contains an island with a building, automated shovels, and a Varumani miner; blood eels inhabit the water.
 
 ## Sessions
 - [[sessions/Session 7 - Why Did It Have to Be Plants.md|Session 7 - Why Did It Have to Be Plants?]]
+- [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]

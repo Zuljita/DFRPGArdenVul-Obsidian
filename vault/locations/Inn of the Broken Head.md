@@ -21,6 +21,7 @@ It is located in [[Gosterwick]].
 
 ## Notes
 Provides lodging and provisions for those venturing into the ruins.
+- The inn is a fortified two-story building surrounded by several smaller outbuildings.
 
 ## Sessions
 - [[sessions/Session 6 - Good Ghost, Bad Ghost.md|Session 6 - Good Ghost, Bad Ghost]]

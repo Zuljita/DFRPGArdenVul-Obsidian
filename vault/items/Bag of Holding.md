@@ -15,15 +15,18 @@ A seemingly ordinary cloth bag, often made of canvas or leather, but magically e
 - Magical.
 - Extradimensional storage.
 - Reduces carried weight.
+- Too small to accommodate a Mirror of Life Trapping.
 
 ## Known History
 A ubiquitous magic item for adventurers. The party possesses one.
 
 ## Notes
 - Can be used to transport items such as hammers, rams, spikes, rods, scrolls, rings, and a wheelbarrow into or out of Arden Vul.
+- A thief was observed using a Bag of Holding to transport a stolen rug. [[notes/Discord Summary 2026-W06.md|Discord Summary 2026-W06]]
 
 ## Sessions
 - [[sessions/Session 5 - Parleys and The Great Cavern.md|Session 5 - Parleys and The Great Cavern]]
+- [[sessions/Session 37 - Deino and the Eyeballs.md|Session 37 - Deino and the Eyeballs]]
 
 ## Discord Insights
 

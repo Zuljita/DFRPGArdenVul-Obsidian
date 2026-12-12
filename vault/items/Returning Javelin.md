@@ -17,6 +17,8 @@ If the javelin is dropped or disarmed, it will attempt to return to its owner; h
 
 Vallium previously obtained this javelin from a dead Settite.
 
+It provides reliable ranged capability every turn at short ranges, provided the user does not attempt to switch weapons mid-flight.
+
 ## Sources
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]
 - [[sessions/Session 45 - Purple Mist and the Drowned Canyon.md|Session 45 - Purple Mist and the Drowned Canyon]]

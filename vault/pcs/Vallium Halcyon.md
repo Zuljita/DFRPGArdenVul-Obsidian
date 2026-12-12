@@ -81,6 +81,10 @@ One of his more characteristic moments came in [[sessions/Session 49 - Demons an
 In [[sessions/Session 47 - The No Mana Zone.md|Session 47]], he and Ioannes met with Roger the Rapier's company, the [[Five Fingers of Destiny]], explained the Beacon's danger, and warned them to stay away — a notably generous act for a party protective of its base. He was also present for the audience with [[Varboka]], Thegn of the Varumani, in [[sessions/Session 55 - Varboka the Varumani Thegn.md|Session 55]]. See [[Right for Riches Company]] for the deal terms.
 - He successfully brewed an Alkahest Grenade ( [[notes/Discord Summary 2026-W14.md|Discord Summary 2026-W14]]).
 - He purchased a Ghost Weapon Broadsword for $30,000 ( [[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]]).
+- Collected five embroidered badges from Tasha. ([[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]])
+- During combat, he smashed a Magebane potion to disrupt enemy spellcasting. ([[notes/Discord Summary 2025-W36.md|Discord Summary 2025-W36]])
+- Conducted research into the Compact of Ennius.
+- Arranged for the storage of several intelligent/unusual blades ([[items/Mistral.md|Mistral]], Cers, and an unnamed eye-bladed sword) in a secure location separate from Basil.
 
 ## Goals & Hooks
 

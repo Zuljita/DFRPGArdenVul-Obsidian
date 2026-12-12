@@ -30,3 +30,4 @@ TBD
 ## Sessions
 - [[sessions/Session 17 - Cleaning Out the Vermin.md|Session 17]]
 - [[sessions/Session 29 - The Tower of Scrutiny.md|Session 29]]
+- [[sessions/Session 1 - First Visit to the Ruins of Arden Vul.md|Session 1]]

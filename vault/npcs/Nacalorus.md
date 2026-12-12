@@ -29,6 +29,7 @@ Servant of Melacorius.
 
 TBD
 - One of the names found on the Chalkboard.
+- Name identified in *The Ancient Ones*. ([[notes/Discord Summary 2026-W23.md|Discord Summary 2026-W23]])
 
 ## Discord Insights
 

@@ -20,3 +20,5 @@ It is valued at $2,500 (p.164).
 - [[sessions/Session 36 - Rescuing Deino's Kids.md|Session 36 - Rescuing Deino's Kids]]
 - [[sessions/Session 41 - Theft and Counter-Theft.md|Session 41 - Theft and Counter-Theft]]
 - [[sessions/Session 17 - Cleaning Out the Vermin.md|Session 17 - Cleaning Out the Vermin]]
+- [[sessions/Session 64 - Looting Behind the Fireball Traps.md|Session 64 - Looting Behind the Fireball Traps]]
+- [[sessions/Session 65 - Frost Mother and the Residential Pod.md|Session 65 - Frost Mother and the Residential Pod]]

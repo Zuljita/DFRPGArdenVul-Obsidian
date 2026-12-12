@@ -48,6 +48,11 @@ This page consolidates all the rumors found throughout the vault.
 - [[lore/Rumors#Rumor 15 (Goblin City & Great Chasm)]]
 - [[lore/Rumors#Rumor 16 (Archon Tombs & Julian Grex)]]
 - [[lore/Rumors#Rumor 17 (Escaped Slaves & Guild of Service)]]
+- A rumor suggests that the Forum of Set may be accessed at night by shining two lanterns from the left side of the river toward a cliff face to reveal a basket.
+- A rumor was gathered regarding a recent street casualty near the Halls, involving "the Eyes" and swirling lights.
+- There are growing rumors of a "cult" among the goblins centered around the "GOAT," involving the sale of shards from a destroyed statue.
+- A massive road, built for creatures larger than humans, runs for a mile through the caverns.
+- On the eighth level underground, a grotto filled with giant carved heads can be found; singing the correct tune leads to treasure, while the wrong tune results in death.
 
 ## Location Rumors
 
