@@ -109,6 +109,12 @@ RULES: list[TagRule] = [
         body_patterns=(r"\bis a golem\b", r"\bstone golem\b", r"\biron golem\b"),
         folders=("npcs", "monsters", "items"),
     ),
+    TagRule(
+        tag="type/ai",
+        title_patterns=(r"\bAI\b", r"\bcomputer\b"),
+        body_patterns=(r"\bartificial intelligence\b", r"\bhologram/AI\b", r"\bAI (?:psychologist|therapist)\b"),
+        folders=("npcs",),
+    ),
     # ----- religious / cultural tradition -----
     TagRule(
         tag="tradition/thothian",

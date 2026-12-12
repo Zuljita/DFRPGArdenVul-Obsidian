@@ -1,4 +1,5 @@
 ---
+title: Computer of the Beacon
 tags:
   - npc
   - type/ai
@@ -28,7 +29,10 @@ The Computer of the [[locations/Beacon.md|Beacon]] is the main artificial intell
 - When [[pcs/Vaelethron 'Vael' Sunshadow.md|Vael Sunshadow]] inserted the Command Tablet into the bridge console, the computer recognized him as Captain and displayed a nataraja figure addressing him in Rudishva.
 - With [[npcs/Akla-Chah.md|Akla-Chah]]'s assistance, the computer began learning Archontean to communicate directly with the party.
 - Following Vael's recognition as Captain, other party members were assigned ranks just below his.
+- Confirmed that Rudishva door security systems are managed locally rather than centrally ([[notes/Discord Summary 2026-W05.md|Discord Summary 2026-W05]]).
+- When [[pcs/Vallium Halcyon.md|Vallium]] described the huge multi-level force-bridge chamber (identified by [[npcs/Akla-Chah.md|Akla-Chah]] as the Upper Bastion guarding the Weapons Module), the ship's computer had no information on that room (Discord `#town-rolls`, Dec 7, 2026).
 
 ## Relationships
-- [[npcs/Akla-Chah.md|Akla-Chah]]: Rudishva AI psychologist who serves as an intermediary and translator
+- [[npcs/Akla-Chah.md|Akla-Chah]]: Rudishva AI psychologist who serves as an intermediary and translator; a separate intelligence from the bridge computer.
+- [[npcs/Weapons Module AI.md|Weapons Module AI]]: Distinct Rudishva AI running the Weapons Module beyond the Upper Bastion; reported by Akla-Chah to have gone insane.
 - [[factions/Rudishva.md|Rudishva]]: The ancient civilization that created the Beacon and its computer systems

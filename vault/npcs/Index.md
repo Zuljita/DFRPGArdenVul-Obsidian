@@ -7,6 +7,7 @@ tags:
 
 Recent Additions
 
+- [[npcs/Weapons Module AI.md|Weapons Module AI]]
 - [[npcs/Sligo the Devious.md|Sligo the Devious]]
 - [[npcs/Leonidas of Archontos.md|Leonidas of Archontos]]
 - GOAT

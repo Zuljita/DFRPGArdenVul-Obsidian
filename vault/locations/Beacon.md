@@ -9,7 +9,7 @@ aliases:
 # Beacon
 
 ## Summary
-The Beacon (official name: **the Shining Beacon**) is a crashed Rudishva starship that serves as a base of operations for the Right for Riches company. It had a diverse crew of Rudishva, Kaliyani, Varuda, and Varumani, as well as two AIs. Most of its crew died due to treason. The ship needs fuel to become operational again.
+The Beacon (official name: **the Shining Beacon**) is a crashed Rudishva starship that serves as a base of operations for the Right for Riches company. It had a diverse crew of Rudishva, Kaliyani, Varuda, and Varumani, as well as multiple artificial intelligences: [[npcs/Akla-Chah.md|Akla-Chah]] (psychologist), the [[npcs/Computer of the Beacon.md|Computer of the Beacon]] (bridge/ship operations), and a third intelligence—the [[npcs/Weapons Module AI.md|Weapons Module AI]]—in the detached Weapons Module beyond the Upper Bastion, whom Akla-Chah warns has gone insane. Most of its crew died due to treason. The ship needs fuel to become operational again.
 
 The ship is located near a Rudishva cloister.
 
@@ -39,7 +39,9 @@ The party uses the GnuCoder 1000 aboard the Beacon as their primary tool for int
 - [[npcs/Basil.md|Basil]] — A Beacon hireling.
 - [[npcs/Basil.md|Basil]] has been tasked with beginning an inventory of "blood" to identify potential leads.
 - [[npcs/Basil.md|Basil]] — A hireling introduced in [[sessions/Session 34c.md|Session 34c]].
-- **Akla-Chah** — Rudishva AI psychologist who serves as an intermediary and translator
+- **[[npcs/Akla-Chah.md|Akla-Chah]]** — Rudishva AI psychologist who serves as an intermediary and translator.
+- **[[npcs/Computer of the Beacon.md|Computer of the Beacon]]** — Ship-operations AI interfaced via the bridge console.
+- **[[npcs/Weapons Module AI.md|Weapons Module AI]]** — Separate Rudishva AI running the Weapons Module beyond the Upper Bastion; Akla-Chah warns he has gone insane and should be avoided.
 
 ## Recorded Crisis Message (Session 45)
 A hologram recorded for the crew plays on the northern dais in a large Rudishva chamber connected to the Beacon. Translated by Vael in Session 45:
