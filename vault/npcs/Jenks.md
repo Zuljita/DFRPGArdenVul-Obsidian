@@ -14,6 +14,7 @@ Jenks is a halfling adventurer and member of the [[factions/Five Fingers of Dest
 
 ## Appears In
 - [[sessions/Session 41 - Theft and Counter-Theft.md|Session 41 - Theft and Counter-Theft]]
+- [[sessions/Session 69 - Clearing the Path to the Forum.md|Session 69 - Clearing the Path to the Forum]]
 
 ## Notes
 - Accompanied [[npcs/Roger.md|Roger the Rapier]] and the Five Fingers of Destiny to demonstrate the secret of the Treasury of [[npcs/Thoth.md|Thoth]] to the Right for Riches company.
@@ -22,6 +23,7 @@ Jenks is a halfling adventurer and member of the [[factions/Five Fingers of Dest
 - Provided intelligence regarding the "hoppers"—a toad-like race believed to be the original builders of Arden Vul.
 - The identity of the group that intercepted his treasure remains unknown.
 - His current status and location are unconfirmed, as it is unclear if he is intentionally avoiding contact or if communications have failed.
+- Wicktrimmer has previously provided information regarding him and a cleric named Klibo.
 
 ## Relationships
 - [[npcs/Roger.md|Roger the Rapier]]: Leader of the Five Fingers of Destiny

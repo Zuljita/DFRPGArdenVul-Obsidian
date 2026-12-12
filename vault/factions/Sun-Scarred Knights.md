@@ -30,6 +30,8 @@ A knightly order active within the Halls of Arden Vul, focused on maintaining pe
 ## Notes
 
 - [[npcs/Sir Simonet.md|Sir Simonet]] was encountered while wounded in the halls. ([[sessions/Session 30 - The Tomb of Theskalon.md|Session 30]])
+- [[npcs/Sir Sorrow.md|Sir Sorrow]] wears heavy armor with plates like a giant lobster that appear impervious to harm. ([[sessions/Session 26 - The Scouring of the Shire.md|Session 26]])
+- The order (as the Subterranean Knights) was historically co-founded by Isocritis Half-Hand and Melacorius, who later had a falling out.
 
 ## Sessions
 
@@ -37,3 +39,4 @@ A knightly order active within the Halls of Arden Vul, focused on maintaining pe
 - [[sessions/Session 8a - Never Trust a Scorpion.md|Session 8a - Never Trust a Scorpion]]
 - [[sessions/Session 22 - The Oracle of Thoth and The Litany of Light.md|Session 22 - The Oracle of Thoth and The Litany of Light]]
 - [[sessions/Session 23c - Set Jailbreak and Down to Goblintown.md|Session 23c - Set Jailbreak and Down to Goblintown]]
+- [[sessions/Session 26 - The Scouring of the Shire.md|Session 26 - The Scouring of the Shire]]

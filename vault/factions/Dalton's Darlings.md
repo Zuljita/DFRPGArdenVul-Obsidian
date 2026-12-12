@@ -26,7 +26,9 @@ They are a recurring presence in the delves into [[Arden Vul]].
 - During Session 32, the group was accused of cheating by the Arena Lord after Isidor used a healing potion.
 
 ## Members
+- [[npcs/Lankios.md|Lankios]] (honorary member)
 
 ## Sessions
 - [[sessions/Session 6 - Good Ghost, Bad Ghost.md|Session 6 - Good Ghost, Bad Ghost]]
 - [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]
+- [[sessions/Session 67 - Tuftwillig and Kerbog Khan's Kids.md|Session 67 - Tuftwillig and Kerbog Khan's Kids]]

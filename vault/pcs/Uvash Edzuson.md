@@ -25,6 +25,8 @@ He received 3,210 gold pieces as part of a recent wealth redistribution.
 
 He recently utilized a powerful item to facilitate the casting of *Great Healing*.
 
+His research into Tenebrous Worms revealed that their bristles contain paralysis poison and that they consume prey alive.
+
 ## Goals & Hooks
 
 - **Kill [[Kerbog Khan]].** The party accepted a commission from [[Varboka]], Thegn of the Varumani, to eliminate Kerbog Khan — an archmage and evil sorcerer who kidnapped and experimented on the Thegn's sister Gevorda. The group's next plan is to use a Seeker spell on the mage Asrotelion, believed to be tracking Khan, to locate him. Uvash was absent from Session 55, the session in which this deal was struck.
@@ -33,6 +35,7 @@ He recently utilized a powerful item to facilitate the casting of *Great Healing
 - **Theological outreach among humans.** Beginning as early as Session 15, Uvash has made repeated attempts to explain Zodarrim to non-dwarves. Torunn the Smith is among those he has worked on. The tension between his missionary zeal and Gosterwick's Archontean polytheist mainstream is a persistent undercurrent.
 - **Maintain contact with the broader Zodarrim clergy.** He met [[Gedrick Malachite]], a senior priest of Zodarrim, in Newmarket during Session 14, and [[Hallsted]] of the Survivors of the Stone in Session 32. Both represent threads to the wider dwarven world that could pull Uvash toward or away from Gosterwick.
 - **Manage the debt of his own resurrection.** His death in Session 34c required a substantial financial donation to the Church of Mitra and the cooperative effort of all clerics of both Mitra and Demma in town. That social and material cost has not been fully explored as a hook.
+- A warrant has been issued for Kerbog Khan's arrest in Narsileon on charges of theft and treason, bearing the seals of The Collegium of Cinder and Keko.
 
 ## Relationships
 
@@ -61,6 +64,8 @@ He has since continued in his dual roles as front-line combat cleric and parish 
 - His AI-generated portrait shows him with a large sundial pendant and a "ROCK AND STONE" belt buckle; the reference photo used by the player is of Graham McTavish.
 - A blueprint for a proposed church layout in Gosterwick exists in the attachments.
 - Acquired the Weapon Master (Mace) advantage.
+- Acquired a fine, balanced dwarven mace (Acc/Puissance +2) named "Zodarrim's Will" (enchanted with *Affect Spirits*) and a matching chain lanyard. ([[notes/Discord Summary 2026-W29.md|Discord Summary 2026-W29]])
+- His study of *Rudishva Devices* provided critical warnings regarding the dangers of unguided experimentation with Rudishva technology.
 
 ## Appears In
 - [[sessions/Session 1 - First Visit to the Ruins of Arden Vul.md|Session 1 - First Visit to the Ruins of Arden Vul]]

@@ -21,18 +21,18 @@ Cool, light rain
 
 ## Player Characters:
 
-Ioannes Grammatikos Byzantios, Archontean cleric of Demma (Demented Avenger)
+[[pcs/Ioannes Grammatikos Byzantios.md|Ioannes Grammatikos Byzantios]], Archontean cleric of [[npcs/Demma.md|Demma]] (Demented Avenger)
 
 
-Uvash Edzuson, Dwarven cleric of Zodarrim (Cosmo)
+[[pcs/Uvash Edzuson.md|Uvash Edzuson]], Dwarven cleric of Zodarrim (Cosmo)
 
 
-Vael Sunshadow, Half-Elven mage (Kyle)
+[[pcs/Vaelethron 'Vael' Sunshadow.md|Vael Sunshadow]], Half-Elven mage (Kyle)
 
-Vallium Halcyon, Archontean fighter (Greybrown)
+[[pcs/Vallium Halcyon.md|Vallium Halcyon]], Archontean fighter (Greybrown)
 
 
-Lasselanta "Chrysalis" Ashcroft, Half-Elven mercenary martial artist (ArchonShiva)
+[[npcs/Lasselanta Chrysalis Ashcroft.md|Lasselanta "Chrysalis" Ashcroft]], Half-Elven mercenary martial artist (ArchonShiva)
 
 
 
@@ -78,7 +78,7 @@ Using a blood samples from [[npcs/Kerbog Khan.md|Kerbog Khan]]'s blood bank, Vae
 
 From the Beacon, they used the Rudishva teleporter to teleport to the Bastion, off the bottom of the Great Chasm.  Vael felt like Klibo was above him and southeast.  Next they teleported to the Rudishva prison area.  From there, Vael thought Klibo was about the sample level, and southeast.  They teleported again to the Rudishva area where they'd killed the black goo, and Vael said Klibo was down and east. They teleported to the garden island floating in the Great Chasm, and Vael felt Klibo was down and southeast.
 
-After all that teleporting, they decided to just fly down the Chasm.  Vael cast Levitation on himself and Walk on Air on everyone except Vallium (who had his [[items/Boots of Levitation.md|Boots of Levitation]]) and then the group descended until Vael thought they were on the same level as Klibo.  At that point they started exploring along the edge of the Great Chasm, starting at the southeast.  They found a natural passage into the rock.  There was a sloping passage down, which they felt went too deep, so came back up.  There was a concealed door heading north.  Vael cast Glass Wall and saw a room with some of the small round Vorantes Demons, so they didn't go that way.
+After all that teleporting, they decided to just fly down the Chasm.  Vael cast Levitation on himself and Walk on Air on everyone except Vallium (who had his [[items/Boots of Levitation.md|Boots of Levitation]]) and then the group descended until Vael thought they were on the same level as Klibo.  At that point they started exploring along the edge of the [[locations/Great Chasm.md|Great Chasm]], starting at the southeast.  They found a natural passage into the rock.  There was a sloping passage down, which they felt went too deep, so came back up.  There was a concealed door heading north.  Vael cast Glass Wall and saw a room with some of the small round Vorantes Demons, so they didn't go that way.
 
 Doubling back, they flew up a ledge, where Vael's See Invisible spell spotted a kaliyani hiding on the floor.  He didn't respond to anything they said, except by throwing a javelin at Vael.  Chrysalis parried it.  Vael cast Wall of Lightning around the kaliyani, who tried throwing more javelins through it.  Eventually they tired of the kaliyani and Vael cast Shape Air to blow it through the Wall of Lightning, doing damage.  Vallium then killed it.  They took its fangs, javelins, and silver jewelry.
 
@@ -132,7 +132,7 @@ They're planning to resume their pursuit of the Bad Neighbors.
 
 <!-- BEGIN AUTO NAV -->
 - Previous Session: [[sessions/Session 71 - Exploring the Rudishva Teleportation Network.md|Session 71 - Exploring the Rudishva Teleportation Network]]
-- Next Session: (none)
+- Next Session: [[sessions/Session 73 - The Bad Neighbors.md|Session 73 - The Bad Neighbors]]
 - Previous Discord Summary: [[notes/Discord Summary 2026-W41.md|Discord Summary 2026-W41]]
 - Next Discord Summary: [[notes/Discord Summary 2026-W42.md|Discord Summary 2026-W42]]
 - Original Source: https://dfwhiterock.blogspot.com/2026/10/dfrpg-arden-vul-session-72-shadows.html

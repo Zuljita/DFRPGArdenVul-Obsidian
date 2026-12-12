@@ -25,5 +25,7 @@ None specified.
 
 ## Notes
 Its small size and rolling ability may make it agile or difficult to hit.
+- Primarily composed of teeth and known for biting.
 
 ## Sessions
+- [[sessions/Session 4 - Cheese and Crackers and Thoth and Demons.md|Session 4 - Cheese and Crackers and Thoth and Demons]]

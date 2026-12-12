@@ -27,6 +27,7 @@ Elder giant 4-armed intelligent baboon who barters with delvers and neighboring 
 ## Roles & Influence
 - Respected elder among baboons west of the [[Hall of Judgment]].
 - Willing to trade (e.g., live goat) for safe passage or information.
+- Baboon guardian of the mirror.
 
 ## Relationships
 - [[Yamki]]: fellow baboon leader; coordinates at distance.

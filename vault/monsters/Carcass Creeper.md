@@ -26,6 +26,7 @@ None specified.
 
 ## Notes
 Often found in areas with dead bodies or carrion.
+- Have been observed using cover that evaporates during an ambush [[sessions/Session 34a - Hunting the Thane.md|Session 34a]]
 
 ## Sessions
 - [[sessions/Session 17 - Cleaning Out the Vermin.md|Session 17 - Cleaning Out the Vermin]]

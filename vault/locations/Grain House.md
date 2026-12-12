@@ -14,6 +14,8 @@ Milk for cats can be obtained here, and it is also used for purchasing food and 
 
 Fael provides concoctions for poison resistance.
 
+Fael is a half-elven druid, and the location is also home to Onyx, a disturbingly smart cat, and three feral cats.
+
 ## Sources
 - [[sessions/Session 12 - First Encounter with the Cult of Set.md|Session 12 - First Encounter with the Cult of Set]]
 - [[sessions/Session 40 - Taking Command.md|Session 40 - Taking Command]]

@@ -17,6 +17,8 @@ It features an Area of 6 and allows the holder to see through the darkness while
 
 Players are currently considering its fate.
 
+The item was discovered in a rats' nest during Session 02.
+
 ## Sources
 - [[notes/Discord Summary 2025-W12.md|Discord Summary 2025-W12]]
 - [[notes/Discord Summary 2026-W03.md|Discord Summary 2026-W03]]

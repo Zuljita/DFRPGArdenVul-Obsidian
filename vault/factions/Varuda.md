@@ -16,6 +16,9 @@ A faction of beings, including crew members of the Shining Beacon, who are allie
 - They were involved in the historical conflict surrounding the destruction of the Heqeti Upper Temple.
 - They are depicted on a stone slab alongside Rudishva and Varumani beings.
 - The stone slab depicting them contains glyphs in Rudili/Rudishva Glyphis that translate to "Shining Beacon of Glorious Heaven".
+- Varuda zombies and a Varuda Guardian statue were present during the events of Session 41.
+- Captain Leil-Jor presented awards to two Varuda during Duty Awards 6532.
+- Vaelitharon Sunshadow can recognize Varuda anatomy on sight after studying *Biological Systems: an Owner’s Manual*.
 
 ## Sources
 - [[sessions/Session 31 - I Want to Believe.md|Session 31 - I Want to Believe]]

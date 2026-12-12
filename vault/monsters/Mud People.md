@@ -22,6 +22,7 @@ None specified.
 
 ## Notes
 Their earthy composition suggests resistance to certain attacks and vulnerabilities to others. Three were encountered.
+- They have been observed lobbing hot mud balls from within their earthen forms.
 
 ## Sessions
 - [[sessions/Session 12 - First Encounter with the Cult of Set.md|Session 12 - First Encounter with the Cult of Set]]

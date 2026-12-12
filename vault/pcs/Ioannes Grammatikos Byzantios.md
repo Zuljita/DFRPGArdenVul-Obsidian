@@ -113,6 +113,12 @@ Ioannes came to [[Gosterwick]] as a trained cleric, researcher, and exorcist wit
 - He carries a Cloak of the Bat, a Salamander Amulet, Bracers of Force +3, and a Belt of Dwarvenkind — equipment accumulated over 55+ sessions of increasingly dangerous operations.
 - His Propaganda-15 has been actively deployed to seed enthusiasm for the [[locations/Forum of Set.md|Goblin Forum]]'s commercial potential among Gosterwick merchants.
 - Research into *Thorcin Poisons and Their Cures* revealed a collection of 93 potions that may serve as a foundation for learning poisons.
+- Conducted research into several recovered texts, including *Set Theology* and a legal writ regarding the arrest of Kerbog Khan.
+- Conducted research into *The Theskelonia*, *Dogmatics of Father Set*, and the *Diary of Constantius*.
+- Conducted research into *Nonsense Scribbles*, which remained indecipherable even when subjected to the *Gift of Letters* spell.
+- A legal writ regarding the arrest of Kerbog Khan authorizes Asrotelion to apprehend Cerbactos (Kerbog Khan) for theft and treason in Narsileon, bearing the seals of The Collegium of Cinder and Keko.
+- Research into *Craas's Ledger* revealed a 175-year history of faction tributes, noting that the Azure Knights and Lady Alexia have failed to pay.
+- Studied *Laelius's Linguistic Primer* and a *Translation of 250 Rudishva Glyphs to Mithric*, noting the extreme difficulty of mastering the alien Rudishva tongue.
 
 ## Portraits
 - ![[attachments/discord/Ioannes character updates/1354658076149420112-adventurer.jpeg]] — A character portrait of Ioannes.

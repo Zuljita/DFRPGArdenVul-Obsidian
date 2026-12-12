@@ -28,6 +28,9 @@ The [[locations/Waterfall.md|Waterfall]]
 - The party used magical flight to ascend from the well back to the surface.
 - The area contains a magic pool that can cause poisoning. ([[sessions/Session 22 - The Oracle of Thoth and The Litany of Light.md|Session 22]])
 - A small room contains benches and a Mithric inscription: 'Let the Faithful Render Honor and Glory to the Light Which Reveals All'. [[sessions/Session 18 - Back Down the Well of Light.md|Session 18]]
+- The [[items/Thothian Teleportation Ring.md|Thothian Teleportation Ring]] can be used to visit the well to deliver food to Yamki.
+- Performing the Litany of Light at the bottom of the well can grant See Secrets [[sessions/Session 58 - Vertical Exploration.md|Session 58]]
+- The party earned the 'Iconic Location' achievement for being the first to find the well, having previously only discovered its top. [[sessions/Session 3 - Dragons and Baboons and Beastmen, Oh My!.md|Session 3]]
 
 ## Maps
 - ![[attachments/discord/screenshots/1494877749725364234-image.png]] — A dungeon map showing the West of Well of Light and surrounding chambers.

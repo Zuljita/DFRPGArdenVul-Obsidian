@@ -22,3 +22,4 @@ TBD
 - Sending a Wizard Eye into the black portal resulted in an immediate loss of contact ([[sessions/Session 8a - Never Trust a Scorpion.md|Session 8a - Never Trust a Scorpion]])
 - As of Session 16, using the teleporter has worked three times in a row.
 - During an encounter with spherical demons, one escaped through the black portal and another disappeared into it.
+- The Selket statue can also serve as a teleporter to the Great Hall (beastmen) [[notes/All the Ways the PCs Know They Can Go in Arden Vul.md|All the Ways...]]

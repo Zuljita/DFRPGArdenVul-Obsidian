@@ -65,6 +65,11 @@ Mariposa is Chrysalis's monkey familiar. A gargoyle in the Great Hall swooped at
 - [[sessions/Session 42a - Neferet.md|Session 42a - Neferet]]
 - [[sessions/Session 42b - Neferet and the Wraiths.md|Session 42b - Neferet and the Wraiths]]
 - [[sessions/Session 13 - Yrtol and the Turtle.md|Session 13 - Yrtol and the Turtle]]
+- [[sessions/Session 72 - Shadows.md|Session 72 - Shadows]]
+- [[sessions/Session 69 - Clearing the Path to the Forum.md|Session 69 - Clearing the Path to the Forum]]
+- [[sessions/Session 48 - Thothian Teleportation Rings.md|Session 48 - Thothian Teleportation Rings]]
+- [[sessions/Session 17 - Cleaning Out the Vermin.md|Session 17 - Cleaning Out the Vermin]]
+- [[sessions/Session 30 - The Tomb of Theskalon.md|Session 30 - The Tomb of Theskalon]]
 
 ## Earlier Appearances
 - [[sessions/Session 2 - Halfling Rent-Seekers.md|Session 2 - Halfling Rent-Seekers]]

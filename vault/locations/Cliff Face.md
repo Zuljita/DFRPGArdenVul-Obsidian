@@ -19,6 +19,8 @@ A steep exterior approach beneath the ruins of [[locations/Arden Vul.md|Arden Vu
 - The waterfall beneath the Cliff Face features a plunge pool that leads to Arden Vul.
 - During Session 15, the party reached the Cliff Face without encountering anything more interesting than wild goats.
 - Baskets are located on the cliff face.
+- Records indicate an elite military cult attempted to replicate the Twelve Labors of Arden within the cliff faces of Arden Vul. [[notes/Discord Summary 2026-W02.md|Discord Summary 2026-W02]]
+- There is a cave with a fire pit about halfway up the cliff face. [[lore/Winding Stair.md|Winding Stair]]
 
 ## Sessions
 - [[sessions/Session 5 - Parleys and The Great Cavern.md|Session 5 - Parleys and The Great Cavern]]

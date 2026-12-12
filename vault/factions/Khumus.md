@@ -22,7 +22,10 @@ TBD
 ## Notes
 TBD
 - Khumus is a native language for Humans and Half-Elves.
+- Ioannes used *Gift of Letters* to translate Khumus writing, revealing the warning: "Caution: Bone Fractures."
 
 ## Members
+- Wotar the Puny (spear fighter)
+- Qid of Qon (wizard)
 
 ## Sessions

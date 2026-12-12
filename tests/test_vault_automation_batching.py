@@ -603,6 +603,161 @@ class PolishVerifierTests(unittest.TestCase):
             self.assertEqual(payload["paths"]["vault/npcs/Rejected.md"]["status"], "rejected")
             self.assertEqual(payload["paths"]["vault/npcs/Unchanged.md"]["status"], "unchanged")
 
+    def test_polish_assemble_repairs_omitted_frontmatter_and_partial_batch_writes(self):
+        original = "---\ntitle: Example\ntags: [npc]\n---\n\n# Example\n\n## Notes\n\nOriginal [[npcs/Target.md|Target]].\n"
+        # LLM omits YAML frontmatter and H1, returning only the H2 section
+        rewritten_no_fm = "## Notes\n\nPolished [[npcs/Target.md|Target]].\n"
+        assembled, err = va._assemble_polished_article(original, rewritten_no_fm)
+        self.assertIsNone(err)
+        self.assertIsNotNone(assembled)
+        self.assertTrue(assembled.startswith("---\ntitle: Example\ntags: [npc]\n---\n\n# Example\n"))
+        self.assertIn("Polished [[npcs/Target.md|Target]].", assembled)
+
+
+class DataQualityOptimizationTests(unittest.TestCase):
+    def setUp(self):
+        self.tempdir = tempfile.TemporaryDirectory()
+        self.root = Path(self.tempdir.name)
+        self.vault = self.root / "vault"
+        self.automation = self.root / "data" / "automation"
+        for folder in ("npcs", "items", "library", "sessions", "notes", "lore", "pcs"):
+            (self.vault / folder).mkdir(parents=True)
+        (self.automation / "proposals").mkdir(parents=True)
+        self.patchers = [
+            patch.object(va, "ROOT", self.root),
+            patch.object(va, "VAULT", self.vault),
+            patch.object(va, "AUTOMATION_DIR", self.automation),
+        ]
+        for p in self.patchers:
+            p.start()
+
+    def tearDown(self):
+        for p in reversed(self.patchers):
+            p.stop()
+        self.tempdir.cleanup()
+
+    def test_h3_and_wikilinked_target_section_append(self):
+        text = (
+            "---\ntitle: Arden\n---\n# Arden\n\n"
+            "## History & Lore\n\nIntro.\n\n"
+            "### The Twelve Labours of [[npcs/Arden.md|Arden]]\n"
+            "A book guide.\n\n"
+            "## Discord Insights\n- Fact.\n"
+        )
+        new_text, changed, reason = va.apply_article_edit_to_text(
+            text,
+            {
+                "addition_type": "append_bullet_to_section",
+                "target_section": "The Twelve Labours of Arden",
+                "proposed_text": "- Authored in Archontean by Anonymous.",
+            },
+        )
+        self.assertTrue(changed)
+        self.assertEqual(reason, "appended bullet")
+        self.assertIn(
+            "A book guide.\n- Authored in Archontean by Anonymous.\n\n## Discord Insights",
+            new_text,
+        )
+
+    def test_hierarchy_of_truth_rejects_circular_entity_citations(self):
+        (self.vault / "sessions" / "Session 1.md").write_text("# Session 1\n", encoding="utf-8")
+        (self.vault / "notes" / "Discord Summary 2026-W01.md").write_text("# Summary\n", encoding="utf-8")
+        (self.vault / "lore" / "Rudishva.md").write_text("# Rudishva\n", encoding="utf-8")
+        (self.vault / "pcs" / "Vael Changelog Thread Export.md").write_text("# Vael\n", encoding="utf-8")
+        (self.vault / "npcs" / "Arden.md").write_text("# Arden\n", encoding="utf-8")
+        (self.vault / "library" / "Twelve Labors of Arden.md").write_text("# Book\n", encoding="utf-8")
+
+        self.assertTrue(va.is_citable_article_source("vault/sessions/Session 1.md"))
+        self.assertTrue(va.is_citable_article_source("vault/notes/Discord Summary 2026-W01.md"))
+        self.assertTrue(va.is_citable_article_source("vault/lore/Rudishva.md"))
+        self.assertTrue(va.is_citable_article_source("vault/pcs/Vael Changelog Thread Export.md"))
+        self.assertFalse(va.is_citable_article_source("vault/npcs/Arden.md"))
+        self.assertFalse(va.is_citable_article_source("vault/library/Twelve Labors of Arden.md"))
+        self.assertTrue(va.is_citable_article_source("vault/npcs/Arden.md", allow_derived=True))
+
+    def test_walk_step_cooldown_and_cursor_prevent_infinite_loop(self):
+        for i in range(6):
+            (self.vault / "npcs" / f"NPC_{i}.md").write_text(
+                f"---\ntitle: NPC_{i}\ntags: [npc]\n---\n# NPC_{i}\n\n## Notes\nStub.\n",
+                encoding="utf-8",
+            )
+        now = va.datetime(2026, 10, 21, 12, 0, tzinfo=va.timezone.utc)
+        first_paths, meta1 = va.select_walk_step_articles(
+            limit=3, newest_first=True, cooldown_hours=72.0, now=now
+        )
+        first_rels = [p.relative_to(self.root).as_posix() for p in first_paths]
+        self.assertEqual(len(first_rels), 3)
+        self.assertGreaterEqual(meta1["cursor_selected"], 1)
+
+        va.update_walk_rotation(first_rels, {}, {}, attempted_at=now)
+
+        # Next hour: the 3 already-walked articles must be deferred by cooldown
+        second_paths, meta2 = va.select_walk_step_articles(
+            limit=3,
+            newest_first=True,
+            cooldown_hours=72.0,
+            now=now + va.timedelta(hours=1),
+        )
+        second_rels = [p.relative_to(self.root).as_posix() for p in second_paths]
+        self.assertEqual(len(second_rels), 3)
+        self.assertEqual(set(first_rels) & set(second_rels), set())
+        self.assertGreaterEqual(meta2["cooldown_deferred"], 2)
+
+    def test_inline_context_sessions_and_appears_in_loaded_in_round2(self):
+        session_file = self.vault / "sessions" / "Session 27 - Tomb of Ptoh-Ristus.md"
+        session_file.write_text(
+            "---\ntitle: Session 27\n---\n# Session 27\n\nPtoh-Ristus wielded a bronze sceptre.\n",
+            encoding="utf-8",
+        )
+        npc_file = self.vault / "npcs" / "Ptoh-Ristus.md"
+        npc_file.write_text(
+            "---\ntitle: Ptoh-Ristus\ntags: [npc]\nappears_in:\n  - Session 27 - Tomb of Ptoh-Ristus\n---\n"
+            "# Ptoh-Ristus\n\n## Notes\n\nStub.\n",
+            encoding="utf-8",
+        )
+        initial_chunk = {
+            "path": "vault/notes/Discord Summary 2026-W01.md",
+            "section": "Lore",
+            "kind": "summary",
+            "text": "Ptoh-Ristus was mentioned briefly.",
+        }
+        round1 = {
+            "research_queries": [],
+            "context_sessions": ["Session 27"],
+            "proposals": [],
+        }
+        round2 = {
+            "research_queries": [],
+            "context_sessions": [],
+            "proposals": [
+                {
+                    "addition_type": "append_bullet_to_section",
+                    "target_section": "Notes",
+                    "proposed_text": "- Wielded a bronze sceptre in [[sessions/Session 27 - Tomb of Ptoh-Ristus.md|Session 27]].",
+                    "rationale": "Stated in full session recap.",
+                    "sources": [
+                        {
+                            "path": "vault/sessions/Session 27 - Tomb of Ptoh-Ristus.md",
+                            "section": "Full Recap",
+                            "excerpt": "Ptoh-Ristus wielded a bronze sceptre.",
+                        }
+                    ],
+                }
+            ],
+        }
+        with (
+            patch.object(va, "gather_article_research_chunks", return_value=[initial_chunk]),
+            patch.object(va, "gather_private_discord_hints", return_value=[]),
+            patch.object(va, "llm_chat_json", side_effect=[round1, round2]) as mock_llm,
+        ):
+            proposals = va.build_article_edit_proposals(article_paths=[npc_file], limit=1)
+
+        self.assertEqual(mock_llm.call_count, 2)
+        round2_prompt = mock_llm.call_args_list[1][0][0]
+        self.assertIn("Ptoh-Ristus wielded a bronze sceptre.", round2_prompt)
+        self.assertEqual(len(proposals), 1)
+        self.assertIn("bronze sceptre", proposals[0].proposed_text)
+
 
 if __name__ == "__main__":
     unittest.main()

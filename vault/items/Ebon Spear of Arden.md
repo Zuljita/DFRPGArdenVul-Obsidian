@@ -16,5 +16,6 @@ tags:
 ## Properties
 
 ## Known History
+- Was the actual spear wielded by Arden when she was a mortal warrior hero, thousands of years ago.
 
 ## Sessions

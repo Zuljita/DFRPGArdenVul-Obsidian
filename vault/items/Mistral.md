@@ -23,6 +23,8 @@ It had remained silent until recently.
 It is currently carried by Vallium in Larel's Sack.
 - The scimitar was originally found months prior to Session 61.
 - The chest in which Mistral was found was located in the bridge of the Beacon.
+- It is currently stored in a secure location alongside Cers and an unnamed eye-bladed sword, positioned such that they are "staring at each other".
+- Unlike the unnamed eye-bladed sword, Mistral does not possess visible eyes.
 
 ## Sources
 - [[notes/Discord Summary 2026-W30.md|Discord Summary 2026-W30]]

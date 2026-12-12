@@ -38,6 +38,10 @@ Thothian Teleportation Rings are magical devices created by the priests of [[Tho
 - Some rings are part of larger networks (e.g., the Beacon teleporter network)
 - Arcanum was used to enrich or enhance the glass activation squares
 - Removing a colored glass square can cause the shimmering field of a teleportation circle to disappear.
+- A network of circles exists where destinations can be reached by dialing six-colour codes, as catalogued by Vallium.
+- The network includes destinations such as Archon's Palace, Citadel Donjon Cellar, and the Hall of Seeing.
+- The network was mapped by testing combinations of colored glass squares using Scry Gate spells and a Returning Pebble equipped with Continual Light and Trace.
+- The network also includes destinations such as the Glory of Thoth, the Summoning Chamber, and the Sanctum of Thoth.
 
 ## Historical Context
 - Created by Thothian priests for transportation and communication

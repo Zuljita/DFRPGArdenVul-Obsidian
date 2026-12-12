@@ -29,6 +29,8 @@ An ancient, banned religious faction devoted to [[npcs/Set.md|Set]]. The group r
 - During [[sessions/Session 43c - Looting the Cult of Set.md|Session 43c]], the party took one acolyte and one cultist prisoner after finding them hiding.
 - During the looting of the cult, one acolyte and one cultist were found hiding and taken prisoner.
 - The Settites' vault contained a bipedal boar construct.
+- Evidence suggests the [[factions/Cult of Set.md|Cult of Set]] was bribed to suppress information regarding the potential illegitimacy of Emperor Marcion V. ([[notes/Discord Summary 2026-W21.md|Discord Summary 2026-W21]])
+- The *Account of Cult of Set* was written by Helena of Archontos. ([[notes/Discord Summary 2026-W34.md|Discord Summary 2026-W34]])
 
 ## Sessions
 - [[sessions/Session 12 - First Encounter with the Cult of Set.md|Session 12 - First Encounter with the Cult of Set]]

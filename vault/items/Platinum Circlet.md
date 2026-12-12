@@ -2,6 +2,8 @@
 tags:
   - session/3
   - item
+aliases:
+  - Ghost's Circlet
 ---
 
 # Platinum Circlet

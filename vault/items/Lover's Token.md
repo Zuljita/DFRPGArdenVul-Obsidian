@@ -17,3 +17,4 @@ The connection lasts until the hour expires or the token is broken.
 ## Sources
 - [[notes/Discord Summary 2025-W29.md|Discord Summary 2025-W29]]
 - [[Party Armory.md|Party Armory]]
+- [[sessions/Session 56 - War Against Kerbog Khan.md|Session 56 - War Against Kerbog Khan]]

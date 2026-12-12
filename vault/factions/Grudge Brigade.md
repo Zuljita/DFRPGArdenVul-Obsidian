@@ -53,6 +53,7 @@ As an information broker, Coinbase has access to the undercurrents of Gosterwick
 - [[pcs/grudge-brigade/Ashe Maykum.md|Ashe Maykum]] is frequently hired by the Right for Riches Company for expeditions into Arden Vul.
 
 ## Notes
+- The Grudge Brigade has acquired a Staff of Power.
 
 ## Sessions
 

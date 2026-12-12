@@ -27,3 +27,4 @@ A woman found living behind the waterfall, initially appearing as a dirty, starv
 - Is currently volunteering at the House of the Gods.
 - Survived in the caves for several years by fishing.
 - Traded her "seeing belt" (a Belt of Dwarvenkind) to the party for food and rescue; the belt granted Night Vision, extra fatigue points, extra lifting strength, and poison resistance.
+- Her *Cure Insanity* spell was funded by a $400 donation from Uvash Edzuson to the Temple of Mitra.

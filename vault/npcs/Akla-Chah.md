@@ -35,6 +35,7 @@ The Beacon's facility relies on her machine for food and drink.
 - **Nataraja Properties:** The owner of the statue can perceive through its eyes.
 - The facility's [[Nutri-vore 2500]] dispenses nutritional cakes and Rudishva aquavit.
 - Uses reading materials provided by [[npcs/Basil.md|Basil]] and the party.
+- **Communication Tracking:** The ship computer tracks Rudishva Communication Bracelets via Akla-Chah for emergency paging of the party.
 
 ## Notes
 - In [[sessions/Session 33 - Nyema.md]], [[Stamelis]] was brought to the [[Beacon]] to keep her company.

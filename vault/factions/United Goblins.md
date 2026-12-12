@@ -16,15 +16,19 @@ Following the defeat of [[Plumthorn's Halflings]], the [[Halls of Thoth]] have b
 
 The territory encompasses the Wet Caves and Goblintown.
 
+Passage through their territory is permitted provided donations of food, alcohol, or coin are made.
+
 ## Members
 - [[npcs/Larakim.md|Larakim]]
 - [[npcs/Harab.md|Harab]]
 - [[npcs/Killick.md|Killick]]
 - [[npcs/Palestrim.md|Palestrim]]
+- [[npcs/Temrin.md|Temrin]]
 
 ## Sessions
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]
 - [[sessions/Session 36 - Rescuing Deino's Kids.md|Session 36 - Rescuing Deino's Kids]]
+- [[sessions/Session 45 - Purple Mist and the Drowned Canyon.md|Session 45 - Purple Mist and the Drowned Canyon]]
 
 ## Sessions
 

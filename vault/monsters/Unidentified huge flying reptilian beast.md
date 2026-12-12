@@ -22,5 +22,6 @@ None.
 
 ## Notes
 Thought to be [[Craastonistorex]].
+- Has a distinctive tail barb.
 
 ## Sessions

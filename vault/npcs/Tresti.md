@@ -37,6 +37,8 @@ Tresti Iredell is a Half-Elven mage who was originally encountered as a prisoner
 - **Apartment monitoring**: Tresti is usually home and agreed to use the Message spell to alert the party if she detects any intruders in their apartment area. This was valuable after the Jarnno the False apartment break-in.
 - She later sent a Message to Ioannes when Onyx the cat arrived at the Rarities Factor (Session 41), saying she'd check the Arcane Practitioners' Club.
 - Has been encountered at [[locations/Muddy Puddle.md|Muddy Puddle]] as part of the Second Chance Company.
+- Her spellbook was duplicated by Vaelitharon Sunshadow (Discord Summary 2026-W12).
+- Met with Vaelitharon Sunshadow regarding Wicktrimmer's absence (Discord Summary 2026-W06).
 
 ## Services Available
 - Utility spellcasting (Message spells, monitoring)

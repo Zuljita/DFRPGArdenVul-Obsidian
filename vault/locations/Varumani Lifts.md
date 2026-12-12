@@ -21,6 +21,8 @@ related_entities:
 ## Summary
 The Varumani Lifts are a mechanical lift system operating within the [[locations/Great Chasm.md|Great Chasm]], operated by [[Varumani]] staff. They allow travel between multiple levels of the Chasm, including the Arena level, the Varumani level, and the floating garden island. The Lifts also have cross-chasm ferry service to the garden island and to the far (west) side of the Chasm.
 
+They are controlled alongside the Varumani Market by the [[factions/Varumani.md|Varumani]].
+
 ## Structure
 
 ### Upper Lift Station (Sundered Span Level)
@@ -50,6 +52,7 @@ The Varumani Lifts are a mechanical lift system operating within the [[locations
 - **Ogre guards** prevent entry into Varumani territory (to the west) without a passport.
 - The officer-in-charge said they might not be issuing any more passports and would ask the thegn.
 - A staircase descends further down the Chasm wall from this level.
+- The cross-chasm ferry operators require payment even if passengers attempt to hang from the cables.
 
 ## Passports
 A Varumani Passport (discovered in Session 45 as a Rudishva plasteel card with a Varumani image on one side) is required to enter actual Varumani territory. Riding the Lifts does not require a passport — just payment.
