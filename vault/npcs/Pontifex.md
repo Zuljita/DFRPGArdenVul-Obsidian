@@ -23,5 +23,6 @@ Hostile.
 - [[sessions/Session 22.5 Interlude - Bonus Downtime Recap.md|Session 22.5 Interlude - Bonus Downtime Recap]]
 
 ## Notes
-The [[npcs/Pontifex.md|Pontifex]] issued a bounty for $2,500 each for the capture or kill of [[Vael]], [[Ioannes]], [[Michael]], [[Uvash]], [[Vallium Halcyon]], and [[Susarra]].
-- Bounty hunters are instructed to show the bounty letter to the [[npcs/Duty Deacon.md|Duty Deacon]] to get in contact with them.
+The [[npcs/Pontifex.md|Pontifex]] issued a bounty for $2,500 each for the capture or kill of [[pcs/Vaelethron 'Vael' Sunshadow.md|Vael]], [[pcs/Ioannes Grammatikos Byzantios.md|Ioannes]], [[Michael]], [[pcs/Uvash Edzuson.md|Uvash]], [[pcs/Vallium Halcyon.md|Vallium Halcyon]], and [[npcs/Susarra.md|Susarra]] (delivered to Grudge Brigade HQ and sold by [[pcs/grudge-brigade/Coinbase.md|Coinbase]] to Vael for $3,000 total).
+- Bounty hunters were instructed to carry the letter as a pass and show it to the [[npcs/Duty Deacon.md|Duty Deacon]] at the [[locations/Forum of Set.md|Forum of Set]] to alert the [[npcs/Pontifex.md|Pontifex]].
+- **Status:** Resolved following the destruction of the [[factions/Cult of Set.md|Cult of Set]] (Sessions 43a–43c).

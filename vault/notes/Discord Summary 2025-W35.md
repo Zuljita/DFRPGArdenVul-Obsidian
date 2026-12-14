@@ -55,7 +55,7 @@ The peace of Gosterwick was shattered by the discovery of the headless corpse of
 * **The Murder of Susarra:** The victim was killed via decapitation using a large axe; the attacker was noted to be unskilled, as evidenced by multiple strikes and damage to the bedding (Investigation at Yellow Cloak Inn).
 * **The Cult of Set:** Historically significant as a banned religion; followers utilize "Was" sticks, "Set animals" (described as weird, mean dogs with square ears), and red scale armor (Research by Ioannes). A Temple of Set is known to have existed within Arden Vul.
 * **Newmarket Rumors:** The Tower of the Ape is owned by the reclusive wizard Tikun Thane; rumors suggest the presence of white-furred apes within the tower (Information from Lillian).
-* **The Bounty:** A letter exists, purchased from the broker Coinbase, offering $2,500 per person to capture or kill the members of the Grudge Brigade: Vael, Ioannes, Michael, Uvor, Vallium, and Susarra. The letter serves as a pass for the Duty Deacon in the Forum of Arden Vul (Information from Coinbase).
+* **The Bounty:** A letter received at Grudge Brigade HQ and purchased by Vael from the broker [[pcs/grudge-brigade/Coinbase.md|Coinbase]] (initially for $2,500 plus a discretionary tip, later settled at $3,000 total) offers $2,500 per person to capture or kill the members of the [[factions/Right for Riches Company.md|Right for Riches Company]] and [[npcs/Susarra.md|Susarra]]: Vael, Ioannes, Michael, Uvash, Vallium, and Susarra (notably naming Vallium despite his disguise during the temple raid). The letter instructs bounty hunters to bring them or their remains to the [[locations/Forum of Set.md|Forum of Set]] in Arden Vul and show the letter as a pass to the [[npcs/Duty Deacon.md|Duty Deacon]], who will alert the [[npcs/Pontifex.md|Pontifex]]. (Resolved following the destruction of the Cult of Set.)
 
 ## 4. World Rulings
 * **Training Restrictions:** Training for skills or spells is unavailable if the company is rushing back to the dungeon to pursue an and active lead.
@@ -73,7 +73,7 @@ The peace of Gosterwick was shattered by the discovery of the headless corpse of
 * **Potential Reconnaissance:** The company may visit the Ruined Watchtower to seek an audience with the ghost Yrtol.
 
 ## 6. Unresolved Threads
-* **The Bounty Hunter:** Who is behind the $2,500 bounty on the Grudge Brigade?
+* **The Bounty Hunter:** Who is behind the $2,500 bounty on the Right for Riches Company and Susarra? *(Resolved: issued by the Cult of Set / Pontifex; Cult of Set later destroyed.)*
 * **The Killer's Identity:** Does the *Trace* lead to a known mercenary or a member of the Cult?
 * **The Tower of the Ape:** What secrets does Tikun Thane hold, and are the white apes a permanent fixture of his tower?
 * **The Forum of Set:** Is the rumored Forum still active within the ruins of Arden Vul?
