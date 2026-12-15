@@ -24,11 +24,13 @@ Passage through their territory is permitted provided donations of food, alcohol
 - [[npcs/Killick.md|Killick]]
 - [[npcs/Palestrim.md|Palestrim]]
 - [[npcs/Temrin.md|Temrin]]
+- [[npcs/Gribble.md|Gribble]]
 
 ## Sessions
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]
 - [[sessions/Session 36 - Rescuing Deino's Kids.md|Session 36 - Rescuing Deino's Kids]]
 - [[sessions/Session 45 - Purple Mist and the Drowned Canyon.md|Session 45 - Purple Mist and the Drowned Canyon]]
+- [[sessions/Session 42a - Neferet.md|Session 42a - Neferet]]
 
 ## Sessions
 

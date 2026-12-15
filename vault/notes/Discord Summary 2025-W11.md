@@ -26,7 +26,7 @@ source_week: week-ending-2025-03-21-2300-central
 **Subject:** Loot Distribution, Gosterwick Infrastructure, and Mercenary Reconstitution
 
 ## 1. Summary
-This week focused on the complex logistics of distributing spoils from the recent delve to maximize character point (CP) gains for the company. Significant progress was made in establishing the operational framework for the Grudge Brigade within Gosterwick, including the utilization of the Arcane Practitioners Club and the identification of various magical artifacts. The party successfully navigated the "knapsack problem" of loot management, balancing the retention of valuable gear against the necessity of reaching a gross haul threshold for bonus XP.
+This week focused on the complex logistics of distributing spoils from the recent delve to maximize character point (CP) gains for the company. Significant progress was made in establishing the operational framework for the adventuring party (Right for Riches Company) within Gosterwick, including the utilization of the Arcane Practitioners Club and the identification of various magical artifacts. The party successfully navigated the "knapsack problem" of loot management, balancing the retention of valuable gear against the necessity of reaching a gross haul threshold for bonus XP.
 
 ## 2. Events & Actions by Character
 
@@ -36,34 +36,45 @@ This week focused on the complex logistics of distributing spoils from the recen
 * **Equipment Changes:** Retained a suit of dwarf-sized mail.
 
 **Ioannes Grammatikos Byzantios**
-* **Town Actions:** Utilized the Arcane Practitioners Club laboratory to identify powdered Major Healing potions (achieved by recognizing the scent upon adding water); performed preliminary inspections of various looted armors.
-* **Character Advancement:** Spent a point in Research (at the $40 rate via his Mage piece) and a point in Hiking (obtained at no cost due to recent use).
+* **Town Actions:** Utilized the Arcane Practitioners Club laboratory to identify powdered Major Healing potions (achieved by recognizing the scent upon adding water).
+* **Character Advancement:** Spent a point in Research (paying the $80 non-Piece training rate per GM ruling) and a point in Hiking (obtained at no cost due to recent use).
 * **Equipment Changes:** Retained one medium shield from the loot haul; intends to sell his small shield for $16 to assist with party funds.
 
-**Vaelitharon "Vael" Sunshadow**
-* **Town Actions:** Undertook a lesson in Weapon and Armor Appreciation with Torunn the Smith to distinguish between Good, Fine, and Dwarven quality craftsmanship.
-* **Character Advancement:** Planning future training in identification-based skills, specifically Merchant and Connoisseur (Weapons), to improve loot valuation.
+**Vaelethron "Vael" Sunshadow**
+* **Town Actions:** Undertook a lesson in Weapon and Armor Appreciation with Torunn the Smith to distinguish between Good, Fine, Balanced, and Dwarven quality craftsmanship. Used Connoisseur (Weapons) to inspect the looted weapons, boots, and armors (finding the warhammer, shortswords, and most armor to be normal quality, identifying the boots as Fine and magical, and remaining uncertain about one suit of scale armor). Joined the Arcane Practitioners Club ($13/week).
+* **Character Advancement:** Spent 4 CP ($160 training) to acquire Connoisseur (Weapons), Connoisseur (Luxuries), *Lend Energy*, and *Recover Energy*; planning further training in identification skills such as Merchant.
 
-**Thorne Lasselanta Ashcroft (Mercenary)**
+**Ethereum "Coinbase" Thuringwador (Grudge Brigade Mercenary)**
+* **Roster Debut:** Introduced as the elven illusionist founder and leader of the Grudge Brigade, possessing Very Wealthy, the stalwart shield *Blockchain*, and the illusory golem *Spectral Binding Force*.
+
+**Lasselanta "Chrysalis" Ashcroft (Mercenary, formerly Thorne)**
 * **Equipment Changes:** Presented a new combat profile for the company's next deployment; noted to wield dual long staves with specialized parrying capabilities at range 2-3. The mercenary's spear is equipped with a $880 power item providing 7 FP.
 
 ## 3. Lore & Discoveries
-* **Gosterwick Infrastructure:** The town is a burgeoning "boom town" expanded by Lady Alex_Alexia and the Knights of the Azure Shield. Key locations include the Yellow Cloak Inn (managed by Margot the Red), Torunn the Smith, and the Arcane Practitioners Club (APC).
+* **Gosterwick Infrastructure:** The town is a burgeoning "boom town" expanded by Lady Alexia and the Knights of the Azure Shield. Key locations include the Yellow Cloak Inn (managed by Margot the Red), The Stunned Acolyte (a much more expensive inn frequented by the wealthy), Torunn the Smith, moneychanger Jeremias Smalleaf (who deals in coins and gems, lends money, and identifies well-known coins for free), and the Arcane Practitioners Club (APC).
 * **The Arcane Practitioners Club (APC):** A facility providing alchemy labs, research libraries, and magical training/identification services. Membership is $13 per week ($50/month). Notable members include Pelteon and Lyssandra. The club can recharge Mage power items.
+* **Elven Religion:** Elves in this setting do not have organized religion or clerics (an elven character with the *Excommunicated* disadvantage must instead be abhorred by human religions).
+* **Pyramid Stairs Graffiti:** Archontean graffiti discovered on the stairs in the Pyramid reads: *"I told Robin not to touch the eyes. Now his picks are mine."*
 * **Rumors & Legends:**
     * A goblin named Gog resides in a grotto near the arena and trades information for beastman meat.
-    * A chamber in the Upper Halls may contain a horn through through which the god Thoth speaks.
+    * A chamber in the Upper Halls may contain a horn through which the god Thoth speaks.
     * The "Cavern of Blood" holds the remains of six lost legionary cohorts from 250 years ago.
     * A troll named Bedara is currently missing, sought by a hunter near the troll market.
 
 ## 4. World Rulings
-* **Training Costs:** Training in skills listed on a character's "Piece" costs $40 per point; all other training costs $80 per point. Training is free if the GM rules it was not needed due to recent use.
+* **Training Costs:** Training in skills explicitly listed on a character's "Piece" costs $40 per point; all other training costs $80 per point. Training is free if the GM rules it was not needed due to recent use.
+* **Lifting ST Cap:** Lifting ST is capped at 3 levels above base ST (plus up to 2 additional levels for dwarves).
 * **Loot XP Thresholds:** For the current expedition, a gross haul of $7,800 is required to achieve a 2-XP bonus. The threshold increases as characters gain CP.
-* **Loot Valuation:** Items sold immediately to non-party members yield 4/10 (40%) of retail value (unless the seller possesses Wealth). Items kept by the party for utility or future use are valued at 2/10 (20%) for XP calculation purposes.
+* **Loot Valuation:** Items sold immediately to non-party members yield 4/10 (40%) of retail value (unless the seller possesses Wealth). Kept mundane items grant 0 XP; only kept "special" items grant partial XP using a separate GM-assigned value (none of the Session 1 items qualified).
+* **Very Wealthy Mercenary Loot-XP Rules:** A Very Wealthy mercenary only boosts party loot XP if they participated in that delve, and PCs only earn XP on the portion of sale proceeds they actually receive (e.g., Coinbase putting 70% into the party pool). Loot cannot be stashed in the dungeon or held offscreen to sell later for XP with a Very Wealthy mercenary, though hiring one in advance for a delve expected to yield a large hoard is permitted.
 * **Magic Item Identification:** Alchemy rolls can identify well-known potions without a lab; however, unknown or complex magical items require professional identification via the APC or specialized skills.
 * **Levitation Constraints:** The *Levitation* spell only functions on living targets. The mana cost is determined by the total weight of the target and all carried equipment.
 
 ## 5. Item Intelligence
+* **45 Ancient Gold Solidi:**
+    * **Properties/Value:** Large ancient gold coins valued by gold content at $100 each ($4,500 total), identified for free by moneychanger Jeremias Smalleaf. Coins yield 100% value toward XP without needing to be sold.
+* **Mage Scroll of Curse Item:**
+    * **Properties/Handling:** A spell scroll for a new spell with *Enchant* as a prerequisite (making it not readily learnable by PCs in DFRPG). Lyssandra of the APC wants to buy it to add to her spell collection.
 * **Boots of Subtlety:**
     * **Properties:** Fine DR2 leather boots that magically resize to fit the wearer. They are cursed with a reduction in pain perception; the wearer perceives injuries as only 2/3 as severe as they actually are, which reduces shock penalties but risks fatal underestimation of wounds.
     * **Provenance/Value:** The actual offer from Lyssandra was $800 (40% of the $2,000 "book value").

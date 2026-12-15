@@ -35,6 +35,7 @@ TBD
 ## Notes
 - [[Ashe Maykum]] is an [[npcs/Imperial Goblin.md|Imperial Goblin]].
 - [[npcs/Dobby.md|Dobby]] was an Imperial Goblin thief.
+- Frigg was an Imperial Goblin wizard and an apprentice to Vul.
 
 ## Sessions
 - [[sessions/Session 49 - Demons and Mummies.md|Session 49 - Demons and Mummies]]

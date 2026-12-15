@@ -42,6 +42,8 @@ TBD
 - Critical successes for Carousing rumors should be directed toward the Tower of the Ape. [[locations/Tower of the Ape.md|Tower of the Ape]] [[notes/Discord Summary 2025-W25.md|Discord Summary 2025-W25]]
 - The Temple of Thoth is the destination for Lillian to deliver a letter of introduction. [[locations/Temple of Thoth.md|Temple of Thoth]] [[notes/Discord Summary 2025-W34.md|Discord Summary 2025-W34]]
 - Lord Burdock holds Newcastle near Newmarket. [[notes/Discord Summary 2026-W35.md|Discord Summary 2026-W35]]
+- There is widespread speculation that Lord Burdock intends to invade Newmarket when the twenty-year peace treaty expires next year.
+- Pelteon has traveled to Newmarket via Wicktrimmer’s flying disk to procure supplies and books for the Arcane Practitioners' Club.
 
 ## Discord Insights
 

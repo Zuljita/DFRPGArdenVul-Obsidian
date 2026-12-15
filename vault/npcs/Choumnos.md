@@ -26,6 +26,8 @@ His recent enslavement was facilitated by the use of the Collar of Servitude.
 
 He has requested that overdue books from the Royal Library be returned to him.
 
+He has been the Castellan of the Tower of Pol for approximately 37 years, having defeated the previous Castellan, Gemma.
+
 ## Sources
 - [[sessions/Session 59 - Choumnos and Kerbog.md|Session 59 - Choumnos and Kerbog]]
 - [[sessions/Session 60a - Hunting the Vampires.md|Session 60a - Hunting the Vampires]]

@@ -32,6 +32,9 @@ A knightly order active within the Halls of Arden Vul, focused on maintaining pe
 - [[npcs/Sir Simonet.md|Sir Simonet]] was encountered while wounded in the halls. ([[sessions/Session 30 - The Tomb of Theskalon.md|Session 30]])
 - [[npcs/Sir Sorrow.md|Sir Sorrow]] wears heavy armor with plates like a giant lobster that appear impervious to harm. ([[sessions/Session 26 - The Scouring of the Shire.md|Session 26]])
 - The order (as the Subterranean Knights) was historically co-founded by Isocritis Half-Hand and Melacorius, who later had a falling out.
+- [[npcs/Scarred Knight Huguette.md|Huguette]] is described as a large, angry woman with magical armor and an axe.
+- It is unconfirmed whether the Sun-Scarred Knights are related to the historical Order of Subterranean Knights.
+- [[npcs/Scarred Knight Huguette.md|Huguette]] is subordinate to [[npcs/Sir Sorrow.md|Sir Sorrow]].
 
 ## Sessions
 

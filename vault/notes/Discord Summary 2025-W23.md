@@ -28,21 +28,21 @@ The company has focused on the liquidation and identification of recent spoils, 
 
 ## 2. Events & Actions by Character
 
-**Uvash Edzuroson**
+**Uvash Edzuson**
 *   **Town actions:** Spent time touring the local sights as a visitor to the region; no significant purchases or commissions were recorded.
 
 **Vallium Halcyon**
 *   **Town actions:** Invested $500 into a specialized endeavor to secure a +3 bonus to his Carousing rolls for upcoming ventures in Newmarket.
-*   **Equipment changes:** Currently wearing the Belt of Strength +1, assuming the role of primary combatant during the absence of Vaelitharon Sunshadow.
+*   **Equipment changes:** Currently wearing the Belt of Strength +1 during the absence of Michael J. Dundee.
 
 **Ioannes Grammatikos Byzantios**
 *   **Town actions:** Undertook extensive identification of recent loot through the Arcane Practitioners Club, Torunn the smith, and Chairduster the jeweler. 
-*   **Alchemy/crafting:** Attempted to brew a Strength potion; the attempt was unsuccessful, resulting in a 10% increase in future brewing costs for this recipe.
+*   **Alchemy/crafting:** Attempted to brew a Strength potion; the attempt failed, incurring a one-time +10% cost surcharge on that attempt.
 *   **Research undertaken:** Conducted research regarding the Great Caverns; the investigation was successful and yielded new rumors regarding the area.
 *   **Character advancement:** Prioritizing reaching IQ 13 in upcoming sessions.
-*   **Equipment changes:** Personally holds title to several high-value items, including a magic shortsword, a glass cube, a cursed shield, and a red glass square (identified as one of several teleportation keys).
+*   **Equipment changes:** Personally holds title to the magic greatsword Oculus (power item value $7,200), the cursed shield, and the red glass square (identified as one of several teleportation keys), plus $1,671.66 in cash.
 
-**Vaelitharon "Vulnerable" Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 *   **Town actions:** None; currently traveling for an extended period.
 
 **The GOAT (Mercenary)**
@@ -54,7 +54,7 @@ The company has focused on the liquidation and identification of recent spoils, 
 ## 3. Lore & Discoveries
 *   **The Forum of Set:** Recent visits to the Forum revealed the presence of the First Mystery (details classified) and an impressive Second Mystery. However, inquiries regarding a Third Mystery were met with threats of enslavement by the local Deacon. (Source: Rumor 12).
 *   **Doppelganger Incursion:** Gedrick Malachite has reported sightings of doppelgangers within the town; he advises that all dwarves should be closely inspected for deception. (Source: Gedrick Malachite).
-*   **Albino Baboons:** It is confirmed that these creatures possess a Strength Modifier of 0, though their intelligent four-armed leaders possess an SM of +1. (Source: Field observation).
+*   **Albino Baboons:** It is confirmed that these creatures possess a Size Modifier (SM) of 0, though their intelligent four-armed leaders possess an SM of +1. (Source: Field observation).
 *   **The Twelve Labors of Arden:** A common edition of this text was recovered; while informative, it holds little market value. It is noted as potentially useful for solving puzzles involving purification at the waterfall fountain. (Source: Recovered text).
 
 ## 4. World Rulings
@@ -66,7 +66,7 @@ The company has focused on the liquidation and identification of recent spoils, 
 
 ## 5. Item Intelligence
 *   **Returning Pebble:** A magical pebble that returns to its owner approximately every 30 minutes. Because it cannot be permanently parted with, it is considered difficult to value for trade. (Source: Identification at APC).
-*   **Ghost's Circlet:** A valuable item composed of platinum. (Source: Identification at enough APC).
+*   **Ghost's Circlet:** A valuable item composed of platinum. (Source: Identification at APC).
 *   **Cursed Shield:** A worthless and cursed item found in the grotto; it is recommended to be discarded or gifted to an enemy. (Source: Identification at APC).
 *   **Red Glass Square:** Identified as one of several teleportation keys. (Source: Identification at APC).
 *   **Shortsword (Luck Blade Variant):** A fine and balanced weapon that assists in resisting spells, though it has no remaining "Wishes" to grant. (Source: Pelteon).

@@ -55,6 +55,7 @@ A door marked "Entrance Forbidden — This means you!" (Varumani script) leads s
 
 ## Sessions
 - [[sessions/Session 54 - The Tomb of Marius.md|Session 54 - The Tomb of Marius]]
+- [[sessions/Session 54 - The Tomb of Marius.md|Session 54]] reports that the room contains eight statues of spearmen.
 
 ## Maps
 - ![[attachments/discord/pc-notes/1510822663180779661-tomb_of_archon_marius.webp]] — A dungeon map for the Tomb of Archon Marius.

@@ -15,6 +15,7 @@ appears_in:
 - [[sessions/Session 8a - Never Trust a Scorpion.md|Session 8a - Never Trust a Scorpion]]
 - [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]
 - [[sessions/Session 33 - Nyema.md|Session 33 - Nyema]]
+- [[sessions/Session 74 - Heqeti and the Boalisk.md|Session 74 - Heqeti and the Boalisk]]
 
 ## Roles & Influence
 - Hermit‑scout who trades information for food, especially meat.

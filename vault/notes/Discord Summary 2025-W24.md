@@ -29,29 +29,35 @@ The company focused on the recovery and care of the rescued woman, Lytta (later 
 ## 2. Events & Actions by Character
 
 **Uvash Edzuson**
-* **Town Actions:** Contributed to the Grudge Brigade's $400 donation to the Temple of Mitra to fund a *Cure Insanity* spell for Lytta. Expressed intent to establish a dwarven parish within the House of the Gods in Gosterwick to connect with the local stoneborn population and potentially seek grants or alms from Brother Malachite.
-* **Equipment Changes:** Received a share of $2,588 from recent loot.
+* **Town Actions:** Contributed $200 toward the $1,000 Temple of Mitra donation (initiated by Vallium) to fund a *Cure Insanity* spell for Lytta, alongside Vallium ($200), Ioannes ($200), and the Grudge Brigade ($400). Expressed intent to establish a dwarven parish within the House of the Gods in Gosterwick to connect with the local stoneborn population and potentially seek grants or alms from Brother Malachite.
+* **Equipment Changes:** Received a share of $2,588.4 from recent loot.
 
 **Vallium Halcyon**
-* **Town Actions:** Undertook carousing at a cost of $125 to seek benefits or information. Discussed providing Lytta with a birthday cake ($20), a bath, and perfume/soap as part of her recovery.
+* **Town Actions:** Initiated the $1,000 Temple of Mitra donation for Lytta's *Cure Insanity* (prompted by Compulsive Charitable), contributing $200 personally (while Uvash and Ioannes each paid $200 and the Grudge Brigade paid $400). Undertook carousing at a cost of $125 (+2 roll) to seek benefits or information.
 * **Alchemy/Crafting:** Successfully brewed an Agility potion (noting a discount due to beginner's luck).
-* **Character Advancement:** Learned Alchemy-7, Scrounging-10, and Survival (Woodlands)-13.
-* **Equipment Changes:** Acquired one platinum Arden token (serving as a key) and a Mage Scroll of *Destroy Water*. Received a share of $512 from recent loot.
+* **Character Advancement:** Learned Combat Reflexes [15 CP] (no training cost) and Alchemy-7 [1 CP] ($80 training cost).
+* **Equipment Changes:** Received a final loot share of $2,624.4 plus one platinum Arden token (serving as a key); the second platinum token and the Mage Scroll of *Destroy Water* were sold.
 
 **Ioannes Grammatikos Byzantios**
-* **Town Actions:** Contributed to the Grudge Brigade's $400 donation to the Temple of Mitra for Lytta's medical expenses. 
+* **Town Actions:** Contributed $200 toward the $1,000 Temple of Mitra donation for Lytta's *Cure Insanity*. Pushed for providing Lytta with a bath, perfume, and bath oil or soap as part of her recovery (alongside the $20 birthday cake suggested by the mercenaries to obtain her magic belt).
 * **Alchemy/Crafting:** Attempted to brew a Strength potion; the attempt failed, resulting in a surcharge. The company discussed the utility of purchasing multiple Strength potions for combat use.
-* **Research:** Conducted research regarding the Great Caverns (no new information was uncovered).
+* **Research:** Directed his weekly Research roll at the Great Caverns (result not posted in public chat).
 * **Equipment Changes:** Acquired the Belt of Dwarvenkind. Received a share of $289 from recent loot.
 
-**Vaelitharon Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 * **Town Actions:** None this week.
+
+**Grudge Brigade / Mercenaries**
+* **Town Actions:** Contributed $400 (2/5 share) toward Lytta's $1,000 *Cure Insanity* donation at the Temple of Mitra for PR purposes. Suggested purchasing a $20 birthday cake for Lytta (sourced from a bakery Vallium knew) to obtain her magic belt and cultivate a potential future ally.
+* **Lacrymosa (Mercenary) — Character Advancement:** Learned Fast-Draw (Potion)-11 [1 CP], Alchemy-7 [1 CP], Scrounging-10 [1 CP], Survival (Woodlands)-13 [1 CP], and TM Move (Attack, longbow, shot, eyes) [1 CP].
+* **The GOAT (Mercenary) — Character Advancement:** Learned Beast Possession-17 [1 CP] and Identify Plant-17 [1 CP].
 
 ## 3. Lore & Discoveries
 * **The Identity of Lytta:** The rescued woman is actually named Versania; she had been surviving in a cave for several years, avoiding a giant turtle. (Source: Recovery/Temple of Mitra)
 * **Gosterwick Demographics:** There are approximately six dwarves currently residing in Gosterwick. (Source: Local knowledge)
 * **Botanical Magic:** In the traditions of ancient magic, fungi are classified as plants. (Source: Arcane theory)
-* **The Forum of Set Access:** A rumor suggests that the Forum of Set may be accessed at night by shining two lanterns from the left side of the river toward a cliff face to reveal a basket. (Source: Local rumors/Tinkers)
+* **The Forum of Set Access:** Rumor 13 reports dodgy-looking tinkers and tradesmen heading to "The Forum," saying that Stephania paid good money for the most basic supplies, and claiming it can be accessed at night by shining two lanterns from the left side of the river toward a cliff face to reveal a basket. (Source: Rumor 13)
+* **Recovered Parchment Color Sequence:** Session 15 notes recorded a parchment clue reading `"Red, Black, Yellow, Blue, Green, White."` (Source: Session 15 notes)
 
 ## 4. World Rulings
 * **Loot XP Thresholds:** One XP is earned by reaching a value of $(CP^2)/100$ or the weekly cost of $150, whichever is higher. Two XP requires ten times that amount.

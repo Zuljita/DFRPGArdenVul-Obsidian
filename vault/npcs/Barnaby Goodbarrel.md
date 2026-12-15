@@ -35,6 +35,7 @@ Barnaby has a reputation for keeping his word. He is also known for being except
 - PCs: formed companies, reviewed contracts, and provided ongoing legal guidance.
 - Michael J. Dundee: Handled separation agreement for his departure from the party.
 - [[pcs/Ioannes Grammatikos Byzantios.md|Ioannes]]: Entrusted (with Basil) with executing his Last Will and Testament. ([[notes/Discord Summary 2026-W15.md|Discord Summary 2026-W15]])
+- Consulted regarding the status of [[locations/Mt. Juventus.md|Mt. Juventus]] shares.
 
 ## Discord Insights
 

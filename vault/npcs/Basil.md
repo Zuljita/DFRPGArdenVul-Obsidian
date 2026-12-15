@@ -26,6 +26,7 @@ Basil is a young Archontean man from [[locations/Narsileon.md|Narsileon]], rescu
 - In [[sessions/Session 43b - Alpha Strike on the Cult of Set.md|Session 43b - Alpha Strike on the Cult of Set]], Basil was tasked not to disturb a trapped stone chest moved to the Beacon.
 - During the expansion of the Annex library, Basil helped dump excess stone into a vacant lot next to the Arcane Practitioner's Club.
 - Serves as the primary salaried employee of the Right for Riches Company, handling logistics, library maintenance, and base security at the Beacon.
+- During downtime recorded in [[notes/Discord Summary 2026-W00.md|Discord Summary 2026-W00]], Vallium Halcyon assisted him with the organization of equipment at the Beacon.
 
 ## Appears In
 - [[sessions/Session 38 - Another Attack on the Temple of Set.md|Session 38 - Another Attack on the Temple of Set]]
@@ -37,6 +38,8 @@ Basil is a young Archontean man from [[locations/Narsileon.md|Narsileon]], rescu
 - [[sessions/Session 67 - Tuftwillig and Kerbog Khan's Kids.md|Session 67 - Tuftwillig and Kerbog Khan's Kids]]
 - [[sessions/Session 55 - Varboka the Varumani Thegn.md|Session 55 - Varboka the Varumani Thegn]]
 - [[sessions/Session 68 - Ambushed!.md|Session 68 - Ambushed!]]
+- [[sessions/Session 77 - The Forge of Zhorak.md|Session 77 - The Forge of Zhorak]]
+- [[sessions/Session 78 - The Ring of Jagri-Naz.md|Session 78 - The Ring of Jagri-Naz]]
 
 ## Session Notes
 

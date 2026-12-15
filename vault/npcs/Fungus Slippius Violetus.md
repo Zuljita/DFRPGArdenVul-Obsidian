@@ -18,3 +18,4 @@ appears_in:
 - Found in a short passage leading east.
 - Located in the colossal mushroom forest where Ptarmis's tomb is sought.
 - It is a slippery purple fungus.
+- Giant beetles have been observed nibbling on it.

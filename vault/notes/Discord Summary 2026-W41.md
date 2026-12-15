@@ -25,20 +25,20 @@ source_week: week-ending-2026-10-16-2300-central
 **Week Ending:** 2026-10-16 23:00 CDT
 
 **Summary**
-The company focused on scholarly pursuits and logistical preparation following the recent delve into the Rudishva network. While significant progress was enough to manufacture specialized munitions and uncover historical fragments regarding the Sortian wars, unsettling reports regarding the physical disappearance of the Mt. Juventus mine have cast a shadow over local commerce.
+The company focused on scholarly pursuits and logistical preparation following the recent delve into the Rudishva network. While significant progress was made in manufacturing specialized munitions and uncovering historical fragments regarding the Sortian wars, unsettling reports regarding the physical disappearance of the Mt. Juventus mine have cast a shadow over local commerce.
 
 **Events & Actions by Character**
 
 **Ioannes Grammatikos Byzantios**
 * **Town actions taken:** 
-    * Consulted with Geleg, leader of Second Chance, who reported finding an insignia of the II Legion (a sheep's head) on a cave floor under the stalls in the Varumani market.
+    * Consulted with Geleg, leader of Second Chance, who reported finding an insignia of the II Legion (a sheep's head) on a cave floor under the stalls in the Varumani market. Geleg suggested the Drome would be interested, though Keko the Lame (Head of the Drome in Narsileon) would probably want more hard evidence.
     * Conducted research into various texts: *Thorcin Poisons and Their Cures* and the ledger of Craas.
 * **Alchemy/crafting attempts and results:** 
     * Successfully brewed a Potion of Fire Resistance.
 * **Research undertaken and findings:** 
     * *Thorcin Poisons and Their Cures*: A collection of 93 potions (lethal, non-lethal, penetrating, etc.); the text suggests it may serve as a foundation for learning poisons.
-    * *Craas's Ledger*: A historical record spanning 175 years detailing tribute from various factions; notably, the Azure Knights and Lady Alexia have failed to pay, while the disappearance of payments from Deino led to increased predation by beastmen.
-    * Historical Research: Discovered a passage regarding the Sortian traitor Priscus Pulcentius, who was killed during the war of Theosophs and Sortians; his lover reportedly took his body to a tomb located somewhere beneath the cliff.
+    * *Craas's Ledger*: A historical record spanning 175 years detailing tribute from about 70 groups; notably, the Azure Knights and Lady Alexia have never paid. Deino paid for years before stopping a couple of years ago, after which the beastmen became Craas's favorite prey. The cavemen did not pay (and Craas mostly spared them, thinking they didn't understand), while the lizardmen worshipped Craas as a god instead of paying formal tribute.
+    * Historical Research: Discovered a passage regarding the Sortian traitor Priscus Pulcher, who was killed during the war of Theosophs and Sortians; his lover reportedly took his body to a tomb located somewhere beneath the cliff.
 * **Character advancement:** 
     * Learned the spell *Magical Bolt*.
     * Increased Innate Attack attribute.
@@ -48,21 +48,21 @@ The company focused on scholarly pursuits and logistical preparation following t
 **Vallium Halcyon**
 * **Town actions taken:** 
     * Purchased a +2 bonus to Carousing rolls ($125).
-    * Engaged in chess instruction with Theopolis, resulting in a loss (0-2-1).
+    * Engaged in chess instruction with Theopilos, resulting in a loss (0-2-1).
     * Consulted with Barnaby Goodbarrel regarding the status of Mt. Juventus shares.
     * Conducted research into the Compact of Ennius.
 * **Alchemy/crafting attempts and results:** 
     * Attempted to brew a *Potion of Clairvoyance*; the attempt resulted in wastage ($550).
 * **Research undertaken and findings:** 
-    * *The Compact of Ennius*: An ancient alliance between the Archontian Empire and the Seven Princes of Dragonkind, signed 2994 years ago, which was broken by Emperor Basil III Piso in 1588.
+    * *The Compact of Ennius*: An ancient alliance between the Archontean Empire and the Seven Princes of Dragonkind, signed 2994 years ago, which was broken by Emperor Basil III Piso in 1588.
 * **Character advancement:** 
     * No attribute or skill increases recorded this week.
 * **Equipment changes:** 
     * No new equipment recorded this week.
 
-**Vaelitharon "Vael" Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 * **Town actions and expenditures:** 
-    * Purchased a trapfinding kit from Wicktrimmer ($).
+    * Purchased a trapfinding kit from Wicktrimmer (on the condition of never mentioning it again).
     * Purchased a Ring of Free Action ($50,000).
     * Paid for various supplies: maps ($75), a guide ($50), food/drink ($40), and copies of books ($200) and blank books ($100).
     * Paid shared Archontos expenses ($2,950) and APC Membership fees.
@@ -75,9 +75,8 @@ The company focused on scholarly pursuits and logistical preparation following t
     * *Laboratory Notes of Spiv-Kol*: A record of 49 failed experiments followed by a final, successful formula for "Harmony Restored."
     * *Native Fauna of the Local Mud Flats*: Detailed information on creatures within local underground mud flats, including dangerous 10-foot-long acid-spitting mud worms and chasm cephalopods.
 * **Character advancement:** 
-    * Increased Hit Points (+1 HT).
-    * Removed Extra FP (1) and Hard to Kill (
-) traits.
+    * Increased Health (+1 HT).
+    * Removed Extra FP (1) and Hard to Kill (1) traits.
 * **Equipment changes:** 
     * Acquired one trapfinding kit.
     * Acquired one Ring of Free Action.
@@ -90,18 +89,18 @@ The company focused on scholarly pursuits and logistical preparation following t
     * Note: *Bless* is currently active on Uvash.
 * **Equipment changes:** None this week.
 
-**Mercenary: Paul Stromberg**
-* **Town actions taken:** None this week.
+**Mercenaries (Grudge Brigade)**
+* **Chrysalis:** Selected as the preferred mercenary to hire for the planned engagement against the "Bad Neighbours," as her Parry Missile Weapons skill can help shield the party.
 
 **Lore & Discoveries**
-* **The II Legion Insignia:** A sheep's head insignia from the II Legion, destroyed during the Adrienic era, was recently recovered from a cave floor under the stalls in the Varumani market (Source: Geleg of Second Chance).
+* **The II Legion Insignia & the Drome:** A sheep's head insignia from the II Legion, destroyed with Adrienic a couple of hundred years ago, was recently recovered from a cave floor under the stalls in the Varumani market. Geleg suggested the Drome would be interested, though Keko the Lame—identified as Head of the Drome in Narsileon—would likely want more hard evidence (Source: Geleg of Second Chance).
 * **Thoth’s Treasury:** The first priests of the Ibis Lord utilized a three-part ritual involving specific poses of the three main images of the God to reveal the treasury (Source: Note in the secret language of Thoth).
 * **The Precincts of Thoth:** There are at least two pyramids within the dungeon levels of the Thoth precincts; the topmost causes premature aging, while a lower one is currently occupied by "depraved inhabitants." A third structure, a cursed ziggurat, lies even deeper (Source: Thorwald of Hama's company).
 * **The Disappearance of Mt. Juventus:** The Mt. Juventus mine has ceased to exist; it did not merely run dry but physically disappeared from the landscape (Source: Barnaby Goodbarrel).
 
 **World Rulings**
 * **Magic Scrolls:** All *Scrolls of Protection from Magic* are universal in application, usable by wizards and/or clerics alike.
-* **The Useful Pole:** This implement features three distinct lengths: 3' (a bo), 4' (a staff), and 6' (a spear). Despite its length, it is narrow enough to be carried within a pocket.
+* **Alexia's Useful Pole:** This implement features three fighting lengths: 3' (a bo), 4' (a staff), and 6' (a spear—lacking a spearhead, but narrow enough to impale with anyway). It also collapses to a very short length suitable for carrying in a pocket.
 
 **Item Intelligence**
 * **Rudishva Jet Ski/Vehicle:** Found during Delve 71; identified as a vehicle containing a greater power supply.

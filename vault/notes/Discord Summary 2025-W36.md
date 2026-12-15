@@ -39,7 +39,7 @@ The company engaged in a heavy skirmish within the Cult of Set's territory, resu
 **Ioannes Grammatikos Byzantios**
 * **Equipment:** Carries Speed, Strength, and Magebane potions; additionally maintains a supply of Strength and healing potions within a wheelbarrow.
 
-**Vaelitharon Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 * **Combat Actions:** Participated in the heavy engagement at the Forum and the subsequent tactical retreat to avoid being cut off from known exits.
 
 **Mercenary (Unspecified)**
@@ -52,12 +52,10 @@ The company engaged in a heavy skirmish within the Cult of Set's territory, resu
 
 ## 4. World Rulings
 * **Magebane Potions:** When smashed, these potions emit a sickly smoke that prevents the casting of wizard spells within a short radius; however, this effect does not affect clerics.
-* **Potions and Dispel Magic:** Uncorked potions are not affected by *Dispel Magic*.
 
 ## 5. Tactical Planning
-* **Retribution:** The company has resolved to pursue Roskelly to "slap him upside the head."
 * **Future Engagements:** The party intends to continue their campaign against the Cult of Set, with potential future objectives involving further incursions into cult-held territory or punishing them during subsequent visits.
 
 ## 6. Unresolved Threads
-* **The Halfling Encounter:** The outcome of the collision between the retreating Cult of Set and the group of halflings remains unknown.
+* **The Halfling Encounter:** The outcome of the collision between the pursuing Cult of Set forces and the group of halflings remains unknown.
 * **The Forum's Security:** The level of resistance remaining within the Forum following the recent heavy casualties among the Setites.

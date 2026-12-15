@@ -31,6 +31,7 @@ The [[locations/Waterfall.md|Waterfall]]
 - The [[items/Thothian Teleportation Ring.md|Thothian Teleportation Ring]] can be used to visit the well to deliver food to Yamki.
 - Performing the Litany of Light at the bottom of the well can grant See Secrets [[sessions/Session 58 - Vertical Exploration.md|Session 58]]
 - The party earned the 'Iconic Location' achievement for being the first to find the well, having previously only discovered its top. [[sessions/Session 3 - Dragons and Baboons and Beastmen, Oh My!.md|Session 3]]
+- The mirror at the bottom of the well has previously been covered in debris and baboon feces. [[sessions/Session 18 - Back Down the Well of Light.md|Session 18]]
 
 ## Maps
 - ![[attachments/discord/screenshots/1494877749725364234-image.png]] — A dungeon map showing the West of Well of Light and surrounding chambers.

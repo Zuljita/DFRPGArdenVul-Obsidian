@@ -23,3 +23,5 @@ appears_in:
 - Dormitories are equipped with bunkbeds. [[lore/Yellow Cloak Inn Details.md|Yellow Cloak Inn Details]]
 - While once a frequent residence for party members, Vael and Ioannes now stay in the Arcane Practitioners' Club. ([[lore/Yellow Cloak Inn Details.md|Yellow Cloak Inn Details]])
 - The investigation of Susarra's murder at the inn noted that the decapitation involved multiple heavy blows from a large axe, leaving dents in the bedding. ([[notes/Discord Summary 2025-W35.md|Discord Summary 2025-W35]])
+- Vallium Halcyon identified Susarra's body at the inn using her shield device. ([[notes/Discord Summary 2025-W35.md|Discord Summary 2025-W35]])
+- A key object from the murder investigation, Susarra's head, was found approximately 10 miles north of the inn. ([[notes/Susarra's head.md|Susarra's head]])

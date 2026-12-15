@@ -66,6 +66,8 @@ He has since continued in his dual roles as front-line combat cleric and parish 
 - Acquired the Weapon Master (Mace) advantage.
 - Acquired a fine, balanced dwarven mace (Acc/Puissance +2) named "Zodarrim's Will" (enchanted with *Affect Spirits*) and a matching chain lanyard. ([[notes/Discord Summary 2026-W29.md|Discord Summary 2026-W29]])
 - His study of *Rudishva Devices* provided critical warnings regarding the dangers of unguided experimentation with Rudishva technology.
+- Successfully discovered the recipe for an *Acid Grenade*, which is noted for its ability to destroy most standard locks.
+- Received laser pistol training from [[npcs/Basil.md|Basil]]. ([[notes/Discord Summary 2026-W28.md|Discord Summary 2026-W28]])
 
 ## Appears In
 - [[sessions/Session 1 - First Visit to the Ruins of Arden Vul.md|Session 1 - First Visit to the Ruins of Arden Vul]]

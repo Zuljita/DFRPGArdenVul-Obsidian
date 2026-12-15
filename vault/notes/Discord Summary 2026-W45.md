@@ -18,7 +18,7 @@ source_week: week-ending-2026-11-13-2300-central
 
 <!-- BEGIN AUTO NAV -->
 - Previous Discord Summary: [[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]]
-- Next Discord Summary: (none)
+- Next Discord Summary: [[notes/Discord Summary 2026-W46.md|Discord Summary 2026-W46]]
 <!-- END AUTO NAV -->
 
 # Weekly Knowledge Base: Arden Vul
@@ -56,8 +56,8 @@ The company focused on intensive scholarly research, alchemical experimentation,
 
 **Vallium Halcyon**
 * **Town actions taken:** 
-    * Engaged in carousing with Vaelitharon Sunshadow to improve social standing ($125).
-    * Participated in chess instruction/matches with Theopolis, achieving a victory of 2-1-1 (his first time ever defeating him).
+    * Engaged in carousing with Vaelethron Sunshadow to improve social standing ($125).
+    * Participated in chess instruction/matches with Theopilos, achieving a victory of 2-1-1 (his first time ever defeating him).
     * Hired Rast as a guide ($5).
     * Paid APC membership fees ($13).
 * **Alchemy/crafting attempts and results:** 
@@ -69,7 +69,7 @@ The company focused on intensive scholarly research, alchemical experimentation,
 * **Equipment changes:** 
     * None recorded this week.
 
-**Vaelitharon "Vael" Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 * **Town actions taken:** 
     * Studied *Independence* at the APC.
     * Engaged in carousing with Vallium Halcyon.
@@ -77,7 +77,7 @@ The company focused on intensive scholarly research, alchemical experimentation,
     * Paid $2300 for prisoner resettlement.
     * Distributed various tips: $500 to Creon, $20 to an elevator operator, and $5 for specialty red beer.
 * **Alchemy/crafting attempts and results:** 
-    * Successful alchemical attempt (details regarding the specific substance were not recorded).
+    * Successfully brewed a *Greater Healing Potion*.
 * **Research undertaken and findings:** 
     * Reviewed data crystals concerning D3He reactions and propulsion; noted that found fuel may be used in shuttles for long-distance travel.
     * Conducted research into "Vul's Insight"; no information was found.
@@ -87,7 +87,7 @@ The company focused on intensive scholarly research, alchemical experimentation,
     * Acquired a *Scroll Belt*.
     * Acquired a *Cloak of Dwarves*.
 
-**Coinbase (Mercenary)**
+**Coinbase (Grudge Brigade Mercenary)**
 * **Character advancement:** 
     * Attributes updated: IQ 16, Magery 6, Basic Speed 6 (+0.5).
     * Powers/Traits updated: Phantom 25, Illusion Disguise-20, Infravision-20, Darkvision-20, See Invisible-20.
@@ -100,20 +100,18 @@ The company focused on intensive scholarly research, alchemical experimentation,
 
 **World Rulings**
 * **Magic Interactions:** The *Curse* spell is an effect that cannot be resisted.
-* **The Obsidian Door:** The massive door in the Obsidian Gates area is composed of an unusual material and features a lock too large for standard lockpicks. The door and its/its surrounding walls are encased in an anti-magic field that actively attempts to disenchant magical gear.
+* **The Obsidian Door:** The massive door in Goblin territory (the Goblin Warrens, adjacent to the goblin kitchen—on the level below the Obsidian Gates and above the Arena/Troll Lifts) is composed of an unusual obsidian-like material and features a lock too large for standard lockpicks. The door and its surrounding walls are encased in an anti-magic field that actively attempts to disenchant magical gear.
 
 **Item Intelligence**
 * **Acid Grenade (Recipe):** Discovered by Uvash Edzuson. This item is strategically significant as the recipe provides a method to destroy most standard locks, potentially offering a solution to the massive lock on the obsidian door.
-* **Chemicals (Reference Book p. 115):** The company has noted the potential utility of various chemicals found in recent research, specifically "visibility dust."
 
 **Tactical Planning**
-* **Immediate Expedition:** If Uvash is present, the company intends to continue searching the natural caverns north of the Goblin Forum; if that area is exhausted, they will move south.
-* **Logistical Route:** The company plans to use the first set of Rugs to travel to the Beacon, then utilize the Rudishva Teleportation Pad (R-B) to reach the Cloister, and finally the R-D pad to reach the Hub. From there, they intend to navigate northeast to the Rudishva Forge.
-* **Exploration:** The company intends to explore the Rudishva Teleportation Network on foot, specifically targeting teleporters R-L, R-M, R-N, and R-O.
-* **Objectives:** 
-    * Reach out to Choumnos via *Message* regarding the Greater Power Supply.
+* **Confirmed Session 75 Expedition (Uvash Present):** Since Uvash confirmed attendance, the company opted to hire Coinbase and continue searching the natural caverns north of the Goblin Forum (moving to the southern caverns if the northern area is exhausted), while also swinging by Goblin territory at the top of the session to pick up Temrin's map and ask permission to inspect the goblin kitchen for a secret passage bypassing the obsidian door.
+* **Backup Plan (If Uvash Had Been Absent):** Vallium proposed an alternate Rudishva expedition in case Uvash could not attend: using the first set of Rugs to reach the Beacon, taking Rudishva Teleportation Pad R-B to the Cloister and R-D to the Hub, heading northeast to investigate the Rudishva Forge, and exploring the Obsidian Gates NW network on foot to reach teleporters R-L, R-M, R-N, and R-O.
+* **Ongoing Objectives:** 
+    * Reach out to Choumnos via *Message* regarding the Greater Power Supply and check whether Hypatia has finished reverse-engineering the potions left with her in Archontos.
     * Retrieve Temrin's map.
-    * Potential investigation of a secret door in the Goblin kitchen to bypass the anti-magic field around the obsidian door.
+    * Ask the goblins to inspect the Goblin kitchen for a secret door bypassing the anti-magic field around the obsidian door.
 
 **Unresolved Threads**
 * **The Obsidian Door:** How will the company bypass the anti-magic field and the massive lock? (Options discussed: finding a key, tunneling from above/below, or searching for a secret passage in the goblin kitchen).

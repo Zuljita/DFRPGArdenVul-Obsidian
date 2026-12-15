@@ -29,6 +29,9 @@ The cloister teleporter, when used with the treasury's yellow-ID teleporter, pro
 The oversized GnuCoder units in the library were found powered off.
 
 A one-way door leading to the Cloister level was propped open during Session 47.
+- During Session 67, the party noticed that a dust ionizer robot in the Cloister was inert and no longer cleaning.
+- A secret door leads from the Cloister to a hole in the ceiling.
+
 ## Sources
 - [[sessions/Session 52a - Ichthelon and the Temple of Thoth.md|Session 52a - Ichthelon and the Temple of Thoth]]
 - [[notes/Discord Summary 2026-W20.md|Discord Summary 2026-W20]]

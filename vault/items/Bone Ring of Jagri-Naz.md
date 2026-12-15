@@ -15,6 +15,7 @@ related_entities:
 - Part of Lady Alexia's Regalia.
 - A drunk guard informed Vallium that the item is one of several powerful artifacts in the dungeon, noting that Gog, the Sage of the Middle Levels, is a key source for its location.
 - News was gathered that Lord Burdock recently acquired a map leading to the Bone Ring of Jagri-Naz and the Iron Circlet of Ghanor. [[notes/Discord Summary 2025-W47.md|Discord Summary 2025-W47]]
+- Found on a skeletal hand in a room with magically-animated heads.
 
 ## Notes
 - Traditionally worn on the left thumb by archons (though Irene Bellatrix wore it on a neck chain) and described as "creepy as fuck".
@@ -24,3 +25,4 @@ related_entities:
 ## Known History
 
 ## Sessions
+- [[sessions/Session 78 - The Ring of Jagri-Naz.md|Session 78 - The Ring of Jagri-Naz]]

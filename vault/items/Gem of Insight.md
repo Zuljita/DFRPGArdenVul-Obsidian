@@ -23,6 +23,7 @@ A rare and valuable gemstone, glowing faintly with an inner light, rumored to en
 - Acts as a permanent Wisdom spell after ~3 months of continuous contact.
 - If the gem is lost or sold after the effect has taken hold, the user retains the increased IQ but loses the associated Will and Perception bonuses.
 - Valued at approximately $5,000 as a mundane diamond.
+- Its long-term stability is uncertain.
 
 ## History
 - [[sessions/Session 4 - Cheese and Crackers and Thoth and Demons.md|Session 4 - Cheese and Crackers and Thoth and Demons]] — And one of the items they found in the pit was truly amazing, a [[items/Gem of Insight.md|Gem of Insight]], which could permanently boost someone's intelligence.

@@ -32,10 +32,12 @@ Following recent excursions into the depths, the company has focused on the dist
 *   **Alchemy/Crafting:** Successfully brewed a major healing potion.
 *   **Research:** Undertook research regarding the factions inhabiting the ape-controlled levels; no useful information was found.
 *   **Equipment/Resources:** Noted for potential future wielding of the Rod of Turning.
+*   **Financials:** Committed $1,000 toward purchasing a $2,000 large mule alongside Vael (also quoted $680 for a wagon, though the GM noted a wagon cannot be brought up the Long Stair).
 
-**Vaelitharon "Vael" Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 *   **Alchemy/Crafting:** Intends to begin regular weekly alchemy production, specifically targeting various potions.
 *   **Equipment/Resources:** Utilized 12 FP from a power item to seal a hole in the dungeon structure.
+*   **Financials:** Committed $1,000 toward purchasing a $2,000 large mule alongside Ioannes.
 *   **Character Development:** Planning future investments into Intelligence and Magery.
 
 **Vallium Halcyon**
@@ -47,13 +49,6 @@ Following recent excursions into the depths, the company has focused on the dist
 
 **Thrainor "Thronebreaker" Ironvein (Mercenary)**
 *   **Status:** Newly arrived/active; specialized in demolition and heavy axes.
-
-**Demented Avenger**
-*   **Financials:** Committed $680 toward the purchase of a mule.
-
-**Zuljita**
-*   **Financials:** Committed funds toward the purchase of a large mule.
-*   **Equipment/Resources:** Utilized 12 FP from a power item to seal a hole in the dungeon structure.
 
 ## 3. Lore & Discoveries
 *   **The Green Necklace:** A necklace found on a corpse within the decoy burial chamber of Muirasso's Tomb was determined to be a worthless trinket.
@@ -80,18 +75,18 @@ Following recent excursions into the depths, the company has focused on the dist
 *   **Available Equipment:** The company has at least two wheelbarrows available for use.
 
 ## 6. Tactical Planning
-*   **The Cistern Assault:** There is a desire to attempt an assault on the cistern apes, as it may be a more ethically straightforward objective than dealing with the halfls.
+*   **The Cistern Assault:** There is a desire to attempt an assault on the cistern apes, as it may be a more ethically straightforward objective than dealing with the halflings.
 *   **Logistics & Supply:** Plans are in motion to acquire a mule and bring an excess of fresh food up the Long Stairs to satisfy local demands (Gog, Children of Deino, etc.).
 *   **Exploration Objectives:**
     *   Investigate Ptarmis in the fungal forest.
     *   Use *See Secrets* to check for additional secret doors in Muirasso's Tomb.
     *   Check the door adjacent to the "one-way" door in the Pyramid of Thoth.
-    *   Map the edges of the Great Cavern, the shoreline, and the crystalline cavern near the docks using flight and vision spells.
+    *   Map the edges of the Great Chasm using flight and vision spells.
+    *   Explore the Great Cavern's shoreline and the crystalline cavern near the docks.
     *   Search the big Island on the surface.
     *   Map out the remainder of the halfling complex using a darkvision spell.
 
 ## 7. Unresolved Threads
 *   **Logistics:** Whether a mule can be utilized with a block and tackle to assist in moving a wagon up the Long Stair.
-*   **Weight/Scale:** The exact weight of octagonal platinum coins and the physical dimensions of the foot-long keys remain unverified.
 *   **Distribution:** Final assignment of the Ring of Protection +1.
 *   **Next Destination:** Debate continues regarding whether to prioritize the cistern apes or investigate the halfling territories.

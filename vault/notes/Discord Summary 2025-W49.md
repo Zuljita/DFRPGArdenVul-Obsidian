@@ -49,18 +49,11 @@ The company remains locked in a high-stakes combat encounter, currently navigati
 *   **Character advancement:** None this week.
 *   **Equipment changes:** None this week.
 
-**Vaelitharon "Vael" Sunshadow**
-*   **Town actions taken:** None this week.
-*   **Alchemy/crafting attempts:** None this week.
-*   **Research undertaken:** None this week.
-*   **Character advancement:** None this week.
-*   **Equipment changes:** None this week.
-
-**Zuljita**
-*   **Town actions taken:** Currently performing real-time sorting and cataloging of loot as it is acquired during the current delve.
+**Vaelethron "Vael" Sunshadow**
+*   **Town actions taken:** None this week (OOC, Vael's player Zuljita handled live spreadsheet sorting and cataloging of loot as it was acquired during the delve).
 *   **Alchemy/crafting attempts:** None this week.
 *   **Research undertaken:** Evaluating various mind-based spells, specifically *Telepathy*, *Soul Rider*, and *Message*, to determine the most cost-effective method for long-distance coordination.
-*   **Character advancement:** Planning to invest in *Soul Rider* and *Message*; aiming to reach a level of Magery where 2 FP spells can be maintained without expenditure of Focus Points.
+*   **Character advancement:** Planning to invest in *Soul Rider* and *Message*; aiming to reach a level of Magery where 2 FP spells can be maintained without expenditure of Fatigue Points.
 *   **Equipment changes:** None this week.
 
 ## 3. Lore & Discoveries
@@ -68,7 +61,7 @@ The company remains locked in a high-stakes combat encounter, currently navigati
 
 ## 4. World Rulings
 *   **Lover's Tokens:** These items are single-use only and require specific preparation before they can be utilized.
-*   **Trade Rates:** The current delve is operating under a sale agreement of 40% of item value.
+*   **Trade Rates (OOC note):** Loot from the current delve will be sold at the standard 40% resale rate while Very Wealthy Uvash is absent (not a special in-world sale agreement).
 
 ## 5. Item Intelligence
 *   **Mail Suits (Various):** The party has recovered 13 suits of mail (1 Dwarven, 1 Deino, 5 Deino, and 6 copper). Due to the extreme weight (approx. 585 lbs total), these items may be left behind unless additional transport capacity is secured.
@@ -78,7 +71,7 @@ The company remains locked in a high-stakes combat encounter, currently navigati
 *   **Communication Strategies:** The company is considering several methods for maintaining contact during split-party maneuvers:
     *   Utilizing *Blink Other* to bypass doors that lack keyholes or hinges, followed by communication.
     *   Combining *Soul Rider* and *Message* to establish a two-way communication link.
-    *   Investigating the use of illusion spells (*Simple* or *Complex Gestures*) to pass information through physical barriers.
+    *   Investigating the use of illusion spells (*Simple Illusion* for gestures or *Complex Illusion* for speech) to pass information through physical barriers.
 
 ## 7. Unresolved Threads
 *   **Logistics:** The necessity of acquiring a wheelbarrow or a *Bag of Holding* to manage the weight of the recovered mail armor.

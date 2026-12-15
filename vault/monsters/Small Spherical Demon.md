@@ -26,6 +26,8 @@ None specified.
 ## Notes
 Its small size and rolling ability may make it agile or difficult to hit.
 - Primarily composed of teeth and known for biting.
+- Known to emerge from a black gate.
 
 ## Sessions
 - [[sessions/Session 4 - Cheese and Crackers and Thoth and Demons.md|Session 4 - Cheese and Crackers and Thoth and Demons]]
+- [[sessions/Session 16 - Random Scorpion Teleport to the Hall of Judgment.md|Session 16 - Random Scorpion Teleport to the Hall of Judgment]]

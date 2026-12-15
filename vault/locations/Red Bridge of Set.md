@@ -25,3 +25,5 @@ The Red Bridge of Set is a red granite bridge that spans a chasm within the doma
 - Hallways exist between the bridge and the basket elevator.
 - A previously unexplored area containing a pool of clear water is located northwest of the chasm's edge.
 - A specific permutation of teleportation activation squares (black-red-blue-white-yellow-green) can transport travelers to an area just south of the bridge.
+- Footsteps echo loudly when crossing the bridge.
+- One of the chasm's exits leads south to a room containing three plain sarcophagi.

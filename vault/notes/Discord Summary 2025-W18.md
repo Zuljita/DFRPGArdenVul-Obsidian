@@ -30,8 +30,10 @@ The company remains deep within the megadungeon, operating *in media res*. As th
 ## 2. Events & Actions by Character
 
 ### Uvash Edzuson
-* **Character Advancement:** Increased Vitality by +1 HP; through the integration of existing lifting and striking Strength, total regular Strength has increased by +0 (no change to regular Strength).
-* **Equipment/Traits:** It has been noted that when traversing caverns, Uvash tends to hold his shield atop his head—a peculiar habit likely born of recent encounters with stalactites.
+* **Attendance:** Absent from the May 9 session (after the party was hit by stalactites during the session, Archon Shiva jokingly suggested OOC that Uvash adopt a quirk of holding his shield atop his head in caverns).
+
+### Michael J. Dundee
+* **Character Advancement:** Increased Vitality by +1 HP [2 CP], combining it with existing Lifting ST 1 and Striking ST 1 for +1 regular ST.
 
 ### Vallium Halcyon
 * **Tactical Planning:** Identified the known exit route through the Glory of Thoth, currently under halfling control. Proposed an alternative, high-risk extraction route involving a secret passage behind the baboon mosaic, utilizing a teleport pyramid to reach the Well of Light level, followed by flight or levitation to reach the surface.
@@ -40,12 +42,12 @@ The company remains deep within the megadungeon, operating *in media res*. As th
 * **Character Status:** Skill proficiency has decreased to 12 due to the frequent application of *Bless* spells.
 * **Tactical Planning:** Intends to utilize *Flaming Weapon* on Vallium Halcyon and Michael before withdrawing from direct combat.
 
-### Vaelitharon "Vael" Sunshadow
+### Vaelethron "Vael" Sunshadow
 * **Character Advancement:** Increased proficiency in Lockmaster (+1) and Stealth (+1).
 * **Research/Spells:** Confirmed possession of the *Seek Magic* spell. Expressed intent to acquire the *Pathfinder* spell upon the next return to town, noting its necessity should teleporters prove unreliable.
 
 ### Mercenary (Unspecified)
-* **Tactical Advice:** Advised the company to prioritize the acquisition of *Pathfinder* if teleportation remains unstable; suggested that if *Seek Earth* is already mastered, the company should seek *Seek Water* (to unlock the Water college) or **Seek Magic*.
+* **Tactical Advice:** Advised the company to prioritize the acquisition of *Pathfinder* if teleportation remains unstable; suggested that if *Seek Earth* is already mastered, the company should seek *Seek Water* (to unlock the Water college) or *Seek Magic*.
 
 ## 3. Lore & Discoveries
 * **The Glory of Thoth:** This territory is confirmed to be under the control of halfling factions.
@@ -57,10 +59,10 @@ The company remains deep within the megadungeon, operating *in media res*. As th
 * **Session Transitions:** If the company concludes a session outside of town but returns to town and ventures back into the dungeon within the same session, they may claim loot and exploration CP for both distinct delves, with all rewards distributed at the end of the second session.
 
 ## 5. Item Intelligence
-* **Pathfinder (Spell):** Identified as a high-priority acquisition for Vaelitharon Sunshadow to mitigate the risks of unreliable teleportation within the dungeon.
+* **Pathfinder (Spell):** Identified as a high-priority acquisition for Vaelethron Sunshadow to mitigate the risks of unreliable teleportation within the dungeon.
 
 ## 6. Tactical Planning
-The company is currently debating several courses of $\text{action}$ regarding the halfling-controlled territories:
+The company is currently debating several courses of action regarding the halfling-controlled territories:
 * **Diplomacy:** Attempting to negotiate a flat fee for passage or establishing a long-term business relationship with the halflings.
 * **Aggression:** A high-risk plan to send specialized combatants (buffed with *Flight*, *Invisibility*, and *Blur*) to assassinate Phlebotomas, thereby decapitating the organization's leadership.
 * **Extraction:** If heavily wounded, the company intends to retreat toward Gosterwick, though it is noted a closer inn may exist as a potential destination.

@@ -21,7 +21,7 @@ source_week: week-ending-2025-05-02-2300-central
 - Next Discord Summary: [[notes/Discord Summary 2025-W18.md|Discord Summary 2025-W18]]
 <!-- END AUTO NAV -->
 
-# Weekly Chronicle: The Company of the Grudge Brigade
+# Weekly Chronicle: Right for Riches Company
 **Week Ending:** 2025-05-02
 
 ## 1. Summary
@@ -39,11 +39,11 @@ This week focused on intensive magical analysis of recent spoils and the establi
 
 ### Ioannes Grammatikos Byzantios
 *   **Alchemy and Crafting:** Successfully brewed a batch of *paut*.
-*   **Research Undertaken:** Conducted research into the "Pinky T/Tuscadero" halfling gang; no new information was uncovered regarding their specific strength or motives.
+*   **Research Undertaken:** Conducted research into Roskelly and his halfling gang; no new information was uncovered regarding their specific strength or motives.
 *   **Town Actions:** Purchased a Healer's kit and surgical instruments to be held in the Gatehouse stash.
 *   **Equipment Changes:** Acquired a Healer's kit and surgical instruments (noted as too heavy for active carry).
 
-### Vaelitharon "Vael" Sunshadow
+### Vaelethron "Vael" Sunshadow
 *   **Alchemy and Crafting:** Performed *Analyze Magic* on several recent acquisitions to determine their properties.
 *   **Research Undertaken:** Investigated the magical properties of a magic shortsword and a magic rod.
 *   **Character Advancement:** Planning the acquisition of new spells, including *Concussion*, *Great Haste*, and *Wizard's Eye* (noting the requirement for *Apportation* and *Keen Vision*).
@@ -55,11 +55,13 @@ This week focused on intensive magical analysis of recent spoils and the establi
 
 ### Chrysalis (Mercenary)
 *   **Social/Legal:** Formerly known as Lasselanta Ashcroft (or "Thorne"), the mercenary has officially transitioned to contracting under the name *Chrysalis* following a financial settlement regarding naming disputes.
-*   **Bounty Collection:** Successfully collected bounties for a Strix ($25), a Giant Centipede ($50), and a Mountain Lion ($200).
+
+### Company / Party Actions
+*   **Bounty Collection:** Collected bounties from Ashe "The GOAT" Maykum's animal-corpse bounty list for a Strix ($25), a Giant Centipede ($50), and a Mountain Lion ($200).
 
 ## 3. Lore & Discoveries
 *   **The Archon's Palace:** Confirmed as an iconic location, granting increased experience for those present.
-*   **Halfling Factions:** A large group of approximately thirty halflings and one human wizard were observed occupying roughly three rooms of the dungeon. Rumors persist that this faction engages in extortion, the sale of illegal exploration licenses, and the theft of magic wands from adventuring parties.
+*   **Halfling Factions:** A large group of approximately thirty halflings and one human wizard were observed occupying roughly three rooms of the dungeon. Rumors persist that this faction engages in extortion and the sale of illegal exploration licenses, and that their goons are armed with potent magic wands.
 *   **The Rod of Imperium:** Identified by Lyssandra and Pelteon as a significant artifact of Archonal power, potentially of interest to Lady Alexia.
 *   **Basileon Lineage:** The merchant Chairduster identified a recently acquired signet ring as belonging to the family of Lady Alexia, noting it is far too sensitive for common trade.
 *   **Local Commerce:** It is known that the merchant Sakeon provides various mounts (horses, ponies, mules, donkeys, and oxen) and vehicles (wagons, coaches, canoes, rowboats, and small barges).
@@ -72,7 +74,7 @@ This week focused on intensive magical analysis of recent spoils and the establi
 ## 5. Item Intelligence
 *   **Rod of Imperium (Magic Maul):**
     *   **Revealed by:** Lyssandra and Pelteon via *Analyze Magic*.
-    *   **Significance:** A sign of Archonal power; potentially significant to Lady Alexintia. It is a heavy item (12 lbs) capable of transforming into a flaming greatsword, great axe, heavy spear, or climbing pole. It contains limited, non-rechargeable charges for the spells *Fear*, *Paralyze*, and a life-draining effect that heals the wielder.
+    *   **Significance:** A sign of Archonal power; potentially significant to Lady Alexia. It is a heavy item (12 lbs) capable of transforming into a flaming greatsword, great axe, heavy spear, or climbing pole. It contains limited, non-rechargeable charges for the spells *Fear*, *Paralyze*, and a life-draining effect that heals the wielder.
 *   **Magic Shortsword:**
     *   **Revealed by:** Torunn via consultation.
     *   **Significance:** Despite its age, the blade is confirmed to be "Fine and Balanced," though it requires routine maintenance.
@@ -88,5 +90,5 @@ This week focused on intensive magical analysis of recent spoils and the establi
 ## 7. Unresolved Threads
 *   **The Halfling Threat:** Should the company move to eliminate the halfling faction, or simply establish enough dominance that they cease their interference?
 *   **Next Destination:** The party has yet to finalize which unexplored location to target (e.g., the Waterfall entrance, the Ruined Watchtower, the Well of Light, or the Pyramid).
-*   **The Wand Rumor:** Is there truth to the claim that the halflings are intercepting magic wands?
+*   **The Wand Rumor:** Is there truth to the unconfirmed rumor that the halflings' goons are armed with potent magic wands?
 *   **Supply Security:** Where can the "Gatehouse" items be moved to ensure they are not lost if the current location is compromised?

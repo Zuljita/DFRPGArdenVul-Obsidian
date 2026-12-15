@@ -43,6 +43,8 @@ As the head of the [[Rarities Factor]], [[npcs/Wicktrimmer.md|Wicktrimmer]] offe
 - Offers lifetime free banking at the [[Rarities Factor]] to parties that sell him magical artifacts verified as genuine by his wizard.
 - He provides concierge shopping services via message, though item delivery occurs at the speed of mule trains (approximately one month).
 - Provides various supplies, including trapfinding kits.
+- Considers the Imperial Rescript highly valuable ($1000).
+- He offers payment in gold, silver, platinum, gems, or a letter of deposit.
 
 ## Notable Interactions
 - **The Larel Artifacts:** [[npcs/Wicktrimmer.md|Wicktrimmer]]'s interest in collecting led him to negotiate a major deal with the Right for Riches Company for [[Larel's Pin]]. His motivation was partly personal, as he wanted to prove the existence of the legendary Larel to his old friend [[Balthazar the Blue]].

@@ -22,3 +22,4 @@ Dobby was an Imperial Goblin thief hired by the [[factions/Cult of Set.md|Cult o
 - Snuck through the battle to attempt a backstab on Lacrymosa
 - Used Luck to survive, but was then shot to pieces by the party after becoming visible
 - Worked alongside Jadeel the Soulless during the defense
+- Hid behind a wall with Jadeel the Soulless before attempting his backstab.

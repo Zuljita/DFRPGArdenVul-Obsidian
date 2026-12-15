@@ -16,6 +16,8 @@ In Session 43c, Weskenim appointed his brother Gribble as Lord of the Goblin For
 
 His military force includes ogre guards and warriors led by officers such as Killik and Bottleneck.
 
+Beastman soldiers are noted to harbor deep animosity toward goblins.
+
 ## Sessions
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]
 - [[sessions/Session 43c - Looting the Cult of Set.md|Session 43c]]

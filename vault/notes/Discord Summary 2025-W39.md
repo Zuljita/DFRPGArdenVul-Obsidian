@@ -29,7 +29,7 @@ Following a brief hiatus in active delving, the company spent the week engaged i
 
 ## 2. Events & Actions by Character
 
-### Uvash Edzultson
+### Uvash Edzuson
 *   **Town Actions:** None recorded this week. Note: The cleric is expected to be absent from the upcoming operation.
 
 ### Vallium Halcyon
@@ -38,18 +38,19 @@ Following a brief hiatus in active delving, the company spent the week engaged i
 
 ### Ioannes Grammatikos Byzantios
 *   **Town Actions:** Participated in strategic planning regarding magical logistics.
-*   **Character Development:** It was noted that while the cleric can utilize *Levitation*, his effective skill remains at 9. A specific magical dynamic was identified: Ioannes possesses the necessary energy, while Vaelitharon holds the spells. Discussion occurred regarding the lending of energy to Vaelitharon to facilitate easier casting of *Walk on Air*.
+*   **Character Development:** It was noted that Ioannes does not yet know *Levitation*, though he could learn it for 1 CP (at effective skill 9, including *Bless*). A specific magical dynamic was identified: Ioannes possesses the necessary energy, while Vaelethron holds the spells. Discussion occurred regarding the lending of energy to Vaelethron to facilitate easier casting of *Walk on Air*.
 
-### Vaelitharon "Vael" Sunshadow
+### Vaelethron "Vael" Sunshadow
 *   **Town Actions:** Led the tactical debate regarding spell economy and deployment.
 *   **Character Development:** Focused on optimizing energy efficiency for high-impact spells such as *Invisibility*, *Walk on Air*, and *Great Haste*. 
 *   **Equipment Changes:** Discussed utilizing *Larel's Cloak* for concealment and the *Amulet of the Silver Tongue* to bolster negotiations with surrendering halflings.
 
-### Mercenary: Thronebreaker
-*   **Tactical Role:** Identified as the primary asset for a "Plan B" frontal assault. His ability to utilize *Intimidation* and *Levitation* makes him ideal for forcing entry through portcullises and breaking enemy morale.
+### Mercenary: Thronebreaker (Grudge Brigade)
+*   **Tactical Role:** Identified as the primary asset for a "Plan B" frontal assault. His ability to utilize *Intimidation*, *Levitation* (on himself for a minute when not in a hurry), and *Forced Entry* makes him ideal for forcing entry through portcullises and breaking enemy morale.
+*   **Sheet Capabilities:** With 4 PCs by his side, Thronebreaker can roll *Intimidation* against groups of up to 125 individuals, suffering a -1 penalty per 25 individuals (or fraction thereof), with an effective skill of 24+Bless against halflings (including a +2 bonus against SM-2 targets).
 
-### Mercenary: Lacrymosa
-*   **Tactical Role:** Designated for a high-lethality stealth approach. Her capabilities include shooting up to three targets per turn through a portcullis, utilizing *Concussion*, and casting *Walk on Air*. It was noted that using *Walk on Air* to transport multiple allies may be physically unpleasant for her.
+### Mercenary: Lacrymosa (Grudge Brigade)
+*   **Tactical Role:** Designated for a high-lethality stealth approach. Her capabilities include shooting up to three targets per turn through a portcullis, throwing *Concussion*, and casting *Walk on Air* (effective skill 8). It was noted that having her cast a second *Walk on Air* from skill 8 (with the -1 spell-on penalty) would be mechanically unreliable.
 
 ## 3. Lore & Discoveries
 *   **The Obelisk Puzzle (Dead End):** Previous attempts to use silver ankhs on the obelisk have yielded no discernible results, though the ankhs fit the indentations perfectly. It remains unknown if further interaction or *Analyze Magic* is required.
@@ -58,19 +59,18 @@ Following a brief hiatus in active delving, the company spent the week engaged i
 *   **The Cat Statue:** A telepathic cat statue has expressed a desire to be returned to its "sister-people" as an act of vengeance.
 
 ## 4. World Rulings
-*   **Intimidation Mechanics:** The mercenary Thronebreaker can roll *Intimidation* against groups of up to 125 individuals, suffering a -1 penalty for every 25 individuals in the group (or fraction thereof). He receives an additional +2 bonus when intimidating SM-2 targets.
-*   **Combat Capabilities:** Lacrymosa is capable of discharging three projectiles per turn through a portcullis and can utilize *Walk on Air* (Skill 8) to move allies.
-*   **Geography of the Chasm:** The Great Chasm is approximately six hexes wide. The edge facing the halfling rooms features an opening or "window" that is not at floor level, rather than a continuous wall. A northern bridge provides a route that can be bypassed via *Invisibility*.
+*   *No new GM world rulings this week (`.dripton` made no posts during W39).*
 
 ## 5. Item Intelligence
 *   **Magebane Grenade:** To be used by Vallium Halcyon specifically to neutralize the enemy wizard during the initial breach.
 *   **Flight Potion:** Has a duration of one hour; identified as a valuable resource for crossing the chasm.
 *   **Larel's Cloak:** Essential for providing concealment during the stealth phase of the assault.
-*   **Amulet of the Silver Tongue:** To be utilized by Vaelitharon to facilitate the negotiation and eventual exile of the halfling factions.
-*   **Statue Head Trap (Amber Eyes):** A potential "opener" for the battle if it can be triggered via explosion from across the chasm, though its reliability is unproven.
+*   **Amulet of the Silver Tongue:** To be utilized by Vaelethron to facilitate the negotiation and eventual exile of the halfling factions.
+*   **Statue Head Trap (Amber Eyes):** A 50 lb trap considered as a potential "opener" for the battle if it can be triggered via explosion from across the chasm, though its reliability is unproven.
+*   **Red and Yellow Glass Spheres:** Considered separately as an alternative gear option to bring for the assault.
 
 ## 6. Tactical Planning
-The company has prioritized a "Plan A" stealth approach:
+The company has prioritized a "Plan A" stealth approach (based on players' unverified recollections of the Great Chasm—estimated by players at roughly six hexes wide, with an open-air edge or window-like opening/barricade on the halfling side and a northern bridge visible from the northern lookout room):
 1.  **Infiltration:** Michael and Vallium will use *Flight* (via potion or spell) and *Invisibility* to cross the chasm and enter the center room undetected. Others may be brought across via *Walk on Air*.
 2.  **Assassination:** Deploy a *Magebane Grenade* against the wizard and eliminate Phlebotomas and his immediate guards.
 3.  **Containment:** Potentially use *Magelock* to seal doors, trapping enemies within specific chambers.
@@ -81,5 +81,5 @@ The company has prioritized a "Plan A" stealth approach:
 *   **The Obelisk:** Whether additional obelisks exist or if different colored glass squares are required to trigger the mechanism.
 *   **Nyema’s Recovery:** The method for locating Nyema's body and the specific wedding necklace required for Yrtol.
 *   **The Eye Opener Trade:** Locating a sufficient supply of mushrooms to satisfy the Fire Mephits.
-*   **The Statue Head:** Determining if the amber-eyed statue head can be used as an effective explosive opening move, or if red/yellow glass spheres are required.
+*   **The Statue Head & Glass Spheres:** Determining whether to bring the amber-eyed statue head trap (and if it can be reliably triggered as an explosive opening move), and separately whether to bring the red or yellow glass spheres.
 *   **Scouting:** The potential utility of using a *Wizard Eye* for scouting enemy positions before the assault.

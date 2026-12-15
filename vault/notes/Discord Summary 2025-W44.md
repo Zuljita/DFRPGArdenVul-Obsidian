@@ -30,27 +30,27 @@ The company has completed a period of significant social and commercial activity
 ## 2. Events & Actions by Character
 
 ### Vallium Halcyon
-* **Town Actions:** Undertook the "Gauntlet of Gosterwick," a feat of carousing involving visits to all nine local taverns and two inns in a single night; the endeavor cost $500 but provided significant social momentum. Commissioned a custom embroidered patch from T/Tasha’s Tailor Shop depicting eleven wooden mugs to commemorate the event ($25).
+* **Town Actions:** Undertook the "Gauntlet of Gosterwick," a feat of carousing involving visits to all nine local taverns and two inns in a single night; the endeavor cost $500 but provided significant social momentum. Commissioned a custom embroidered patch from Tasha's Tailor Shop depicting eleven wooden mugs to commemorate the event ($25).
 * **Alchemy/Crafting:** Attempted to brew an Alkahest Grenade; the attempt resulted in failure and incurred additional material costs.
 * **Research:** None this week.
 * **Equipment Changes:** Acquired a custom commemorative patch.
 
 ### Uvash Edzuson
 * **Town Actions:** Acted as a companion and witness during Vallium Halcyon’s "Gauntlet of Gosterwick." 
-* **Alchemy/Crafting:** Successfully brewed a Greater Healing Potion at a discounted cost earlier in the week.
+* **Alchemy/Crafting:** None this week.
 * **Research:** None this week.
 * **Equipment Changes:** None this week.
 
-### Ioannes Grammatios Byzantios
+### Ioannes Grammatikos Byzantios
 * **Town Actions:** Purchased five Minor Healing Potions from local stock. Utilized a power item to re-apply a *Bless* effect upon Uvash Edzuson ($200 cost). 
-* **Alchemy/Crafting:** None this week.
-* **Research:** None this week.
+* **Alchemy/Crafting:** Successfully brewed a Greater Healing Potion at a discounted cost.
+* **Research:** Researched the soapstone idol, identifying it as an icon of Kauket, an obscure ancient salamander demon god.
 * **Equipment Changes:** None this week.
 
-### Vaelitharon "Vael" Sunshadow
-* **Town Actions:** Engaged in diplomatic inquiries with the wizard Asrotelion regarding the whereabouts of the rogue archmage Cerbactos and the stolen tomes. Discussed a potential rate for providing identification services for the company's recent loot.
+### Vaelethron "Vael" Sunshadow
+* **Town Actions:** Acted as a wingman/bodyguard during Vallium Halcyon's "Gauntlet of Gosterwick" and engaged in diplomatic inquiries with the wizard Asrotelion regarding the rogue archmage Cerbactos and the stolen tomes. Agreed to identify the company's recent magic loot at half NPC rates ($50/item, earning $500 total, with no charge where NPCs were needed). Called in Pelteon to appraise two uncertain Thothian masks and gem merchant Chairduster to appraise a pouch of low-value gems.
 * **Alchemy/Crafting:** None this week.
-* ** Research:** None this week.
+* **Research:** None this week.
 * **Equipment Changes:** None this week.
 
 ## 3. Lore & Discoveries
@@ -58,6 +58,8 @@ The company has completed a period of significant social and commercial activity
 * **Gosterwick Establishments:** Through Vallium’s carousing, the full roster of local drinking establishments was confirmed. Taverns include: Baliff's Truncheon, Dripping Hog, Rusty Gauntlet, Old Well, Pyrite, Grinning Skull, Muddy Puddle, Three Hanged Men, and the Pig and Whistle. The two primary inns are the Yellow Cloak and the Stunned Acolyte.
 * **The Second Chance Company:** An encounter at the Muddy Puddle with Geleg, Tresti, Klisko, and Samantha the Red revealed that Plumthorn's Halflings have been defeated by the United Goblins. Consequently, the Halls of Thoth have been renamed "Upper Goblintown." This new faction permits passage through their territory provided donations of food, alcohol, or coin are made.
 * **The Theft from the College of Cinders:** The wizard Asrotelion revealed that the archmage Cerbactos stole several priceless, unique tomes from the College of Cinders decades ago. Asrotelion has tracked Cerbactos to the edge of the Empire, specifically near Arden Vul.
+* **Chairduster's Illness & Androsia's Aquamarine:** When Vael asked Gosterwick's primary gem merchant, Chairduster, to appraise the party's pouch of low-value gems, Chairduster was visibly sick yet still working. The GM confirmed the party had previously sold him an aquamarine gem found in Androsia's cave.
+* **APC Apartment Complaint:** While appraising two Thothian masks for Vael, Pelteon made a snide comment warning the party about bringing live goats and dead monsters into their APC apartments.
 
 ## 4. World Rulings
 * **Trade and Wealth:** Due to Uvash Edzuson’s "Very Wealthy" status, items sold by the company are valued at 100% of their worth.
@@ -84,3 +86,4 @@ The company has completed a period of significant social and commercial activity
 * **The Soapstone Idol:** Whether an offering to the idol will trigger a response from Kauket remains untested.
 * **The Bounty of the Beetle:** A potential bounty involving "The GOAT" and a Giant Boring Beetle corpse is pending.
 * **Research Leads:** The company has yet to decide on a specific topic for upcoming research (potential leads include methods for dealing with Wraiths).
+* **Chairduster's Illness:** Whether gem merchant Chairduster's sickness is mundane or linked to the aquamarine gem from Androsia's cave sold to him earlier remains unknown.

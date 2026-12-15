@@ -25,7 +25,7 @@ source_week: week-ending-2026-10-09-2300-central
 **Week Ending:** 2026-10-09 23:00 CDT
 
 **Summary**
-The company spent the week engaged in intensive logistical preparation and scholarly research within Archontos. While efforts to locate Zhorak's Forge yielded no new geographic leads, significant progress was made in decoding ancient Setite communications and mapping the Rudishva teleporter network.
+The company spent the week engaged in intensive logistical preparation and scholarly research in Gosterwick (following the recent shopping trip to Archontos). While efforts to locate Zhorak's Forge yielded no new geographic leads, significant progress was made in decoding ancient Setite communications and mapping the Rudishva teleporter network.
 
 **Events & Actions by Character**
 
@@ -46,7 +46,7 @@ The company spent the week engaged in intensive logistical preparation and schol
     * Engaged in chess instruction with Theopolis, resulting in a loss (1-2) at a cost of $50.
     * Collected five embroidered badges from Tasha.
     * Visited Nikandros to acquire Flexible Light Armor (Dragonhide).
-    * Inquired with Barnaby Goodbarrel regarding the status of Mt. Juventus Shares; no responses have been enough received.
+    * Inquired with Barnaby Goodbarrel regarding the status of Mt. Juventus Shares; no responses have been received.
     * Settled various expenses: APC Membership Fee ($13), weekly wages for Basil ($7), Gosterwick Taxation ($11), and Archontos lodging/expenses ($2,919).
     * Purchased a Ghost Weapon Broadsword ($30,000).
 * **Alchemy/crafting attempts and results:** 
@@ -58,7 +58,7 @@ The company spent the week engaged in intensive logistical preparation and schol
     * Acquired Flexible Light Armor (Dragonhide).
     * Acquired Ghost Weapon Broadsword.
 
-**Vaelitharon "Vael" Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 * **Town actions taken:** 
     * Conducted a Streetwise search for a trapfinding kit; no such kit was available.
     * Checked on the status of the letter to the Deepton mine and communications from Wicktrimmer regarding the "Bad Neighbors"; neither yielded results.
@@ -66,20 +66,16 @@ The company spent the week engaged in intensive logistical preparation and schol
 * **Alchemy/crafting attempts and results:** 
     * Successfully brewed alkahest.
 * **Research undertaken and findings:** 
-    * *Meson's Guide to the Brothels of Archonts*: Revealed a list of 200 establishments as they existed 1,300 years ago.
+    * *Meson's Guide to the Brothels of Archontos*: Revealed a list of 200 establishments as they existed 1,300 years ago.
     * *Vul Speaks*: Found no mention of "Vul's Insight."
     * *Diary of Hellas*: Recorded the account of Hellas discovering and attempting to master arcanum, which ultimately led to a loss of sanity and coherence.
     * Researched "Vul's Insight"; no information was found.
 * **Equipment changes:** 
     * Acquired 2 glue grenades.
-    * Acquired a platinum goblet and a matching platinum serving set (recovered from a skeleton).
     * Wand usage: 4 of 20 charges consumed.
 
 **Uvash Edzuson**
-* **Town actions taken:** Assisted Ioannes Grammatikos Byzantios in his various research endeavors.
-
-**Archon Shiva (Mercenary)**
-* **Town actions and status:** Noted potential for exhaustion during upcoming sessions; availability may be limited by work or health.
+* **Town actions taken:** Absent this week (no town actions or research); offered his Belt of Strength for party members to borrow.
 
 **Lore & Discoveries**
 * **The Constantius Code:** The diary of the Setite spymaster Constantius utilizes a pattern of "Significant Capitals" to hide messages, specifically regarding documents hidden near a Black Boar statue. (Source: *Diary of Constantius*)

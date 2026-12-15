@@ -25,7 +25,7 @@ source_week: week-ending-2026-05-22-2300-central
 **Week Ending:** 2026-05-22 23:00 CDT
 
 **Summary**
-The company Chrysalis successfully hunted and slew a Behir within its lair, though the retreat to [[locations/Beacon.md|the Beacon]] was marked by a harrowing ambush from a creature descending from the ceiling. Following the combat, the party processed the kill—including skinning the beast—and secured valuables before retreating via magic carpet. While the immediate threat of the Behir has passed, the company must now address cursed magical effects acquired during the encounter and prepare for rising tensions involving the Rudishva.
+Right for Riches Company successfully hunted and slew a Behir within its lair, though the retreat to [[locations/Beacon.md|the Beacon]] was marked by a harrowing ambush from a ceiling predator in the final room. After Vaelethron escaped the creature's grapple via *Blink* (requiring a death check) and Vallium drove it off, the party made a quick stop to grab valuables and retreated back to the Beacon. Following the delve, the company returned to town, where Vaelethron paid to have his cursed magical effect removed, and prepared for rising tensions involving the archmage Kerbog Khan.
 
 **Events & Actions by Character**
 
@@ -40,7 +40,7 @@ The company Chrysalis successfully hunted and slew a Behir within its lair, thou
 * **Town actions taken:** None this week.
 * **Alchemy/crafting attempts and results:** None this week.
 * **Research results:** None this week.
-* **CRITICAL NOTE: DR Calculation:** It has been established that against electrical or lightning-based attacks, metal armor provides only DR 1. Consequently, Vallium's effective DR against such elements is 6 (comprising +1 Heavy Plate, +1 Armor Mastery, +1 Tough Skin, and +3 Ring of Protection; the Fortify enchantment is negated by the higher value of the Ring).
+* **CRITICAL NOTE: DR Calculation:** GM `.dripton` corrected Vallium's normal torso DR to 12 (not 13), because a *Ring of Protection* and the *Fortify* enchantment are never cumulative. Against electrical or lightning-based attacks, metal armor provides only DR 1, making Vallium's effective torso DR 6 (+1 Heavy Plate, +1 Armor Mastery, +1 Tough Skin, and +3 Ring of Protection; Fortify +1 is negated by the higher Ring bonus).
 * **Character advancement:** None this week.
 * **Equipment changes:** None this week.
 
@@ -49,34 +49,33 @@ The company Chrysalis successfully hunted and slew a Behir within its lair, thou
 * **Alchemy/crafting attempts and results:** None this week.
 * **Research results:** None this week.
 * **Character advancement:** None this week.
-* **Equipment changes:** The company noted that Ioannes's belt is a Dwarven belt that provides increased bonuses if the user is *not* a dwarf. There is also concern regarding whether his power item may need to provide energy to sustain the party during heavy combat.
+* **Equipment changes:** It was noted that Ioannes's belt is a Dwarven belt providing greater bonuses if the wearer is *not* a dwarf. The party also noted that Ioannes's power item might need recharging if tapped during the Behir fight.
 
-**Vaelitharon "Vael" Sunshadow**
-* **Town actions taken:** None this week.
+**Vaelethron "Vael" Sunshadow**
+* **Town actions taken:** Paid $1,000 for an extortionate *Remove Curse* during the May 22 town phase after returning to the Beacon, clearing the cursed "Set's Gift of Zapping People" ("Set blast") acquired from the Set statue runes.
 * **Alchemy/crafting attempts and results:** None this week.
 * **Research results:** None this week.
 * **Character advancement:** None this week.
-* **Equipment changes:** Acquired a magical effect known as "Set's Gift of Zapping People" (or "Set blast") following an interaction with the Set statue; however, this effect is currently cursed and requires de-cursing. His power item currently holds 10 charges and requires recharging.
+* **Equipment changes:** Escaped the ceiling predator via *Blink* (making a death check). Prior to the Behir fight, his power item held approximately 10 charges and needed recharging after the delve.
 
 **Mercenary: Basilisk**
-* **Status:** Active. It has been noted that the mercenary now possesses Darkvision via a familiar.
+* **Status:** Active (selected for Session 53). Raised HT to 16 (HT 15 [10], HT 16 [10]) and gained Darkvision (Granted by Familiar) [15], reaching 253 CP (after correcting a duplicate Singing-15 entry).
 
 **Lore & Discoveries**
-* **Behir Physiology:** The Berit possesses a Size Modifier of +5.
+* **Behir Physiology:** The Behir possesses a Size Modifier of +5.
 * **Historical Texts:** 
-    * *The Honorable Life of Ligareus, Archont*.
-    * *Irene Ballatrix: On the Wars of this Great Archon*.
-    * *The Long Death* contains information regarding the creation of mummies; the collected fragments currently held by the company appear to form a complete set of information.
+    * *The Honorable Life of Ligareus the Archon* (confirmed over *The Honorable Life of Ligareus, Archon*).
+    * *Irene Ballatrix: On the Wars of this Great Archon* (confirmed over *...the Great Archon*).
+    * *Preparing for the Long Death* / *The Long Death*: Concerns the creation of mummies. Combining the two pieces the party kept (a portion found 2026-04-24 and an unpowered scroll found 2026-03-20) with the 1/3 portion previously sold to Lyssandra (2025-11-07) appears to form a complete set; thus, the party does not currently hold the complete text.
 
 **World Rulings**
-* **Spell Acquisition:** Mages can only learn new spells through the use of spellbooks. Upon memorization, spellbooks degrade, preventing issues of infinite scarcity. A mage begins their journey with a limited repertoire of approximately six spells chosen from a pool of roughly thirty.
-* **Armor & Elemental Resistance:** Metal armor provides only DR 1 against electrical or lightning-based attacks.
-* **Enchantment Stacking:** The bonuses provided by a *Ring of Protection* and the *Fortify* enchantment are not cumulative; the higher value takes precedence.
-* **Ordnance Deployment:** Rudishva Grenades are compatible with the mundane Throwing skill, providing a +4 bonus when targeting a specific hex.
+* **Armor & Elemental Resistance:** Metal armor provides only DR 1 against electrical or lightning-based attacks; other DR sources (Armor Mastery, Tough Skin, Ring of Protection) still apply.
+* **Enchantment Stacking:** The bonuses provided by a *Ring of Protection* and the *Fortify* enchantment are never cumulative; the higher value takes precedence (correcting Vallium's normal torso DR from 13 to 12).
 
 **Item Intelligence**
-* **The Set Statue:** This large, rune-covered artifact is located at the site of the Behir's death. It was determined to be too massive to transport in one piece and remains in the lair, bearing sword wounds.
+* **The Set Statue:** The animated Set statue remains where the party slew it (in Session 52a, not at the Behir's lair), mostly in one piece aside from sword wounds; it was too massive to transport whole, and the party got distracted by its runes before disassembling it.
 * **The Dead Inside Key:** A copy of the key to the [[locations/Dead Inside Entrance.md|"Dead Inside"]] door is to be delivered to the Goblin Keymaster.
+* **Rudishva Grenades (Player Expectation):** Archon Shiva noted in OOC planning that Rudishva Grenades probably use the mundane Throwing skill (+4 when targeting a specific hex), though `.dripton` made no ruling on this.
 
 **Tactical Planning**
 * **Cloister Operations:** The company intends to prioritize clearing all portable assets from areas connected to the [[locations/Cloister.md|Cloister]] and mapping the existing teleportation network. Plans include traveling via the [[items/Rudishva Teleportation Pad.md|Rudishva Teleportation Pad]] to [[locations/Cloister.md|the Cloister]], moving west to the acidic pool room, and proceeding up to the room containing the Chaotic Sweat.
@@ -86,9 +85,9 @@ The company Chrysalis successfully hunted and slew a Behir within its lair, thou
     * The company aims to clear the area south of the basket elevator to ensure it is safe for goblin patrols.
     * Following this, the party intends to use Scry Gate on five uncertain Teleportation Circle locations.
 * **Security:** The company aims to secure loot and protect areas against dragonfly automatons.
-* **Maintenance:** Immediate priorities include analyzing magic and de-cursing Vaelitharon's "Set blast."
+* **Maintenance:** Prior to Session 53, analyzing magic and de-cursing Vaelethron's "Set blast" were immediate priorities (Vaelethron paid $1,000 for *Remove Curse* during the May 22 town downtime).
 
 **Unresolved Threads**
-* **The [[factions/Rudishva.md|Rudishva]] Contact:** The intentions and threat level of Kahn remain unknown; the party is debating whether to maintain distance or prepare for a potential calculated assassination and looting should the turf war escalate.
-* **The Goblin Cult:** There are growing rumors of a "cult" among the goblins centered around the "GOAT," involving the sale of shards from a destroyed statue.
-* **The Statue's Fate:** The remains of the Set statue at the Behir lair remain an unaddressed element of the environment.
+* **Kerbog Khan:** The intentions and threat level of Kerbog Khan—a sketchy archmage who speaks Rudishva, seals agreements in blood, and may be able to use Rudishva teleporters—remain unknown. The party is debating whether to keep him at arm's length or conduct recon for a potential conflict if tensions escalate.
+* **Goblin Request for GOAT:** Goblins are selling shards of the statue partially wrecked by GOAT's summoned elephant and asked GOAT to return and summon another elephant to break the rest so they can sell more shards (Demented Avenger joked OOC about a "GOAT cargo cult" / "Cult of the GOAT").
+* **The Set Statue's Fate:** The remains of the animated Set statue where it was defeated remain uncollected and unaddressed.

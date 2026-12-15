@@ -29,7 +29,7 @@ The week was highlighted by the strategic sale of two surplus Mirrors of Life Tr
 
 **Events & Actions by Character**
 
-**Uvash Edzunson**
+**Uvash Edzuson**
 * **Town actions taken:** None this week.
 * **Alchemy/crafting attempts and results:** None this week.
 * **Research undertaken and findings:** None this week.
@@ -47,18 +47,18 @@ The week was highlighted by the strategic sale of two surplus Mirrors of Life Tr
 * **Town actions taken:** Conducted extensive research at the Arcane Practitioners' Club with assistance from Pelteon; paid APC membership fee ($13).
 * **Alchemy/crafting attempts and results:** Successfully brewed a *Major Healing Potion*.
 * **Research undertaken and findings:** Consulted the *Grimoire of Infamous Items Used By Nefarious Wizards*, which provided critical details on the mechanics and operational risks of the *Mirror of Life Trapping*; studied *Summoning From the Beyond* (noting summoning circles and the names of three specific demons); studied *Sorcerous Properties of Gems* (regarding the application of gems to enhance spells and potions); studied *Principles of Comedy* (detailing the biological basis and human benefits of laughter, omitting dwarves and elves).
-* **Character advancement:** Advanced **IQ to 17**; received 1 CP from the sale of two *Mirrors of Life Trapping*.
+* **Character advancement:** Advanced **IQ to 17**; received 2 CP from the sale of two *Mirrors of Life Trapping* (after Greybrown adjusted the final loot split so all four PCs reached 2 CP).
 * **Equipment changes:** Minor equipment tweaks.
 
-**Vaelitharon "Vael" Sunshadow**
-* **Town actions/Social:** Interviewed the alchemist Lyssandra to gauge her proficiency; allocated $5,000 for a bribe to Cronos. Personal expenses included rent ($150), shared deluxe apartment supplement ($50), Basil food budget ($100), APC membership fee ($13), and potion ingredients ($1,650).
-* **Alchemy/crafting attempts and results:** Successfully brewed a *Potion of Wisdom* (Alchemy roll: success; ingredient cost $1,650).
+**Vaelethron "Vael" Sunshadow**
+* **Town actions/Social:** Interviewed the alchemist Lyssandra to gauge her proficiency; paid a $1,250 bribe to Cronos and $6,250 for the map jewelry commission. Other personal expenses included cost of living ($150), shared deluxe apartment supplement ($50), Basil food budget ($100), hireling salary ($120), APC membership fee ($13), and *Potion of Wisdom* ingredients ($1,200).
+* **Alchemy/crafting attempts and results:** Successfully brewed a *Potion of Wisdom* (Alchemy roll: success; ingredient cost $1,200).
 * **Research undertaken and findings:** Consulted *Service Manual for Optical Devices produced by GnuCoder S.A.* (describing the internal mechanisms for repairing GnuCoder optical devices, noting its high mathematical complexity); studied *Solutions to the Propulsion Problem* by Chemical Engineer Fek-Prail (details converting the LOAV's short-range pulse engines into an interstellar time-dilation jump drive for up to 10 crew using centrifuged local orange rocks, propellant, and deuterium-2 extracted by Spiv-Kol); read *Successful Reanimation* (details preserving a living brain outside the body using electricity, arcanum, and an herbal concoction—clearly illegal necromancy); verified that the company's two copies of *Properties of Arcanum* are completely identical.
 * **Character advancement:** Advanced written Rudishva to "Accented" through intensive glyph study with Akla-Chah; gained the mage spell *Pol's Recall*; gained permanent +1 Will from Thothian interrogation; received 2 CP from the sale of two *Mirrors of Life Trapping*.
 * **Equipment changes:** Expended one charge from the *Ebony Wand of Magical Bolt*.
 
-**Mercenaries**
-* **Lyssandra:** Assessed by Vaelitharon to be a more proficient alchemist than himself, though possessing less experience regarding arcanum.
+**NPCs & Associates**
+* **Lyssandra (APC Alchemist):** Assessed by Vaelethron to be a more proficient alchemist than himself, though possessing less experience regarding arcanum.
 
 **Lore & Discoveries**
 * **The Azure Keep:** An ancient citadel undergoing restoration by Lady Alexia and the Knights of the Azure Shield for the past 25 years (Source: Vallium Halcyon research).
@@ -92,7 +92,7 @@ The week was highlighted by the strategic sale of two surplus Mirrors of Life Tr
   4. *Hall of Seeing & Well of Light*: If sunny, perform the *Litany of Light* with Yamki; otherwise cross the chasm to the fireball trap room and explore the secret area beyond.
   5. *Scribe Statues*: Explore beyond the chamber containing the 10 scribe statues.
   6. *Eastern Chasm*: Explore the eastern side of the Well of Light chasm.
-* **The "Roadtrip" Proposal:** A plan was discussed to travel to Archontos via the Tower of Pol for shopping, sightseeing, and carousing. Companions (Uvash, Vallium, Ioannes) would enter the retained Mirror of Life Trapping (accounting for leaving clothing behind), and Vaelitharon would cast *Pol's Recall* to transport the mirror back to the Beacon before releasing everyone.
+* **The "Roadtrip" Proposal:** A plan was discussed to travel to Archontos via the Tower of Pol for shopping, sightseeing, and carousing. Companions (Uvash, Vallium, Ioannes) would enter the retained Mirror of Life Trapping (accounting for leaving clothing behind), and Vaelethron would cast *Pol's Recall* to transport the mirror back to the Beacon before releasing everyone.
 
 **Unresolved Threads**
 * **Mirror Testing:** Physical in-session testing of the Mirror of Life Trapping (specifically verifying the safety and mechanics of the transport method) scheduled for the start of the next session.

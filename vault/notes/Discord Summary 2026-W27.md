@@ -30,10 +30,13 @@ The week was marked by the harrowing recovery of the mercenary Basilisk followin
 **Events & Actions by Character**
 
 **[[pcs/Ioannes Grammatikos Byzantios.md|Ioannes Grammatikos Byzantios]]**
-* **Town actions taken:** Conducted research into the Tower of Pol; read several historical and instructional texts including *Irene Bellatrix: On the Wars of the Great Archon, Deeds of Phagtro the Westron*, and the manual *74 Ways of Opening the Lotus*. 
+* **Town actions taken:** Conducted research into the Tower of Pol; read several historical and instructional texts including *Irene Bellatrix: On the Wars of the Great Archon*, *Deeds of Phagtro the Westron* (*Phagtro and the Pirates*), and the manual *74 Ways of Opening the Lotus*.
 * **Alchemy/crafting attempts and results:** Successfully brewed a *Potion of Fire Resistance*.
 * **Research results:** 
     * Investigated the Tower of Pol: Found no mention in public libraries. However, while browsing *Pol's Book of Laughs*, discovered the details of the spell "Pol's Recall" hidden among various jokes.
+    * Read *Irene Bellatrix: On the Wars of the Great Archon*: Learned that Irene Bellatrix was an Archon immediately following Marius Tricotor who discovered the Drowned Canyon, built a staircase down to it, and planned a spillway in the area.
+    * Read *Deeds of Phagtro the Westron* (*Phagtro and the Pirates*): A tale of an ancient Thorcin warrior captured by pirates who ended up taking control of their ship.
+    * Read *74 Ways of Opening the Lotus*: Discovered it is a sex manual; Ioannes only made it through about 10 of the ways before blushing too hard to continue.
 * **Character advancement:** Increased Perception to 17.
 * **Equipment changes:** None this week.
 
@@ -44,25 +47,36 @@ The week was marked by the harrowing recovery of the mercenary Basilisk followin
 * **Character advancement:** None this week.
 * **Equipment changes:** None this week.
 
-**Vaelitharon "Vael" Sunshadow**
-* **Town actions taken:** Performed routine maintenance on power cells using a new recharger; monitored the communications station for logged messages; purchased 13 bundles of garlic ($65).
+**Vaelethron "Vael" Sunshadow**
+* **Town actions taken:** Performed routine maintenance on power cells using a new recharger; monitored the communications station for logged messages; continued updating the chronicle of the Right for Riches Company; purchased 13 bundles of garlic ($65).
 * **Alchemy/crafting attempts and results:** Successfully brewed a *Potion of Fire Resistance*.
 * **Research results:** 
-    * Studied *Legionary Rex and the Hidden Temple*: A tale regarding the temple of the bat god Camazotz.
-    * Studied *[[items/The Fragment.md|The Fragment]]*: (Previously studied; no new information).
-    * Studied *Data Crystal: Injury and Disease: Practical Solutions*: A Rudishva-language guide for treating injuries and common diseases.
+    * Studied *Legionary Rex and the Hidden Temple* (written in Mithric): A tale regarding the lost temple of the bat god Camazotz, tended by vampire maidens whom Rex slays with stakes through their hearts before saving a maiden from sacrifice.
+    * Re-listed *[[items/The Fragment.md|The Fragment]]* by mistake (realizing he had already read it), though the GM clarified a key lore revelation from the text: the "ancient allies" Priscus Pulcher summoned with the words of power appear to have been dragons, including one whose name began with "YAS."
+    * Swapped the repeated slot to study *Codex of Cantor's Lament*: A song book revealing that Cantor's given name appears to be Eustachius.
+    * Studied *Data Crystal: Injury and Disease: Practical Solutions*: A Rudishva-language first aid and disease manual that can be used to study the First Aid skill (though it is uncertain how many listed diseases occur on Magae).
     * Glanced at the spell "Pol's Recall" within *Pol's Book of Laughs*.
 * **Character advancement:** None this week.
 * **Equipment changes:** None this week.
 
 **[[pcs/Vallium Halcyon.md|Vallium Halcyon]]**
-* **Town actions taken:** Attempted to research Archontean chess by comparing wall configurations to *Kel Bormint's Chess Diary*; presented findings to various taverns in [[locations/Gosterwick.md|Gosterwick]]; no experts were encountered.
+* **Town actions taken:** Attempted to research Archontean chess by comparing wall configurations to *Kel Bormol's Chess Diary*; presented findings to various taverns in [[locations/Gosterwick.md|Gosterwick]]; no experts were encountered.
 * **Alchemy/crafting attempts and results:** 
     * Failed to brew a *Potion of Fire Resistance* (Cost: $550).
 * **Research results:** 
-    * Determined that the symbols on the walls represent chess pieces and positions, though their specific significance remains unknown.
+    * Learned from *Kel Bormol's Chess Diary* that Kel Bormol's last few recorded games were against Hithra Paleologos (who reportedly relied too much on his High Priests). None of the dungeon wall positions appeared in the diary, though Vallium confirmed that the wall symbols represent chess pieces and positions.
 * **Character advancement:** None this week.
 * **Equipment changes:** None this week.
+
+**Lore & Discoveries**
+
+* **Ancient Allies of Priscus Pulcher:** *[[items/The Fragment.md|The Fragment]]* reveals that Priscus Pulcher acquired the item bearing the words of power to summon the "ancient allies," who appear to have been dragons—one with a name beginning with "YAS."
+* **Thorcin Explorer Note & Tomb Map:** A translated Thorcin note (with a map of tombs on the reverse) recounts an expedition after the Imperials fled to seek the unlooted tomb of Sethu, a priest of the bird-god (Thoth), near the Imperial Span. Finding the Span fallen and enemies to the north, the explorers (Eadred, Mirko, Gyth, and the unnamed mage author) scaled down the cliff face and entered an obscured circular portal opposite the nobles' tombs whose decoration did not belong to the ibis lords. A giant skeleton slew Eadred and Mirko; Gyth and the mage retreated, descended another 80', located Sethu's tomb (northeast of the Span, east and below the giant skeleton's tomb), and crossed the chasm by magic to rest in a cave across from it.
+* **Irene Bellatrix & the Drowned Canyon:** Irene Bellatrix succeeded Marius Tricotor as Archon, discovered the Drowned Canyon, constructed a staircase down to it, and planned a spillway in the area (Source: *Irene Bellatrix: On the Wars of the Great Archon*).
+* **Hithra Paleologos:** Named in *Kel Bormol's Chess Diary* as Kel Bormol's final recorded chess opponent, noted for relying too heavily on his High Priests.
+* **Cantor's Given Name:** *Codex of Cantor's Lament* identifies Cantor's given name as Eustachius.
+* **First Aid Study Source:** *Data Crystal: Injury and Disease: Practical Solutions* enables studying the First Aid skill.
+* **Text Languages:** *Legionary Rex and the Hidden Temple* is written in Mithric, and *Eighth Collegium - Fact or Fiction?* is written in Archontean.
 
 **Item Intelligence**
 
@@ -81,7 +95,7 @@ The week was marked by the harrowing recovery of the mercenary Basilisk followin
 
 The company is preparing for "Session 59: Kerbog Khan must die," with the following intended course of action:
 1. Perform town business, including Ioannes casting *Bless +2* and imbuing a ring with *Lesser Wish*.
-2. Utilize rugs and teleportation pads (Rudishva to Bastion, then East Pad to Nalfeshnee) to reach the [[npcs/Kerbog Khan.md|Kerbog Khan]] area via the Drowned Canyon.
+2. Utilize rugs and teleportation pads (Rudishva to Bastion, then East Pad to Nalfeshnee), then proceed west to the bored tunnel and travel up through the [[npcs/Kerbog Khan.md|Kerbog Khan]] area and up the spiral staircase into the Halls of Thoth NW, continuing south and down the stairs to reach the Drowned Canyon.
 3. Locate the statue of Basil, apply the *[[items/Collar of Servitude.md|Collar of Servitude]]*, and use *Stone to Flesh* to interrogate the statue regarding the Tower of Pol and Kerbog Khan.
 4. Execute an ambush, duel, or infiltration based on the information retrieved from the statue.
 

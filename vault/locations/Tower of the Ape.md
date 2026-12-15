@@ -30,6 +30,7 @@ A fortified tower complex connected to the caverns south of the [[locations/Howl
 - Vael detected a low-mana zone surrounding the tower during his approach via the balcony. [[sessions/Session 34c - Burglary and Death.md|Session 34c]]
 - Searching the library revealed that approximately half of the books were missing.
 - Uvash Edzuson fell in combat during the encounter at the tower.
+- The basement wizard's lab contained some remaining lab equipment and several broken pieces of magical items.
 
 ## Sessions
 - [[sessions/Session 34a - Hunting the Thane.md|Session 34a - Hunting the Thane]]
@@ -42,6 +43,7 @@ A fortified tower complex connected to the caverns south of the [[locations/Howl
 - Contains a deactivated teleporter that connects to the ruins of Arden Vul.
 - Features multiple levels including a balcony, library, dining room, kitchen, and basement cells.
 - Owned by a reclusive Archontean wizard.
+- During the battle in Session 34b, an Alchemist's Fire grenade was dropped through a murder hole, which Ioannes blocked with his shield and Salamander Amulet.
 
 ## Appears In
 

@@ -31,6 +31,7 @@ He was also hired by the group for a mission to the Great Cavern in Session 11, 
 - Can interact with force spheres; discovered they could be pushed around the room by pressing against them.
 - Uses a meteoric axe to cut through things.
 - Can facilitate quick exits using well-timed Intimidate checks.
+- Noted for high proficiency in the Prospecting skill. [[notes/Discord Summary 2025-W48.md|Discord Summary 2025-W48]]
 
 ## Actions in Sessions 42a–42b
 
@@ -55,6 +56,7 @@ He was also hired by the group for a mission to the Great Cavern in Session 11, 
 ## Appears In
 - [[sessions/Session 42a - Neferet.md|Session 42a - Neferet]]
 - [[sessions/Session 42b - Neferet and the Wraiths.md|Session 42b - Neferet and the Wraiths]]
+- [[sessions/Session 39 - Diving for the Yellow Card.md|Session 39 - Diving for the Yellow Card]]
 
 ## Earlier Appearances
 - [[sessions/Session 11 - The Great Cavern Redux.md|Session 11 - The Great Cavern Redux]]

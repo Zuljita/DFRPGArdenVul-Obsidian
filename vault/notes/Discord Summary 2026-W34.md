@@ -44,7 +44,7 @@ The company spent the week engaged in intensive scholarly pursuits, alchemical e
     * Inquired regarding the Archontos Property Deed; learned the property was destroyed by an earthquake and replaced by a temple.
     * Inquired regarding [[locations/Mt. Juventus.md|Mt. Juventus]] Shares; no information was found.
     * Read *Sixteen Steps to Successful Administration*; concluded he could likely run a successful trans-empire trading company if he followed the steps.
-* **Character advancement:** None this and week.
+* **Character advancement:** None this week.
 * **Equipment changes:** Purchased rations ($6) and a carousing boon ($125).
 
 **[[pcs/Ioannes Grammatikos Byzantios.md|Ioannes Grammatikos Byzantios]]**
@@ -56,13 +56,13 @@ The company spent the week engaged in intensive scholarly pursuits, alchemical e
     * *Fraternal Triumph, or Taticus and Thekla Against the Troll*: Written by Verdonius the Blessed.
     * *Seventeen Uses of a Dead Troll*: Written by Jacobus One-Arm.
     * *[[items/The Politics.md|The Politics]]*: Written by Teracleon.
-    * *Writ ([[npcs/Kerbog Khan.md|Kerbog Khan]])*: Sealed by the College of Cinder in [[locations/Narsileon.md|Narsileon]] and the House of Sight in Narsileon.
-    * *The Art of Becoming*: Confirmed that Lyssandra no longer possesses this text, having sold it to Wicktrimmer.
-* **Character advancement:** Planning to acquire the *Remove Curse* spell immediately, with *Levitation* to follow once sufficient funds are secured (motivated by a desire to keep up with his wizard girlfriend).
+    * *Writ ([[npcs/Kerbog Khan.md|Kerbog Khan]])*: Sealed by The Cold Fires, Collegium of Cinder in [[locations/Narsileon.md|Narsileon]] and Keko, thesmothete of the House of Sight in Narsileon.
+    * *The Art of Becoming*: Confirmed that Lyssandra does not own this text; the party previously sold it to Wicktrimmer, who no longer has it.
+* **Character advancement:** Planning to acquire the *Remove Curse* spell immediately, with *Levitation* to follow once HT 14 is fully bought (motivated by a desire to keep up with his wizard girlfriend).
 * **Equipment changes:** None this week.
 
-**Vaelitharon "Vael" Sunshadow**
-* **Town actions/Actions in Field:** Studied at the APC to learn *Simple Illusion* and *History*; purchased supplies for the ritual of Pol's Recall ($1,000); commissioned a metal identity card necklace to serve as a spell focus ($100). Attempted to rig the Beacon iris valves with a cord to trigger the Watcher; the attempt failed as the valves contain safety systems that prevent them from closing on the cord. Is planning to build or commission a counterweighted windlass in Akla-Cha’s room using a cord, catch, and cowbell to hold the doors open and automate the trap reset.
+**Vaelethron "Vael" Sunshadow**
+* **Town actions/Actions in Field:** Studied at the APC to learn *Simple Illusion* and *History*; purchased supplies for the ritual of Pol's Recall ($1,000); commissioned a metal identity card necklace to serve as a spell focus ($100) and completed the Pol's Recall ritual on the Bridge (stinking up the Bridge in the process). Attempted to rig the Beacon iris valves with a cord to trigger the Watcher; the attempt failed as the valves contain safety systems that prevent them from closing on the cord. Built and tested a counterweighted windlass and cowbell rig in Akla-Chah’s room; successfully got the Watcher to ring the cowbell, though he is uncertain how reliable the mechanism will be long-term. Also tested whether Akla-Chah could command the party's elvish rope (it would not respond).
 * **Alchemy/crafting attempts and results:** Successfully brewed a *Potion of Wisdom* ($1,200).
 * **Research undertaken and findings:** 
     * Read *Fraternal Triumph*: An epic poem regarding twin duelists who slew a troll and founded an academy; the twins possessed matching magic swords.
@@ -84,7 +84,7 @@ The company spent the week engaged in intensive scholarly pursuits, alchemical e
 
 **World Rulings**
 * **Iris Valve Safety:** The iris valves within the Beacon contain internal safety mechanisms that prevent them from closing upon any inserted cords or tethers.
-* **The Elvish Rope:** The rope associated with Akla-Cha does not respond to commands issued by the Beacon computer.
+* **The Elvish Rope:** The party's elvish rope does not respond to commands from Akla-Chah.
 
 **Tactical Planning**
 The company intends to execute the following route for the upcoming session:

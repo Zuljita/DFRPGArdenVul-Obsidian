@@ -40,6 +40,7 @@ They are controlled alongside the Varumani Market by the [[factions/Varumani.md|
 - Has a hill in the center with a **pool of green water** on top. (Sample taken but not yet analyzed.)
 - Gold and magic detected inside the hill via Seek Earth/Seek Magic (Session 39).
 - Two Varumani ferry operators watched visitors; the party didn't want to poke around too conspicuously.
+- Platinum was also detected near the lift operators via Seek Magic/Earth (Session 39).
 
 ### Far (West) Side — Varumani Control Station
 - Has a giant stone chair and a gate behind it.
