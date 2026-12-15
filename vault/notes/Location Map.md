@@ -11,31 +11,29 @@ Auto-generated adjacency map of Arden Vul locations, clustered by graph communit
 
 ```mermaid
 flowchart LR
-  subgraph c_n_Glory_of_Thoth["Glory of Thoth cluster"]
-    n_Forum_of_Arden_Vul["Forum of Arden Vul"]
+  subgraph c_n_Arden_Vul["Arden Vul cluster"]
+    n_Arden_Vul["Arden Vul"]
     n_Pyramid_of_Thoth["Pyramid of Thoth"]
+    n_Forum_of_Arden_Vul["Forum of Arden Vul"]
     n_Tower_of_Scrutiny["Tower of Scrutiny"]
+    n_Glory_of_Thoth["Glory of Thoth"]
+    n_Great_Hall["Great Hall"]
     n_Hall_of_Heroes["Hall of Heroes"]
     n_Sundered_Span["Sundered Span"]
     n_Varumani_Lifts["Varumani Lifts"]
     n_Wet_Caves["Wet Caves"]
-    n_Glory_of_Thoth["Glory of Thoth"]
-    n_Great_Hall["Great Hall"]
+    n_Obelisk["Obelisk"]
     n_Square_Tower_East_of_Forum["Square Tower (East of Forum)"]
-  end
-  subgraph c_n_Beacon["Beacon cluster"]
-    n_Beacon["Beacon"]
-    n_Cloister["Cloister"]
-    n_Behir_Caves["Behir Caves"]
-    n_Rudishva_Bastion["Rudishva Bastion"]
-    n_Chasm_Floor["Chasm Floor"]
-    n_Tomb_of_Archon_Marius["Tomb of Archon Marius"]
   end
   subgraph c_n_Cliff_Face["Cliff Face cluster"]
     n_Baboon_Cave["Baboon Cave"]
     n_Howling_Caves["Howling Caves"]
     n_Cave_with_Spider_Webs["Cave with Spider Webs"]
     n_Cliff_Face["Cliff Face"]
+  end
+  subgraph c_n_Chasm_Floor["Chasm Floor cluster"]
+    n_Chasm_Floor["Chasm Floor"]
+    n_Rudishva_Bastion["Rudishva Bastion"]
   end
   subgraph c_n_Upper_Goblintown["Upper Goblintown cluster"]
     n_Forum_of_Set["Forum of Set"]
@@ -56,6 +54,7 @@ flowchart LR
   subgraph c_n_Hubs["Hubs cluster"]
     n_Gosterwick["Gosterwick"]
     n_Long_Stair["Long Stair"]
+    n_Beacon["Beacon"]
   end
   subgraph c_n_Newmarket["Newmarket cluster"]
     n_Narsileon["Narsileon"]
@@ -69,14 +68,19 @@ flowchart LR
     n_Hall_of_Forty_Pillars["Hall of Forty Pillars"]
     n_The_Obsidian_Gates["The Obsidian Gates"]
   end
+  subgraph c_n_Arena["Arena cluster"]
+    n_Arena["Arena"]
+    n_Inn_of_the_Lost["Inn of the Lost"]
+  end
   subgraph c_n_Temple_of_Set["Temple of Set cluster"]
     n_Sighing_Stair["Sighing Stair"]
     n_Temple_of_Set["Temple of Set"]
     n_Temple_of_Thoth["Temple of Thoth"]
   end
-  subgraph c_n_Arena["Arena cluster"]
-    n_Arena["Arena"]
-    n_Inn_of_the_Lost["Inn of the Lost"]
+  subgraph c_n_Cloister["Cloister cluster"]
+    n_Behir_Caves["Behir Caves"]
+    n_Cloister["Cloister"]
+    n_Tomb_of_Archon_Marius["Tomb of Archon Marius"]
   end
   subgraph c_n_Druid_s_Retreat["Druid's Retreat cluster"]
     n_Druid_s_Retreat["Druid's Retreat"]
@@ -91,21 +95,22 @@ flowchart LR
     n_Tomb_of_Theskalon["Tomb of Theskalon"]
   end
   n_Beacon ---|rug| n_Gosterwick
-  n_Upper_Goblintown ---|passage| n_Well_of_Light
   n_Beacon ---|teleporter| n_Cloister
+  n_Upper_Goblintown ---|passage| n_Well_of_Light
   n_Arden_Vul ---|contains| n_Pyramid_of_Thoth
-  n_Gosterwick ---|road| n_Long_Stair
   n_Gosterwick ---|road| n_Newmarket
+  n_Gosterwick ---|road| n_Long_Stair
   n_Cliff_Face ---|climb| n_Long_Stair
+  n_Goblin_Warrens ---|passage| n_Upper_Goblintown
   n_Arena ---|passage| n_Inn_of_the_Lost
   n_Glory_of_Thoth ---|stairs| n_Pyramid_of_Thoth
-  n_Temple_of_Set ---|passage| n_Temple_of_Thoth
-  n_Goblin_Warrens ---|passage| n_Upper_Goblintown
   n_Gosterwick ---|road| n_Narsileon
   n_Halls_of_the_Troll_Thegn ---|lift| n_Troll_Lifts
+  n_Temple_of_Set ---|passage| n_Temple_of_Thoth
   n_Forum_of_Set ---|passage| n_Upper_Goblintown
   n_Forum_of_Set ---|passage| n_Temple_of_Set
   n_Howling_Caves ---|passage| n_Well_of_Light
+  n_Druid_s_Retreat ---|passage| n_Well_of_Light
   n_Forum_of_Set ---|passage| n_Goblin_Market
   n_Cliff_Face ---|passage| n_Howling_Caves
   n_Arden_Vul ---|contains| n_Obelisk
@@ -115,23 +120,22 @@ flowchart LR
   n_Great_Cavern ---|passage| n_Great_Chasm
   n_Forum_of_Arden_Vul ---|passage| n_Pyramid_of_Thoth
   n_Forum_of_Arden_Vul ---|passage| n_Tower_of_Scrutiny
+  n_Glory_of_Thoth ---|passage| n_Great_Hall
+  n_Goblin_Market ---|passage| n_Howling_Caves
   n_Forum_of_Set ---|stairs| n_Sighing_Stair
   n_Southern_Necropolis_of_Set ---|passage| n_Tomb_of_Theskalon
   n_Sundered_Span ---|lift| n_Varumani_Lifts
+  n_Great_Chasm ---|lift| n_Varumani_Lifts
   n_Cliff_Face ---|passage| n_Great_Cavern
   n_Glory_of_Thoth ---|passage| n_Wet_Caves
   n_Azure_Keep ---|contains| n_Gosterwick
+  n_Baboon_Cave ---|passage| n_Howling_Caves
   n_Burdock_Valley ---|contains| n_Gosterwick
   n_Forum_of_Set ---|passage| n_Red_Bridge_of_Set
   n_Hall_of_Forty_Pillars ---|passage| n_The_Obsidian_Gates
   n_Gosterwick ---|road| n_Imperial_Road
-  n_Great_Chasm ---|lift| n_Varumani_Lifts
-  n_Glory_of_Thoth ---|passage| n_Great_Hall
-  n_Goblin_Market ---|passage| n_Howling_Caves
-  n_Baboon_Cave ---|passage| n_Howling_Caves
   n_Baliff_s_Truncheon ---|contains| n_Gosterwick
   n_Cave_with_Spider_Webs ---|passage| n_Cliff_Face
-  n_Druid_s_Retreat ---|passage| n_Well_of_Light
   n_Goblin_Great_Hall ---|passage| n_Goblin_Warrens
   n_Gosterwick ---|contains| n_The_Stunned_Acolyte
   n_Haunted_Tower ---|passage| n_Waterfall
