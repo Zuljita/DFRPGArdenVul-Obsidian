@@ -1,5 +1,5 @@
 ---
-title: "Book, "12 Labors of Arden", deluxe edition, Mithric"
+title: 'Book, "12 Labors of Arden", deluxe edition, Mithric'
 tags:
   - library
   - book
@@ -7,7 +7,7 @@ tags:
 redirect_to: vault/library/Twelve Labors of Arden.md
 status: redirect
 aliases:
-  - "Book, "12 Labors of Arden", deluxe edition, Mithric"
+  - 'Book, "12 Labors of Arden", deluxe edition, Mithric'
 ---
 # Book, "12 Labors of Arden", deluxe edition, Mithric
 

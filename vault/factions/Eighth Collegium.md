@@ -5,7 +5,7 @@ tags:
 identity_hints:
   - hidden Eighth Collegium
 related_entities:
-  - [[library/Eighth Collegium - Fact or Fiction.md|Eighth Collegium - Fact or Fiction?]]
+  - "[[library/Eighth Collegium - Fact or Fiction.md|Eighth Collegium - Fact or Fiction?]]"
 ---
 
 # Eighth Collegium

@@ -12,7 +12,7 @@ tags:
 aliases:
   - "12 Labors of Arden"
   - "12 Labors of Arden (deluxe)"
-  - "Book, "12 Labors of Arden", deluxe edition, Mithric"
+  - 'Book, "12 Labors of Arden", deluxe edition, Mithric'
   - "The Twelve Labors of Arden"
   - "The Twelve Labours of Arden"
 ---
