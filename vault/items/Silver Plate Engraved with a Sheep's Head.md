@@ -22,6 +22,7 @@ A decorative or ceremonial plate made of silver, featuring a distinct engraving 
 ## Known History
 Found by the party.
 - Found in a storeroom among sacks of dried mushrooms.
+- Found by Vael.
 
 ## Notes
 Could be related to the [[Sheepshead Rangers]].

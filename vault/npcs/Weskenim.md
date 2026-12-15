@@ -29,6 +29,7 @@ He maintains a court with a major-domo named [[npcs/Palestrim|Palestrim]] and ad
 - The [[factions/Eighth Collegium.md|Eighth Collegium]] sought the party's help to gain a direct audience with him.
 - The [[factions/Eighth Collegium|Eighth Collegium]] sought the party's help to gain a direct audience with him.
 - [[npcs/Temrin|Temrin]] has painted portraits of him.
+- He mentioned that while he might work out a passport system in the future to allow Varumani to visit the Forum, he did not want to allow exceptions yet ([[sessions/Session 69 - Clearing the Path to the Forum.md]])
 
 ## Roles & Influence
 - **Goblin Unifier:** Aspires to unite all goblin clans under his banner.
@@ -55,6 +56,7 @@ He maintains a court with a major-domo named [[npcs/Palestrim|Palestrim]] and ad
 - In Session 43c, agreed to take over the conquered Forum of Set and appointed his brother [[npcs/Gribble.md|Gribble]] as its new Lord.
 - The [[items/Scepter of the Goblins|Scepter of the Goblins]] is a flute carved from a troll femur. [[notes/Discord Summary 2026-W00.md|Discord Summary 2026-W00]]
 - Delivering jewelry to him is required to secure the right to commission maps from [[npcs/Temrin|Temrin]]. [[notes/Discord Summary 2026-W38.md|Discord Summary 2026-W38]]
+- The company has yet to decide whether to press him for the promised treaty/protection or maintain a civil relationship ([[notes/Discord Summary 2026-W46.md]])
 
 ## Sessions
 - [[sessions/Session 36 - Rescuing Deino's Kids.md|Session 36 - Rescuing Deino's Kids]]

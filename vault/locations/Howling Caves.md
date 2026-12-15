@@ -21,6 +21,7 @@ A major baboon-held cave network east of the [[locations/Well of Light.md|Well o
 - The party encountered several groups of large, aggressive-looking albino baboons in the caves, which were intimidated away using *Thunderclap*.
 - The caves contain pools of water, one of which held a silver ring inscribed "To Guivrel, with love from Lankios."
 - A passage connects the Howling Caves to [[locations/Goblin Market.md|Goblin Market]].
+- A passage connects the Howling Caves to the [[locations/Baboon Cave.md|Baboon Cave]].
 
 ## Sessions
 - [[sessions/Session 10 - Baboons, Ghouls, and a Mule.md|Session 10 - Baboons, Ghouls, and a Mule]]

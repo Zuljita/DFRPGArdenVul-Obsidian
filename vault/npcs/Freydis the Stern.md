@@ -24,6 +24,8 @@ She is a key figure in the administration of [[Gosterwick]].
 - Significant items that Freydis wants Ioannes to find ([[notes/Lady Alexia's Regalia.md|Lady Alexia's Regalia]])
 - Requested a meeting regarding found items and asked for time to consult with Lady Alexia ([[sessions/Session 8a - Never Trust a Scorpion.md|Session 8a]])
 - Received a letter from Vael regarding stone gifted to the town ([[sessions/Session 35 - The Scepter - Flute of the Goblins.md|Session 35]])
+- Offered condolences regarding Susarra's murder and promised to pass inquiries to Lady Alexia [[sessions/Session 24a - Revenge on the Set Cult.md|Session 24a]]
+- Sold four minor healing potions to Ioannes [[notes/Discord Summary 2025-W45.md|Discord Summary 2025-W45]]
 
 ## Sessions
 - [[sessions/Session 35 - The Scepter - Flute of the Goblins.md|Session 35 - The Scepter - Flute of the Goblins]]

@@ -15,6 +15,7 @@ Small, symbolic representations of the ankh, the ancient Egyptian hieroglyphic c
 - Three in number.
 - Made of silver.
 - Ankh-shaped.
+- Fit the indentations of the obelisk perfectly. [[notes/Discord Summary 2025-W39.md|Discord Summary 2025-W39]]
 
 ## Known History
 Found by the party during an exploration.

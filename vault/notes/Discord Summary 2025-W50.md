@@ -21,30 +21,29 @@ source_week: week-ending-2025-12-19-2300-central
 - Next Discord Summary: [[notes/Discord Summary 2025-W51.md|Discord Summary 2025-W51]]
 <!-- END AUTO NAV -->
 
-# Weekly Chronicle: The Tower of the Ape
-**Week Ending 2025-12-19**
+# Weekly Chronicle: Week Ending 2025-12-19
 
 ## 1. Summary
-The company continues its desperate struggle within the Tower of the Ape, facing a high-stakes encounter against enhanced, spear-wielding primates. The week was marked by significant loss, as Uvash Edzuson has fallen in combat, leaving the party to contend with both the immediate threat and the mounting logistical costs of survival.
+Following the Dec 13 recap of Session 34b (*Tower of the Ape*, already concluded on Dec 12), players held brief OOC retrospectives on spell efficiency and coordinated bringing Uvash—and potentially an existing Grudge Brigade mercenary—into the dungeon for the Dec 19 session. During the Dec 19 session itself, Uvash Edzuson died in combat, prompting OOC confirmation of the $15,000 Resurrection cost and an immediate decision to fund his resurrection from his personal wealth.
 
 ## 2. Events & Actions by Character
 
 **Uvash Edzuson**
-* **Status:** Currently deceased/incapacitated.
-* **Actions:** Following his fall, Edzuson has expressed intent to utilize available funds to facilitate resurrection. He noted that he possesses sufficient personal funds to cover the cost of the ritual.
-* **Character Development:** In anticipation of potential character regeneration or new ventures, Edzuson is evaluating attribute adjustments, specifically targeting an increase in Luck (currently three points below his desired threshold). He has also begun reviewing the rules for new character generation.
+* **Status:** Killed during the Dec 19 session.
+* **Actions (OOC):** After Uvash fell, Based Cosmo initially asked about new character generation rules before asking the cost of Resurrection. Once `.dripton` confirmed Resurrection costs $15,000, Based Cosmo immediately opted to pay for the resurrection from Uvash's personal funds (which Ioannes's player noted the party would have done regardless).
+* **Character Development (OOC):** Based Cosmo resolved to buy the *Luck* advantage after the session; he initially remarked he was three Character Points short, then immediately realized he already had enough Character Points saved and should have bought it earlier.
 
 **Vallium Halcyon**
-* **Actions:** Participated in the ongoing combat engagement within the Tower of the Ape. No specific purchases or research were recorded for this period.
+* **Actions:** No specific Discord town actions, purchases, or research were recorded for this week.
 
 **Ioannes Grammatikos Byzantios**
-* **Actions:** Participated in the ongoing combat engagement within the Tower of the Ape. 
+* **Actions:** No specific Discord town actions, purchases, or research were recorded for this week (OOC, Demented Avenger affirmed the party would draw on Uvash's funds to resurrect him).
 
-**Zuljita**
-* **Tactical Reflections:** Following recent encounters with intangible foes, Zuljita has been reviewing spell efficiency. It was noted that the expenditure of 10 FP against wraiths proved effective. Furthermore, tactical analysis suggests that the *Blur* spell provides superior utility and value compared to *Great Haste*.
+**Vaelethron "Vael" Sunshadow**
+* **Tactical Reflections (OOC):** On Dec 13, after Session 34b (*Tower of the Ape*) was behind the party, Vael's player (Zuljita) reflected on spell efficiency—noting that *Blur* offered far better value than *Great Haste* and confirming with `.dripton` that spending 10 FP against the wraiths worked (motivated by the party's earlier trouble with intangible foes in the Tower of Scrutiny).
 
 ## 3. Lore & Discoveries
-* **Location Context:** The current operations are centered within the "Tower of the Ape" (Session 34b).
+* **Session Context:** The Session 34b recap (*Tower of the Ape*, played Dec 12 while Uvash was absent) was posted on Dec 13. No new in-world lore discoveries were logged in Discord this week.
 
 ## 4. World Rulings
 * **Resurrection Costs:** The established cost for the ritual of Resurrection is $15,000.
@@ -53,10 +52,8 @@ The company continues its desperate struggle within the Tower of the Ape, facing
 * None this week.
 
 ## 6. Tactical Planning
-* The company’s immediate priority remains the resolution of the current combat encounter against the baboon host.
-* There is ongoing discussion regarding the potential introduction of new mercenaries to bolster the company's strength in future engagements, with opportunities for recruitment potentially coinciding with the resolution of Edzuson's status.
+* **Dungeon Reinforcement (Dec 13, prior to Uvash's death):** Archon Shiva asked whether there would be an opening to bring an existing Grudge Brigade mercenary into the dungeon for the Dec 19 session; Zuljita noted it would depend on whatever opening allowed absent Uvash to rejoin the party.
 
 ## 7. Unresolved Threads
-* **The Fate of Edzuson:** Whether the dwarf will be resurrected or if a new character will be introduced to the company remains undecided.
-* **Combat Resolution:** The outcome of the current struggle within the "murder closet" remains unknown.
-* **Mercenary Recruitment:** The timing and identity of any incoming mercenary support have yet to be determined.
+* **Uvash's Resurrection:** Executing the $15,000 Resurrection ritual for Uvash Edzuson using his personal funds.
+* **Mercenary Deployment:** Determining an in-dungeon opening for an existing Grudge Brigade mercenary to join the party.

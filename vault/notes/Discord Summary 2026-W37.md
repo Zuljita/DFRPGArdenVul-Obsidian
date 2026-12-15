@@ -38,9 +38,9 @@ Following the defeat of the dragon Craastonistorex, the company has transitioned
 
 **Vallium Halcyon**
 * **Town actions taken:** 
-    * Commissioned a full suit of heavy dragon hide armor, light dragon hide armor, and a dragon hide cloak from Nikandros; the smith requires the hides and will retain all scraps.
+    * Commissioned a full suit of heavy dragon hide armor, light dragon hide armor, and a dragon hide cloak from Nikandros; the leatherworker requires the hides and will retain all scraps.
     * Commissioned twelve silver-inset dragon tooth necklaces from Chairduster ($100–$1000 each); the finished pieces are noted to be exceptionally gaudy.
-    * Commissioned five embroidered green dragon badges from Tcha ($100 each).
+    * Commissioned five embroidered green dragon badges from Tasha ($100 each).
     * Engaged in carousing to celebrate the dragon's death (-$500).
     * Played multiple games of chess against Theopolis (Result: 1 draw, 2 losses).
     * Met with Theopilus to produce a copy of a new bronze key (-$10).
@@ -57,29 +57,29 @@ Following the defeat of the dragon Craastonistorex, the company has transitioned
     * Conducted propaganda efforts, informing Lyssandra, Pelteon, Onyx, Wicktrimmer, and Lady Alexia of the death of Craastonistorex to shape the narrative of the company's strength.
 * **Alchemy/crafting attempts and results:** Successfully brewed a *Potion of Flight*.
 * **Research undertaken and findings:** 
-    * Conducted research on the "Bridge of Wisdom" near the Statue of Vul; found references to "Vul's Pranks," involving unproductive rituals performed by apprentices.
+    * Researched the bridge near the Statue of Vul, discovering only that it was called the "Bridge of Wisdom" with no other details.
     * Read *A History of Dragonkind*, *Divine Breath of Thoth*, and *Practical Liturgies of Lord Thoth*.
 * **Character advancement:** None this week.
 * **Equipment changes:** None this week.
 
-**Vaelitharon "Vael" Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 * **Town actions and commerce:** 
     * Undertook research training at the Arcane Practitioner's Club (-$40).
+    * Asked Lyssandra if she could attune a scrying ball; learned she cannot because she was unjustly kicked out of school before learning how.
     * Purchased a Disguise Kit ($800).
     * Upgraded his Captain's Broadside ($43,000).
 * **Alchemy/crafting attempts and results:** 
-    * Successfully brewed a *Potion of Greater Healing*.
-    * Attempted to brew a *Potion of Water Fountain* (Failed; -$600).
-    * Attempted to brew a *Potion of Minor Healing* (Failed; -$150).
+    * Successfully brewed a *Potion of Major/Greater Healing* (-$800).
 * **Research undertaken and findings:** 
-    * Conducted research on the "Bridge of Wisdom" (finding no new details beyond those found by Ioannes).
+    * Conducted follow-up research using the name "Bridge of Wisdom" and uncovered an allusion to "Vul's Prank," in which Vul convinced some apprentices to spend days performing an unproductive ritual on a bridge.
     * Studied *The Pummeling Fists of Arak-Zhorr*.
     * Read *Voyages of the Shining Beacon of Glorious Heaven* (regarding the construction and launch of the Beacon, including an interview with Captain Leil-Jor).
     * Read *Proceedings against Triv-Lok* (detailing a court martial where Triv-Lok was convicted of abandoning her post to seek peace with the heqeti, resulting in cryogenic punishment).
     * Read *The Faithful Manager* (a Rudishva children's story involving children playing pranks on a manager).
 * **Character advancement:** 
+    * Learned *The Pummeling Fists of Arak-Zhorr* [1].
     * Increased training in Research.
-    * Not::ed increased physical vigor (+1 FP, +1 Hard to Kill) from recent dungeon travels.
+    * Noted increased physical vigor (+1 FP, +1 Hard to Kill) from recent dungeon travels.
 * **Equipment changes:** Acquired a crossbow sling.
 
 **Lore & Discoveries**
@@ -89,15 +89,19 @@ Following the defeat of the dragon Craastonistorex, the company has transitioned
 * ***Practical Liturgies of Lord Thoth***: A collection of 111 rituals, notably missing the "Litany of Light." (Source: Ioannes' Reading)
 * ***Seventeen Uses of a Dead Troll***: Details various uses for troll components, including blood for regeneration and eyes for alchemy. (Source: Vallium's Reading)
 * **Theological Status of Constructs**: The Church of Demma does not recognize constructs as "people," though assisting them is permitted provided they do not cause disruption. (Source: Vivian, Priest of Demma)
+* **Lyssandra and Pelteon's College Background**: Lyssandra cannot attune a scrying ball because she was unjustly kicked out of school before getting that far; she deliberately avoids all magical colleges (running her independent magic training outside Imperial borders and sending Pelteon to Newmarket for supplies). Pelteon was formerly an illusions major (light and darkness minor) at the College of Perception in Narsileon before leaving with Lyssandra following an undisclosed incident. (Source: GM Narrations)
 
 **World Rulings**
 * **Dragon Hide Crafting**: Nikandros can craft items from dragon hide but requires the hides and will retain all scraps. The cloak takes one week, light armor two weeks, and heavy armor one month to complete.
 * **Jewelry Production**: Chairduster can produce dragon tooth necklaces for $100–$1000 each depending on silver/gem usage; work begins approximately one week after the commission.
 * **Tailoring**: Tasha produces embroidered badges for $100 each, provided accurate reference imagery is supplied.
-* **Item Maintenance**: Certain magical items cannot be maintained through standard means.
+* **Spell Maintenance**: The queried spell cannot be maintained beyond its initial duration.
+* **Weapon Master (Knightly Weapons)**: Weapon Master (Knightly Weapons) [30] covers Uvash's desired Zodarrim-legal weapons (even though the package also includes edged weapons he will not use).
 
 **Item Intelligence**
-* **The Scrying Globe**: A device containing maps that correspond to the known geography of Magae. Attuning the globe requires an advanced degree; the skull-based variant must be held openly and emits smoke during use. (Source: Loot findings)
+* **Globe of Magae**: A physical globe with maps corresponding closely to known parts of the world, suggesting it may be a map of all of Magae. (Source: Loot findings)
+* **Scrying Ball**: A magical scrying device whose attunement requires an advanced college degree; neither Vael nor Lyssandra can attune it. (Source: Loot findings)
+* **Smoking Skull**: An evil communication skull that must be held openly and emits smoke when in use; slated for sale since the party already has Rudishva communication bracelets. (Source: Loot findings)
 * **Dagger of Venom**: A smaller implement than a Large Knife of Venom, capable of magically generating poison. (Source: Loot findings)
 
 **Tactical Planning**
@@ -105,7 +109,6 @@ The company intends to travel overland to Arden Vul to test the "Arden-vator" an
 
 **Unresolved Threads**
 * The potential revivification or repair of the construct, Cobban.
-* The identity of the scarred, one-eyed thief who once saved Uvash Edzuson.
+* The identity of the scarred, one-eyed thief speaking archaic Archontean who saved a dwarf acquaintance of Uvash from a pit trap on the fifth level.
 * Determining if any colleges (Order of Thoth or Collegium of Macrina) can assist with construct repair.
 * Investigation into the Dwarven Forge located within Arden Vul.
-* Whether Lyssandra is able to attune a scrying ball.

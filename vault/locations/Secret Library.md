@@ -18,3 +18,4 @@ A specific location containing recovered books and scrolls that characters have 
 ## Sources
 - [[notes/Discord Summary 2026-W01.md|Discord Summary 2026-W01]]
 - [[notes/Discord Summary 2026-W02.md|Discord Summary 2026-W02]]
+- [[sessions/Session 37 - Deino and the Eyeballs.md|Session 37 - Deino and the Eyeballs]]

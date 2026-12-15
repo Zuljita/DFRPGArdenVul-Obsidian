@@ -24,7 +24,7 @@ source_week: week-ending-2026-02-13-2300-central
 # Weekly Knowledge Base: 2994 AEP, Early February
 
 ## 1. Summary
-The company has focused its efforts on investigating the recent theft of a magical rug from the APC quarters and conducting diplomatic outreach within Goster/sterwick. While research into various undead threats has yielded useful tactical information, political tensions regarding the legitimacy of local leadership remain a complicating factor for future operations.
+The Right for Riches Company has focused its efforts on investigating the recent theft of a magical rug from the APC quarters and conducting diplomatic outreach within Gosterwick. While research into various undead threats has yielded useful tactical information, political tensions regarding the legitimacy of local leadership remain a complicating factor for future operations.
 
 ## 2. Events & Actions by Character
 
@@ -33,8 +33,8 @@ The company has focused its efforts on investigating the recent theft of a magic
 *   **Equipment:** None this week.
 
 ### Vallium Halcyon
-*   **Town Actions:** Departed for business in Newmarket. 
-*   **Equipment Changes:** Left several personal items available for the company's use during his absence: the Ring of Free Action, Torc of $\text{Protection}$, and the Gauntlet of Flaming Fury.
+*   **Town Actions:** Departed for business in Newmarket.
+*   **Equipment Changes:** Left several communal party items that he usually wears available for the company's use during his absence: the Ring of Free Action, Ring of Protection +3, Torc of Protection, and the Gauntlet of Flaming Fury.
 
 ### Ioannes Grammatikos Byzantios
 *   **Alchemy/Crafting:** Successfully brewed a Potion of Major Healing.
@@ -42,32 +42,32 @@ The company has focused its efforts on investigating the recent theft of a magic
 *   **Town Actions:** 
     *   Commissioned Fael to perform Beast Speech ($100) to interrogate the cat, Onyx, regarding the theft.
     *   Provided a reward of fish to Onyx for his cooperation.
-*   **Character Advancement:** Intelligence increased to 15; Alchemy skill increased accordingly.
+*   **Character Advancement:** Intelligence increased to 15 (Alchemy skill increased accordingly) and power item capacity increased to 50 FP.
 
-### Vaelitharon Sunshadow
+### Vaelethron "Vael" Sunshadow
 *   **Town Actions:** 
     *   Conducted an investigation within the APC quarters, interviewing residents including Lyssandra and Pelteon, and surveying the building for damages or lost items.
-    *   Utilized the *History* skill on the stolen rug to reconstruct its recent movements.
+    *   Studied and cast the *History* spell on the stolen rug to reconstruct its recent movements.
     *   Consulted with the lawyer Barnaby Goodbarrel ($100 for legal opinion; $200 to accompany him to meetings) regarding the theft and local political stability.
-    *   Met with Tresti (regarding Wicktrimmer’s absence) and Audun Yellow-Eyes to report the burglary.
+    *   Spoke with Tresti (who reported Wicktrimmer was away on a trading trip) and reported the burglary to one of Audun Yellow-Eyes's assistants, as Audun himself was unavailable.
     *   Presented a formal report to Lady Freydis, attempting to secure a boon while diplomatically managing information regarding the party's use of teleportation.
     *   Visited the Rarities Factor to evaluate the security of the company's stored goods.
-*   **Research:** Used *History* on the stolen rug; discovered the rug was moved via magic (Apportation or Invisibility) and placed into a Bag of Holding by a woman with red hair and heavy makeup, who then handed it to a male goblin.
+*   **Research:** Cast the *History* spell on the stolen rug (which plays in reverse chronological order). Combined with Onyx's account—having smelled an unknown invisible goblin in the APC apartment when the rug rolled itself up and vanished—Vael learned that nobody was visible holding the rug as it flew out the APC window (Apportation or Invisibility), vanished into underground corridors where the male goblin and a younger woman carried it, and was delivered by them to a middle-aged woman with red hair, heavy makeup, and fancy armor in the Settite room, before the party later recovered it and carried it back to the APC apartment in a Bag of Holding.
 
-### Chrysalis (Mercenary)
-*   **Character Advancement:** Arm Strength increased to 15.
-*   **Equipment Changes:** Assigned the Ring of Protection from Vallium's available gear.
+### Chrysalis (Grudge Brigade Mercenary)
+*   **Character Advancement:** Added Arm ST +5 (15 CP).
+*   **Equipment Changes:** Assigned the Ring of Free Action and Ring of Protection +3 from the communal party gear usually worn by Vallium.
 
-### Thronebreaker (Mercenary)
-*   **Character Advancement:** Acquired Pickaxe Penchant-4.
-*   **Equipment Changes:** Assigned the Torc of $\text{Protection}$ from Vallium's available gear.
+### Thronebreaker (Grudge Brigade Mercenary)
+*   **Character Advancement:** Acquired Pickaxe Penchant-4 (5 CP).
+*   **Equipment Changes:** Assigned the Torc of Protection and Gauntlet of Flaming Fury from the communal party gear usually worn by Vallium.
 
 ## 3. Lore & Discoveries
-*   **Theft Reconstruction:** Through the use of *History* and *Beast Speech*, it was determined that a thief—described as a woman with red hair, heavy makeup, and fancy armor—handed the stolen rug to a male goblin and a younger woman. The theft involved the use of magic (likely Invisibility or Apportation) and a Bag of Holding.
+*   **Theft Reconstruction:** Through the *History* spell (operating in reverse chronological order) and *Beast Speech* with Onyx, the company reconstructed the burglary: an unknown invisible goblin entered the APC apartment and magically stole the rug (no one was seen holding it as it flew out the window via Apportation or Invisibility). The rug then disappeared to underground corridors, where the male goblin and a younger woman carried it and delivered it to a middle-aged woman with red hair, heavy makeup, and fancy armor in the Settite room. The Bag of Holding sequence observed in *History* was the party's own subsequent recovery trip bringing the rug back to the APC apartment.
 *   **Undead Biology:** 
     *   **Liches:** Use phylacteries to protect their intellect from decay; information on them is largely speculative due to the rarity of survivors.
     *   **Mummies:** Resistant to cold and most physical weapons; vulnerable to fire, electricity, and holy water.
-*   **Political Climate:** The Empire does not formally recognize Lady Alexia’s claim to Gosterwick. Audun Yellow- $\text{Eyes}$ is considered a candidate for the Drome post by Lady Alexia, though his appointment by Keko the Lame remains unconfirmed.
+*   **Political Climate:** The Empire does not formally recognize Lady Alexia’s claim to Gosterwick. Audun Yellow-Eyes is considered a candidate for the Drome post by Lady Alexia, though his appointment by Keko the Lame remains unconfirmed.
 *   **Inscriptions & Correspondence:** 
     *   A Magic Mouth was discovered in the Great Hall, stating: *"The path of lord Priscus is the way to enlightenment and fulfilment. The eyes will tell you the way."*
     *   A letter from "Hellas" to Neferet, High Priestess, was recovered. It expresses refusal to relocate the contents of a special library due to the risks of necromancy and the public nature of Neferet's new residence. The author notes that Neferet may have already claimed the Circlet from the archon but warns against stealing the heritage of Lord Thoth.
@@ -93,7 +93,7 @@ The company intends to execute the following plan for the upcoming session:
 1.  **Offerings:** Make an offering to the Avatar of Bastet using Fael and a statue to inquire about the Settites, their weaknesses, and the status of Neferet/the Iron Circlet of Ghanor.
 2.  **Transit:** Use magical rugs to travel to the Beacon, then proceed through the Pyramid of Thoth to the Well of Light.
 3.  **Logistics:** Deliver food (specifically baboon food) to the apes at the Well of Light.
-4.  **Goblin Market:** Traverse goblin territory to visit the market; attempt to hire Temrin to locate a new command bracelet for Vaelitharon.
+4.  **Goblin Market:** Traverse goblin territory to visit the market; attempt to hire Temrin to locate a new command bracelet for Vaelethron.
 5.  **Exploration:** Visit the secret wizards near the Goblin Market and eventually move south through beastman territory toward the Great Hall to search for secret doors.
 
 ## 7. Unresolved Threads

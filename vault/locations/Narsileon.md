@@ -35,6 +35,8 @@ TBD
 - [[npcs/Tikun Thane.md|Tikun Thane]] was seen in a windowless room here.
 - A warrant for Cerbactos (Kerbog Khan) exists in Narsileon for charges of theft and treason, bearing the seals of The Collegium of Cinder and Keko, thesmothete of the House of Sight. [[notes/Discord Summary 2026-W42.md|Discord Summary 2026-W42]]
 - The Exarch of Narsileon named [[npcs/Lord Burdock.md|Iskander Lord Burdock]] after his father. [[notes/Discord Summary 2026-W35.md|Discord Summary 2026-W35]]
+- The author Yeng of Narsileon has expressed disdain for the rise of the Imperial Goblin, Kegfiller. [[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]]
+- [[npcs/Lord Burdock.md|Iskander Lord Burdock]] also rules Castleton and Castle Burdock, and holds Newcastle near Newmarket. [[notes/Discord Summary 2026-W35.md|Discord Summary 2026-W35]]
 
 ## Notes
 

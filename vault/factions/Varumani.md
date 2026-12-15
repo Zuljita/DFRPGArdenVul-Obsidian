@@ -32,6 +32,8 @@ They are considered the most powerful faction in the Halls.
 The faction is currently threatened by Kerbog Khan, who reportedly kidnaps Varumani for unauthorized medical experiments.
 - The Varumani consider the term "troll" to be derogatory.
 
+The faction includes some mages.
+
 ## Culture
 - Varumani crew historically subsisted on ration cakes, with a noted preference for the "flying desert avian" flavor. ([[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]])
 - *Varumani* is a spoken language; party members have studied it under [[npcs/Akla-Chah.md|Akla-Chah]]. ([[notes/Discord Summary 2026-W18.md|Discord Summary 2026-W18]], [[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]])
@@ -47,3 +49,4 @@ The faction is currently threatened by Kerbog Khan, who reportedly kidnaps Varum
 
 - Fought wars with Archonteans. ([[notes/Discord Summary 2025-W45.md|Discord Summary 2025-W45]])
 - Archon [[npcs/Marius Tricotor.md|Marius]]'s victories over the Varumani (and the [[factions/heqeti.md|Heqeti]]) established the Halls as Archontean territory until the Civil War and the subsequent Archontean retreat. ([[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]])
+- The Archontean tactical history *On the Wars of the Old Ones with the Trolls* documents campaigns against them. ([[lore/Varumani.md|Varumani lore]])

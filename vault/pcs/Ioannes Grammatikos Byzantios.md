@@ -119,6 +119,8 @@ Ioannes came to [[Gosterwick]] as a trained cleric, researcher, and exorcist wit
 - A legal writ regarding the arrest of Kerbog Khan authorizes Asrotelion to apprehend Cerbactos (Kerbog Khan) for theft and treason in Narsileon, bearing the seals of The Collegium of Cinder and Keko.
 - Research into *Craas's Ledger* revealed a 175-year history of faction tributes, noting that the Azure Knights and Lady Alexia have failed to pay.
 - Studied *Laelius's Linguistic Primer* and a *Translation of 250 Rudishva Glyphs to Mithric*, noting the extreme difficulty of mastering the alien Rudishva tongue.
+- Research into the history of dwarves in Arden Vul discovered that a group from Kazildor, led by Thuckar Gypsum, served as sappers and assassins for the Sortians during the Civil War, utilizing silence magic to tunnel through walls.
+- Recently learned the *Detect Magic*, *Seek Magic*, and *Seeker* spells.
 
 ## Portraits
 - ![[attachments/discord/Ioannes character updates/1354658076149420112-adventurer.jpeg]] — A character portrait of Ioannes.

@@ -25,54 +25,54 @@ source_week: week-ending-2025-09-26-2300-central
 **Period Ending:** September 26, 2025
 
 ## 1. Summary
-This week was characterized by the redistribution of recent spoils and intense strategic debate regarding the company's next moves within the Arden Vul. While no active delving occurred due to a scheduled hiatus in operations, the company focused on managing assets and weighing the merits of direct confrontation against the Cult of Set versus opportunistic manipulation of local bandit factions.
+This week was characterized by the redistribution of recent spoils and intense strategic debate regarding the company's next moves within Arden Vul. While no active delving occurred due to a scheduled two-week GM hiatus, the company focused on managing loot shares and weighing the merits of direct confrontation or sabotage against the Cult of Set versus taking action against Plumthorn's halfling gang.
 
 ## 2. Events & Actions by Character
 
 **Uvash Edzuson**
-*   **Loot Distribution:** Received 3,210 gold pieces as part of the recent wealth redistribution.
+*   **Loot Distribution:** Received $3,210 (2 loot XP threshold) as part of the recent wealth redistribution.
 
 **Vallium Halcyon**
-*   **Loot Distribution:** Received 4,050 gold pieces.
+*   **Loot Distribution:** Received $4,050 (2 loot XP threshold).
 *   **Research Proposals:** Proposed that the company undertake research into an individual known as Androsia to determine her nature and potential threats.
 
 **Ioannes Grammatikos Byzantios**
-*   **Loot Distribution:** Received 1,304 gold pieces.
-*   **Strategic Theory:** Proposed a method of utilizing high Charisma to recruit kobold or halfling forces to act as a proxy against more dangerous entities, such as ghasts.
-*   **Tactical Planning:** Suggested the use of Plumthorn’s gang as an expendable resource, potentially forcing them into a suicide mission against the Cult of Set after neutralizing their leadership (specifically targeting Plumthorn and Roskelly).
+*   **Loot Distribution:** Received $1,304 (taking the single-XP "hosehead" share this week so the rest of the party could reach 2 loot XP).
+*   **Tactical Planning:** Suggested taking action against Plumthorn's gang—potentially neutralizing their leadership (Plumthorn and Roskelly) and forcing the survivors against the Cult of Set.
 
-**Vaelitharon "Vael" Sunshadow**
-*   **Loot Distribution:** Received 3,540 gold pieces.
-*   **Asset Management:** The *Bag of Holding* will be retained by the company for bulk transport rather than being sold.
+**Vaelethron "Vael" Sunshadow**
+*   **Loot Distribution:** Received $3,540 (2 loot XP threshold) and managed the wealth redistribution spreadsheet to maximize party loot XP.
+*   **Asset Management:** Decided the company will retain the newly recovered *Bag of Holding* for bulk loot transport rather than selling it.
+*   **Logistics & Crafting:** Ordered a second custom Living Wheelbarrow (musing he could sell the original or eventually order a third).
 
-**Zuljita**
-*   **Logistics & Crafting:** Has ordered a third custom transport device (a wheelbarrow) to improve the efficiency of hauling loot from the dungeon.
-*   **Loot Distribution:** Managed the redistribution of recent wealth.
+**Michael J. Dundee**
+*   **Loot Distribution:** Received $3,000 (2 loot XP threshold) as part of the recent wealth redistribution.
 
-**/ Mercenaries**
-*   No mercenary activity recorded this week.
+**Mercenaries**
+*   No active mercenary deployments recorded this week (Grudge Brigade issued Update #14 noting Adventurer and Party Living Wheelbarrow pledges were delivered and work continues on custom Trailblazer pledges).
 
-## 3. Lore & Discoveries
-*   **The Settite Presence:** Estimates regarding the number of Settites in the immediate area vary; Zuljita estimates approximately 50 members, while Greybrown suggests a lower count of roughly 30. The company has successfully killed 8 Settites (5 on the first trip, 3 on the second) and knocked 2 others unconscious during recent encounters.
-*   **Halfling Relations:** There is speculation that the Settites may have placed a bounty (potentially 5,000 gold pieces per head) on the company following recent incursions.
-*   **Androsia Hypothesis:** Greybrown has hypothesized that Androsia is likely a witch, hag, or some other form of magic-using nonhuman.
+## 3. Lore & Discoveries *(Unverified Player Speculation)*
+*No new GM lore revelations occurred during this week's hiatus; the following reflects unverified player estimates and speculation:*
+*   **Settite Headcount Estimates (Speculation):** Players debated Settite strength in the area, with Vael's player estimating ~50+ and Vallium's player estimating closer to ~30. Vael's player recalled killing 5 Settites across two recent trips (3 on the first trip, 2 on the second), while Vallium's player noted killing 1 and knocking 2 unconscious during the final session of their multi-session delve.
+*   **Halfling Relations & Bounty (Speculation):** Players speculated that the Settites may have offered the halflings a bounty (jokingly guessing $5,000 per head) after the party led pursuing Settites into halfling territory.
+*   **Androsia Hypothesis (Speculation):** Vallium's player speculated that Androsia might be a witch, hag, or other magic-using nonhuman and suggested researching her.
 
 ## 4. World Rulings
-*   **Spell Interruption via Falling:** Dropping or dodging while under the effect of certain spells breaks the spell in the same manner as a fall. Unless *Slow Fall*, *Levitation*, or *Walk on Air* is cast before impact (the window for casting such a spell is approximately 5 yards), the caster will suffer falling damage.
+*   **Dodge and Drop under *Walk on Air*:** Using Dodge and Drop while under *Walk on Air* breaks the spell just like a fall, resulting in falling damage unless the caster can cast *Slow Fall*, *Levitation*, or another *Walk on Air* before impact (a falling character drops 5 yards before a 1-second spell can be cast).
 
 ## 5. Item Intelligence
 *   **Bag of Holding:** Retained by the company. Identified as a critical strategic asset for bulk loot extraction during prolonged delves.
-*   **Scarab of Protection from Death Magic:** Recovered during the recent delve; contained within the company's current hoard.
-*   **Magic Glass Eyes:** Identified as being made of common glass and possessing negligible market value.
-*   **Settite Gear:** Four sets of equipment were recovered from the recent encounter with Settite forces.
+*   **Scarab of Protection from Death Magic:** Recovered inside the Bag of Holding during the recent delve.
+*   **Magic Glass Eyes:** Identified as common glass of negligible market value.
+*   **Settite Gear & Miscellaneous Loot:** Four sets of standard Settite equipment, aquamarines, coins, a couple of keys, and black pudding were also logged on the loot sheet.
 
 ## 6. Tactical Planning
-*   **The "Sabotage" Doctrine:** Greybrown proposed a shift toward more subtle disruption of the Cult of Set, including destroying basket elevators (and backups), poisoning water supplies, or using *Mystic Mist* to create dissent and discomfort within their quarters.
-*   **Halfling Management:** The company is debating how to address the halfling presence, with options ranging from assassination/relocation to leveraging them as a buffer against the Settites.
-*   **Future Research & Coordination:** The company intends to coordinate research into Androsia and determine which specific potions must be brewed for upcoming expeditions. There remains an open question regarding whether other town activities should be coordinated alongside these efforts.
+*   **The "Sabotage" Doctrine:** Vallium's player proposed disrupting the Cult of Set via sabotage—destroying their basket elevator (and backup), despoiling food stores, poisoning water supplies, or leading monsters into their quarters. In OOC planning, Archon Shiva separately suggested slow-burn magical harassment such as running *Create/Shape Fire* through their quarters or casting long-duration *Mystic Mist* across walls to raise stress and dissent.
+*   **Halfling Management:** The company is debating how to address Plumthorn's halfling gang, with options ranging from assassinating leadership and demanding surrender/relocation to collecting Goblintown's bounty or leveraging them against the Settites.
+*   **Future Research & Coordination:** The company intends to coordinate research (such as into Androsia) and determine which specific potions to brew for upcoming expeditions.
 
 ## 7. Unresolved Threads
-*   **The Halfling/Settite Conflict:** The outcome of the clash between the Settites and halflings from two sessions prior remains unknown.
-*   **Bounty Status:** It is unconfirmed if the Settites have officially placed a bounty on the company's heads.
+*   **The Halfling/Settite Conflict:** The outcome of the clash between the pursuing Settites and the halflings from two sessions prior remains unknown.
+*   **Bounty Status:** It is unconfirmed whether the Settites have actually offered the halflings a bounty on the company.
 *   **Androsia:** The identity, nature, and potential threat level of Androsia remain uninvestigated.
-*   **Resource Requirements:** The specific list of necessary potions for future delves has yet to be determined.
+*   **Resource Requirements:** The specific list of potions to brew for future delves has yet to be determined.

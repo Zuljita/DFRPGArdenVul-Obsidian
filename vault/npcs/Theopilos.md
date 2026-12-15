@@ -19,6 +19,7 @@ appears_in:
 - Commissioned copies of several non-magical keys (including the large keys from Session 47 and the pentagram room key) for a total cost of $100 [[notes/Discord Summary 2026-W17.md|Discord Summary 2026-W17]]
 - Charged extra for immediate service/haste [[sessions/Session 54 - The Tomb of Marius.md|Session 54]]
 - Supervised by Ioannes while replacing all cat-hostile doorknobs in the Arcane Practitioners' Club with cat-operable levers at the request of his cat, Onyx [[sessions/Session 58 - Vertical Exploration.md|Session 58]]
+- Commissioned a copy of a newly acquired key (Page Reference 442) for $10 [[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]]
 
 ## Notes
 

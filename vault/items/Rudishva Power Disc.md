@@ -17,6 +17,8 @@ A power supply disc used to activate the Rudishva glyph on devices such as the G
 - Come in greater and lesser sizes; the appropriate size must match the device being powered.
 - These cells are roughly the size of two stacked silver dollars (the diameter of a D-cell battery but with the thickness of a coin) and weigh 0.25 lbs.
 - The *Power Supply Charger* is a plasteel cylinder (4' long, 2' diameter) used to recharge Lesser Power Supplies.
+- Selling these to local buyers may reveal Rudishva secrets; full value is only obtainable from those with complementary technology or instruction.
+- The charger contains a Greater Power Supply, but opening it requires Keyed Tool Number 7 and carries a high risk of fatal electric shock.
 
 ## Sources
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]

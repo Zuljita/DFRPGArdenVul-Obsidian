@@ -24,6 +24,7 @@ Horace Trych is an Archontean merchant and spy who operated in the [[locations/F
 - Made a list of his belongings in the vault for Vael.
 - His items were returned to him after the vault was opened.
 - Sold various magical items from his stock including Thothian teleportation squares.
+- Also sold several Sortian eyes, magic black sand, and a Rudishva power disc.
 
 ## Relationships
 - [[npcs/Lady Alexia Basileon.md|Lady Alexia]]: His claimed employer

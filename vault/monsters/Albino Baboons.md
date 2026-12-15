@@ -13,6 +13,8 @@ A group of large albino baboons, including intelligent four-armed leaders with a
 
 The population includes intelligent 4-armed baboon cooks, such as Yrsko.
 
+They are deterred by light.
+
 ## Sources
 - [[sessions/Session 3 - Dragons and Baboons and Beastmen, Oh My!.md|Session 3 - Dragons and Baboons and Beastmen, Oh My!]]
 - [[notes/Discord Summary 2025-W23.md|Discord Summary 2025-W23]]

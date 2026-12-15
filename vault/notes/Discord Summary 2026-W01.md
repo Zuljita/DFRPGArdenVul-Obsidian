@@ -22,52 +22,54 @@ source_week: week-ending-2026-01-09-2300-central
 <!-- END AUTO NAV -->
 
 # Weekly Chronicle: The Beacon Expansion & The Dragon’s Shadow
-**Date:** 2/Fidios, 2993 AE  
+**Date:** Week ending 2026-01-09 (Session 36 occurred 4 Fidios, 2993 AE; next meeting set for 11 Fidios)  
 **Subject:** Summary of Company Activities and Intelligence Gathered
 
 ## 1. Summary
-This week was defined by the logistical expansion of the Beacon annex and the distribution of recent spoils. While the company focused on fortifying their new holdings and refining alchemical recipes, the looming threat of a dragon has begun to shift all strategic focus toward reconnaissance and specialized preparation.
+This week was defined by the logistical expansion of the Beacon annex and the distribution of recent spoils for the Right for Riches Company. While the company focused on fortifying their new holdings and refining alchemical recipes, the looming threat of a dragon has begun to shift all strategic focus toward reconnaissance and specialized preparation.
 
 ## 2. Events & Actions by Character
 
 ### Uvash Edzuson
 *   **Research:** Undertook an investigation into the properties of the Feathers of Maat. Through the study of ancient human religious texts, it was discovered that these feathers may offer protection against Wights, Specters, and Vampires, provided they are held with steadfast faith.
-*   **Town Actions:** Pursued methods to increase Intelligence and invest in Power Investiture; noted the necessity of increasing Strength and Will to resist magical influence.
 
 ### Vallium Halcyon
-*   **Alchemy & Crafting:** Attempted to brew a Potion of Flight, which resulted in a failed, messy concolant that will require additional resources to rectify.
+*   **Alchemy & Crafting:** Attempted to brew a Potion of Flight, which resulted in a failed, messy concoction that will require additional resources to rectify.
 *   **Research:** 
-    *   Studied the "Song of Arden," uncovering a verse regarding the relationship between fear and strength.
+    *   Studied the "Song of Arden," uncovering a four-line verse regarding fear and strength.
     *   Dedicated time to studying Mithric; has achieved proficiency in Spoken/Broken Mithric.
 *   **Town Actions:** Assisted Basil with the provision of reading materials for Akla-Chah and Stamelis within the Beacon.
 
 ### Ioannes Grammatikos Byzantios
-*   **Alchemy & Crafting:** Successfully brewed a Major Healing Potion.
-*   **Research:** Investigated the nature of "Secret Names." Findings indicate that while true names grant power over demons and devils, these entities frequently use aliases to deceive; the study concluded with a warning against ever engaging in conversation with demons.
-*   **Equipment Changes:** Discovered a key during recent explorations, though it has since been lost and cannot be located.
+*   **Alchemy & Crafting:** Successfully brewed a Major Healing Potion (at a discount).
+*   **Research:** Investigated the nature of "Secret Names." Findings indicate that while true names grant power over demons and devils, these entities frequently use aliases to deceive, and the study concluded with a warning against ever engaging in conversation with demons. Notably, he found no mention of gods having secret names.
+*   **Equipment Changes:** Discovered a key during recent explorations and used it to open a secret door, though it has since been lost and cannot be located.
 
-### Vaelitharon "Vael" Sunshadow
+### Vaelethron "Vael" Sunshadow
 *   **Alchemy & Crafting:** 
     *   Successfully brewed a Potion of Gaseous Form (at a discount).
-    *   Successfully reverse-engineered the Frost Cage Potion, obtaining its recipe at a cost of $200.
+    *   Successfully reverse-engineered the Potion of Frost Cage, obtaining its recipe at a cost of $200.
 *   **Town Actions:** 
-    *   Utilized *Shape Earth* to expand the Beacon annex, adding a larder, privy, and expanded library.
+    *   Utilized *Shape Earth* to expand the Beacon annex, adding a larder, privy, hallway for future expansion, and expanded library.
     *   Commissioned a silver signet ring from the jeweler Chairduster ($500 for the ring, plus $100 for the design).
-    *   Negotiated the purchase of a Refrigeration Rock (Fridge Stone) for $10,000.
+    *   Purchased a Refrigeration Rock (Fridge Stone) from Creon for $10,000 (plus a $100 tip) and informed Creon of his interest in magical air purifiers and water sources.
     *   Established a weekly stipend of $100 to Basil for larder maintenance.
-    *   Consulted with the miner Bombur Mica regarding ventilation; however, the miner declined the contract due to the dragon threat.
-    *   Coordinated the transport of bricks via Basil using the *Viator* rug.
+    *   Consulted with the dwarven miner Bombur Mica (a member of Uvash's church) regarding ventilation; however, Bombur declined the contract after his wife refused to let him work in dragon territory.
+    *   Coordinated the transport of bricks via Basil using the *Exequor* rug (connecting the Beacon to the APC apartment) and sent another note to Freydis, who replied with thanks and directed any future building-supply donations for the town walls to the thesmothete, **Eusebia Phokas**.
 *   **Research:** Continued studies in the Rudishvan language, noting the extreme difficulty of the full glyphic script and the existence of a simplified "Semi-Glyphik" variant.
 *   **Equipment Changes:** 
-    *   Acquired Spider Silk Robes; paid Pelteon to recharge the item's power.
-    *   Sold old robes, with the proceeds shared equally among the company.
+    *   Acquired his commissioned Spider Silk Robes; paid Pelteon to recharge the item's power.
+    *   Had Uvash sell his old robes at 100% value without taking a broker's cut; Vaelethron kept the full $7,025 proceeds.
 
 ## 3. Lore & Discoveries
+*   **Hellas’s Letter to High Priestess Neferet (April, AEP 1787):** A verbatim historical letter from Hellas refusing High Priestess Neferet's demand to relocate the special library to her new residence off the Great Hall, arguing the entrance is too public and unsafe for acolytes to learn of the hidden works. Hellas condemns Neferet's necromantic quest for eternal life as grotesque and a perversion of Thoth's teaching, notes she already claimed the Circlet from the archon, and states that Hithra the Paleologue agrees with him (Source: GM `#pc-notes`).
+*   **The Ruby Throne Inscription:** An inscription in the floor of the Ruby Throne reads: *"Speak the secret name and claim thy reward"* (Source: `#pc-notes`).
 *   **The Feathers of Maat:** According to ancient human cult texts, holding these feathers with faith protects the bearer from Wights, Specters, and Vampires (Source: Uvash’s research).
-*   **Secret Names:** Knowledge of a demon's true name provides leverage, but demons use aliases to manipulate and kill their interlocutors (Source: Ioannes’ research).
-*   **The Song of Arden:** An ancient verse stating: *"Fear is the $\text{destroyer... Strength counters fear...}$"* (Source: Vallium’s research).
-*   **Rudishvan Script:** The full written language is notoriously difficult; a simplified version known as "Semi-Glyphik" is commonly used by various regional factions (Source: Akla-Chah).
-*   **The Floating Sage:** A non-magical scroll written in formal Mithric calligraphy contains the phrase *"Dubito, ergo cogito, ergo sum"* ("I doubt, therefore I think, therefore I am") (Source: Loot analysis).
+*   **Secret Names:** Knowledge of a demon's true name provides leverage, but demons use aliases to manipulate and kill their interlocutors; Ioannes's research found no mention of gods having secret names (Source: Ioannes’s research).
+*   **The Song of Arden:** An ancient four-line verse: *"Fear is the destroyer, it bites in the heart. / Fear brings me low, makes me writhe in the dirt. / Strength counters fear, pushes it deep in its hole. / Strength is my strength, let it fill all my soul."* (Source: Vallium’s research).
+*   **Rudishvan Script:** The full written language is notoriously difficult; a simplified version known as "Semi-Glyphik" is commonly used by Varumani, Varuda, and other non-Rudishva (Source: Akla-Chah).
+*   **The Floating Sage:** A non-magical scroll written in challenging formal Mithric calligraphy instructs: *"To operate the floating sage, one must slowly and clearly declaim the first principle of epistemology."* Informal block-print marginal notes add *"Dubito, ergo cogito, ergo sum"* ("I doubt, therefore I think, therefore I am") (Source: Loot analysis).
+*   **Wall Supply Donations:** Lady Alexia's steward Freydis thanked Vaelethron for his donated bricks and directed future correspondence regarding donations of building supplies for the town walls to the thesmothete, **Eusebia Phokas** (Source: GM town correspondence).
 
 ## 4. World Rulings
 *   **Vampiric Bite:** This ability functions upon living beings but is ineffective against constructs, undead, or machines.
@@ -86,7 +88,7 @@ This week was defined by the logistical expansion of the Beacon annex and the di
 The company’s immediate intentions for the upcoming session include:
 *   **Logistics:** Bulk purchasing of food supplies.
 *   **Reconnaissance:** Utilizing the "Viator" rug and *Blink Other* to reach the surface ruins; investigating the dragon's lair/treasure hoard to identify weaknesses (specifically targeting flight, breath weapons, and wyvern presence).
-*   **Diplomacy:** Meeting with Count Skleros; consulting the Children of Deino regarding support; potentially contacting the blacksmith Temrin for map commissions.
+*   **Diplomacy:** Meeting with Count Skleros; consulting the Children of Deino regarding support; potentially contacting the goblin mapmaker Temrin for map commissions.
 *   **Exploration:** Investigating the Pit of Fire, the Donkey Ears fountain area, and searching the Librarian's quarters for a "Secret Library."
 *   **Combat Tactics:** Testing a *Lightning Wall* against the wraiths of the Tower of Scrutiny; potentially using *Shrink* potions to reduce the dragon's size (noting potential resistance).
 

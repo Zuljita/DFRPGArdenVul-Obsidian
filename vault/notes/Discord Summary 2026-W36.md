@@ -39,18 +39,18 @@ Following the death of the dragon Craastonistorex, the company has focused on th
 **Vallium Halcyon**
 * **Town actions taken:** Purchased rations (-$6). 
 * **Alchemy/crafting attempts and results:** None this week.
-* **Research undertaken and findings:** Managed the storage of various dragon remains (hide, heart, blood, teeth, claws, etc.) using the Rocks of Refrigeration to preserve them for future use or crafting.
+* **Research undertaken and findings:** Managed the storage of various dragon remains (hide, heart, blood, teeth, claws, etc.) using the Rocks of Refrigeration to preserve them for future use or crafting. Inquired regarding the five previously collected Huge/Large Magic Gold Keys, confirming they are all identical 15-inch, 1.5-inch diameter, 15 lb magic rod-keys alongside separate matching platinum keys of the same design.
 * **Character advancement:** None this week.
-* **Equipment changes:** Total liquid assets recorded at $149,83ary.
+* **Equipment changes:** Total liquid assets recorded at $149,834.
 
 **Ioannes Grammatikos Byzantios**
 * **Town actions taken:** None this week.
 * **Alchemy/crafting attempts and results:** None this week.
-* **Research undertaken and findings:** Conducted an intelligence analysis of the dragon's ledgers. The ledgers consist of several hundred large pages, primarily recording names, dates, and payment amounts for various groups. While the records are detailed regarding transactions, they lack sufficient context for deep historical or political analysis. Identified several "Huge Magic Gold Keys" within the records; these items are rod-like, measuring 15 inches in length and 1.5 inches in diameter, weighing approximately 15 lbs each.
-* **Character advancement:** None this week.
+* **Research undertaken and findings:** Attempted an intelligence analysis of the 10 lb dragon's ledgers (a couple hundred large pages listing names, dates, and payment amounts), but could not perform any deep analysis because he lacked time to translate them before departing the next day given the limited duration of his spell.
+* **Character advancement:** Raised HT to 14.
 * **Equipment changes:** None this week.
 
-**Vaelitharon "Vael" Sunshadow**
+**Vaelethron "Vael" Sunshadow**
 * **Town actions taken:** None this week.
 * **Alchemy/crafting attempts and results:** Spent a full day performing identification rituals on the massive quantity of loot recovered from the dragon's tower.
 * **Research undertaken and findings:** Discovered three new spells within Kel Bormol's Grimoire: *Cleophalus's Look-Away Spell*, *Friend of the Hekate*, and *The Pummeling Fists of Arak-Zhorr*.
@@ -65,16 +65,18 @@ Following the death of the dragon Craastonistorex, the company has focused on th
 * **Equipment changes:** None this week.
 
 **Lore & Discoveries**
-* **Dragon's Ledgers:** The ledgers recovered from the dragon's tower serve as a record of tribute, listing names, dates, and amounts paid by various adventuring parties and factions. (Source: Analysis by Ioannes Grammatikos Byzantios).
-* **Magic Keys:** The hoard contains several "Huge Magic Gold Keys" made of gold and platinum. These are not traditional keys but rather magic rods, 15 inches long and 1.5 inches in diameter. (Source: Analysis by Ioannes Grammatikos Byzantios).
+* **Dragon's Ledgers:** The 10 lb ledgers recovered from the dragon's tower span a couple hundred large pages recording names, dates, and amounts paid, though Ioannes lacked time to translate or analyze them before the next delve. (Source: GM Clarification).
+* **Magic Keys:** The five "Huge/Large Magic Gold Keys" collected in earlier delves are identical magic rods, 15 inches long, 1.5 inches in diameter, and weighing 15 lbs each; the party also holds separate matching platinum keys of the same design. (Source: Vallium's inquiry and GM Clarification).
 * **New Spells:** Three new spells were identified within Kel Bormol's Grimoire:
     * *Cleophalus's Look-Away Spell* (Illusion): Makes it difficult for viewers to focus on a target.
     * *Friend of the Hekate* (Knowledge/Information): Detects the nearest creature with Magery.
-    * *The Pummeling Fists of Arak-Zhorr* (Air/Area): Fills an area with flailing air fists that deal 1d cr injury and can disarm targets. (Source: Identification by Vaelitharon Sunshadow).
+    * *The Pummeling Fists of Arak-Zhorr* (Air/Area): Fills an area with flailing air fists that deal 1d cr injury and can disarm targets. (Source: Identification by Vaelethron Sunshadow).
 
 **World Rulings**
 * **Attribute Consolidation:** Secondary attribute bonuses that increase a character's point value may be consolidated into primary attributes for the purposes of spending character points.
 * **Key Dimensions:** The "Huge Magic Gold Keys" are rod-like in construction, measuring 15 inches in length and 1.5 inches in diameter, with a weight of 15 lbs.
+* **No Repeat Loot XP:** Previously owned items recovered again (such as the chess pieces, chessboard, and Hand of Glory) do not grant repeat loot XP.
+* **Craastonistorex's Jewelry:** Craastonistorex did not possess an *Amulet of Missile Shield*; the necklace found on him was simply the most valuable of the 40 pieces of jewelry recovered from his tower.
 
 **Item Intelligence**
 * **Dragon Hide:** Identified as having high utility for crafting new equipment; the party has decided to retain this material rather than selling it. A buyer, Nikandros the leatherworker, was identified during the appraisal process.

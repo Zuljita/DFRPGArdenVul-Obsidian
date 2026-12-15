@@ -31,12 +31,12 @@ The company spent the week in a period of preparation and logistical assessment 
 
 **[[pcs/Uvash Edzuson.md|Uvash Edzuson]]**
 * **Equipment changes:** Maintains an *Affect Spirits* enchantment upon his weapon. 
-* **Status/Buffs:** Utilized a potent *Haste* effect, providing +8 Dexterity for 12 seconds and +8 Strength for 8 seconds.
+* **Status/Buffs:** Confirmed he had *Great Haste* (not regular *Haste*) active. Separately recorded a combat/stimulant buff note in `#pc-notes` of "+8 DX for 12 seconds, +8 ST for 8 seconds."
 
 **[[pcs/Vallium Halcyon.md|Vallium Halcyon]]**
 * **Equipment changes:** Maintains an *Affect Spirits* enchantment upon his weapon. Currently carries garlic, holy water, wooden stakes, and Feathers of Maat.
 
-**[[pcs/Vaelethron 'Vael' Sunshadow.md|Vaelitharon "Vael" Sunshadow]]**
+**[[pcs/Vaelethron 'Vael' Sunshadow.md|Vaelethron "Vael" Sunshadow]]**
 * **Alchemy/crafting attempts and results:** Has previously prepared several *Gaseous Form* potions, which are currently stored at the beacon.
 
 **[[pcs/Ioannes Grammatikos Byzantios.md|Ioannes Grammatikos Byzantios]]**
@@ -50,8 +50,8 @@ The company spent the week in a period of preparation and logistical assessment 
 * A subject's magical abilities are suppressed while in a gaseous state.
 
 **Item Intelligence**
-* **Gaseous Form Potions:** Prepared by Vaelitharon Sunshadow. While useful for potential escapes or maneuvering, their utility is strictly limited by the fact that the user cannot carry significant gear and loses access to magic while transformed.
-* **Feathers of Maat:** Carried by Vallium Halcium; identified as part of the company's specialized kit for vampire engagement.
+* **Gaseous Form Potions:** Prepared by Vaelethron Sunshadow. While useful for potential escapes or maneuvering, their utility is strictly limited by the fact that the user cannot carry significant gear and loses access to magic while transformed.
+* **Feathers of Maat:** Carried by Vallium Halcyon; identified as part of the company's specialized kit for vampire engagement.
 
 **Tactical Planning**
 * The company intends to track and engage a known vampire threat.

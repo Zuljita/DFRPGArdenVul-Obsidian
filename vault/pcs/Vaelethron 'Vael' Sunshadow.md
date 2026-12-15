@@ -109,6 +109,8 @@ Vaelitharon "Vael" Sunshadow is a 47-year-old half-elven mage who studied magic 
 ## Notes
 - Has previously prepared several *Gaseous Form* potions, which are currently stored at the beacon.
 - Purchased **Fine, Ornate +3 Clothing** from [[npcs/Tasha.md|Tasha]] ($2,280).
+- Acquired a *Ring of Protection +2* from the recent distribution of spoils.
+- Purchased a *Potion of Frost Cage* for $500.
 
 ## Character Sheet Snapshot
 

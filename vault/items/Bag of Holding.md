@@ -23,6 +23,8 @@ A ubiquitous magic item for adventurers. The party possesses one.
 ## Notes
 - Can be used to transport items such as hammers, rams, spikes, rods, scrolls, rings, and a wheelbarrow into or out of Arden Vul.
 - A thief was observed using a Bag of Holding to transport a stolen rug. [[notes/Discord Summary 2026-W06.md|Discord Summary 2026-W06]]
+- Identified as a critical strategic asset for bulk loot extraction during prolonged delves. [[notes/Discord Summary 2025-W38.md|Discord Summary 2025-W38]]
+- Retained by the company for bulk transport rather than being sold. [[notes/Discord Summary 2025-W38.md|Discord Summary 2025-W38]]
 
 ## Sessions
 - [[sessions/Session 5 - Parleys and The Great Cavern.md|Session 5 - Parleys and The Great Cavern]]

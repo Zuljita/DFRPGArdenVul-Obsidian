@@ -21,3 +21,4 @@ aliases:
 - Tasked with recovering the body of the Archon during [[sessions/Session 8a - Never Trust a Scorpion.md|Session 8a]].
 - Arrived at the [[locations/Water Gate.md|Water Gate]] with three knights, three squires, and a teamster driving a horse-drawn wagon.
 - Noticed the party was not roped together for the climb up the [[locations/Long Stair.md|Long Stair]] and offered them rope.
+- Offered the party a ride in their horse-drawn wagon because they lacked horses.

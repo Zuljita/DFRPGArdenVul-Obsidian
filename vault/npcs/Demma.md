@@ -33,6 +33,7 @@ The standard attire for [[npcs/Demma.md|Demma]]'s clergy consists of a long tuni
 - **[[factions/Harvest Guardians|Harvest Guardians]]:** The dedicated warrior arm of the faith. They defend temples and enforce [[npcs/Demma.md|Demma]]'s will, wielding the flail. Each major temple typically maintains a contingent of six to twelve fighters trained in flail combat.
 - A temple dedicated to her is located on the Hill of the Gods.
 - Local temples are led by a Chief Priest, such as Vivian in Gosterwick, who oversees a council of four to eight assisting clerics responsible for daily rituals, agricultural blessings, and midwifery.
+- While some temples remain deeply tied to local farmers and households, others, especially in larger cities or scholarly centers, emphasize Demma's role in magic and hidden wisdom.
 
 ## Notable Followers
 - **[[pcs/Ioannes Grammatikos Byzantios|Ioannes Grammatikos Byzantios]]:** A player character and a scholarly, Archontean cleric of [[npcs/Demma.md|Demma]]. His personal attire is more ornate than that of the rural clergy, consisting of a deep blue tunic with golden embroidery and a red woolen cloak fastened with a bronze brooch.
@@ -43,6 +44,7 @@ The standard attire for [[npcs/Demma.md|Demma]]'s clergy consists of a long tuni
 - **[[locations/Temple of Demma|Temple of Demma]]:** The temple in [[locations/Gosterwick|Gosterwick]] is a modest but well-maintained structure that serves as a center for healing, wisdom, and rural devotion. It is a frequent destination for the [[factions/Right for Riches Company|Right for Riches Company]] to receive healing and find refuge. The temple contains areas of 'Continual Light' and provides services at a 'book rate' under certain conditions.
 - **Demmasday Market:** The central market in [[locations/Gosterwick|Gosterwick]] is held on Totsday and all of [[The Archontean Calendar#Demmasday|Demmasday]], with the latter being the largest market of the week.
 - Services at the [[locations/Temple of Demma|Temple of Demma]] are prioritized for true believers and those in genuine need.
+- The temple prioritizes aid to the rural poor and farmers over the mercenary-driven economy of Gosterwick.
 
 ## History & Key Events
 [[npcs/Demma.md|Demma]]'s influence is felt frequently in the party's adventures, primarily through her cleric, [[pcs/Ioannes Grammatikos Byzantios|Ioannes]]. The [[locations/Temple of Demma|Temple in Gosterwick]] has proven to be a crucial resource, providing vital services like curse removal on multiple occasions.

@@ -69,6 +69,9 @@ Source: `#worldbuilding / Gosterwick`, dripton, 2025-03-16 (messages `1351034478
 - The Collegium is not yet established here. ([[notes/Discord Summary 2025-W13.md|Discord Summary 2025-W13]])
 - A company charter for Gosterwick is routine but requires approval. ([[notes/company charter.md|company charter]])
 - Other merchant factors operating in the area include the Prosperity Factor (medium storage fees) and the Silent Factor (highest security/privacy). ([[lore/Factors Overview.md|Factors Overview]])
+- The Gosterwick criminal element includes the House of the Benevolent Brotherhood, a thieves' guild, with contact established via a receptionist named Shirley.
+- Local agents known as the "Shirleys" operate using a complex system of dead drops to maintain anonymity.
+- Rumors have been heard of beastmen searching for a shrine to their ancestor, a dog named Rex, who is now worshipped as a god. [[notes/Discord Summary 2026-W46.md|Discord Summary 2026-W46]]
 
 ## Discord Insights
 

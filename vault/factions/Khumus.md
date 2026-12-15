@@ -27,5 +27,6 @@ TBD
 ## Members
 - Wotar the Puny (spear fighter)
 - Qid of Qon (wizard)
+- Kunda and The Silent, Khumus adventurers
 
 ## Sessions

@@ -25,23 +25,23 @@ source_week: week-ending-2026-04-24-2300-central
 **Week Ending:** 2026-04-24 23:00 CDT
 
 **Summary**
-Following a recent expedition, the company Chrysalis has secured several significant magical artifacts, including a scroll of *Resurrection* and a ring of clerical energy reserve. The company is currently focused on logistical preparations for upcoming ventures to the Goblin Market and the Vault.
+Following a recent expedition, Right for Riches Company has secured several significant magical artifacts, including a scroll of *Resurrection* and a ring of clerical energy reserve. The company is currently focused on logistical preparations for upcoming ventures to the Goblin Market and the Vault.
 
 **Events & Actions by Character**
 
-**Uvash Edzultson**
-*   **Town actions taken:** Departed for a remote campsite to perform religious service work; currently away from the primary company hub.
+**Uvash Edzuson**
+*   **Attendance Note:** Absent for the session due to an IRL player scheduling conflict (not an in-character action).
+*   **Equipment Discussion:** Vael suggested that Uvash wear the newly recovered Ring of Clerical Energy Reserve (+3 ER) so Uvash could cast *Bless +2* on Ioannes.
 
 **Vallium Halcyon**
-*   **Equipment changes:** Currently carries the Large Knife of Venom and the Ring of Free Action. The company has discussed utilizing the Clerical Energy Reserve ring to bolster his defenses via a *Bless* effect.
+*   **Equipment changes:** Currently carries the Large Knife of Venom and the Ring of Free Action.
 
 **Ioannes Grammatikos Byzantios**
 *   **Character advancement:** Plans to purchase additional Will (character points) during the next significant haul.
-*   **Equipment changes:** Identified as the primary candidate for wearing the newly acquired Ring of Clerical Energy Reserve.
+*   **Equipment changes:** Initially considered the obvious user for the newly acquired Ring of Clerical Energy Reserve, though Vael suggested Uvash wear it instead so Uvash could cast *Bless +2* on Ioannes.
 
-**Vaelitharon "Vael" Sunshadow**
-*   **Alchemy/crafting attempts:** Attempted to identify a newly discovered magic cloak; the attempt was unsuccessful.
-*   **Research results:** Failed to identify the properties of the recovered magic cloak (later identified by Pelteon).
+**Vaelethron "Vael" Sunshadow**
+*   **Item Identification:** Failed to magically identify the newly recovered Cloak of the Bat (later identified by Pelteon).
 *   **Equipment changes:** Used *Apportation* to safely extract a jewel-encrusted comb and brush from a coffer without physical contact.
 *   **Tactical actions:** Intends to use *See Invisible* to investigate the southeast chamber containing extinguishing candles to identify potential culprits.
 
@@ -63,13 +63,12 @@ The company has outlined the following objectives for the upcoming session:
 *   **Exploration (Goblin Market):** Traverse the Glory of Thoth map to reach Goblin Town and the Goblin Market to retrieve Temrin’s map.
 *   **Diplomacy:** Deliver food to the Goblin Forum, collect outstanding funds, consult with Gribble regarding local stability, and meet with the Varumani Ambassador regarding company passports.
 *   **Clearing Operations:** 
-    *   Investigate the southeast chamber containing extinguishing candles; Vaelitharon will use *See Invisible* to identify potential culprits. The company is also considering the consequences of all candles being extinguished simultaneously.
+    *   Investigate the southeast chamber containing extinguishing candles; Vaelethron will use *See Invisible* to identify potential culprits. The company is also considering the consequences of all candles being extinguished simultaneously.
     *   Explore the northern chamber containing an imprisoned Settite.
     *   Clear the zombie-infested area between the Forum and the basket elevator.
 
 **Unresolved Threads**
 *   **The Dragon:** The threat of the dragon remains a primary concern that must be addressed.
 *   **Neferet/The Circlet:** Determining whether to prioritize the recovery of the circlet or the dragon.
-*   **The "Flying Piñata":** A logistical nuisance/threat that requires resolution.
 *   **Infiltration Tactics:** Whether the Rudishva Teleporters can be used to facilitate an infiltration of the dragon's lair.
 *   **Strategic Risk:** The hypothesis that clearing the dragon may inadvertently allow Neferet to be stolen by a third party.

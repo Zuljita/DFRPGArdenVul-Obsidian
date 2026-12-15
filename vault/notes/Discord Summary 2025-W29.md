@@ -29,8 +29,11 @@ The company spent the week engaged in a rigorous audit of recent spoils and the 
 ## 2. Events & Actions by Character
 
 **Uvash Edzuson**
-*   **Equipment:** Has begun utilizing a newly acquired Medium Shield (Fine, Balanced), weighing 8.4375 lbs.
+*   **Equipment:** Earmarked to receive the newly looted July 18th Medium Shield (Fine, Balanced only; not the 8.4375 lb shield).
 *   **Equipment:** Decided to retain the donkey ears acquired in a previous excursion, despite their unusual nature.
+
+**Michael J. Dundee**
+*   **Equipment:** Began utilizing the April 11th Medium Shield (Fine, Balanced, Deflect 1, Lighten 1), weighing 8.4375 lbs.
 
 **Vallium Halcyon**
 *   **Alchemy:** Attempted to brew a *Fire Resistance* potion; the attempt was unsuccessful and resulted in additional resource expenditures.
@@ -40,8 +43,8 @@ The company spent the week engaged in a rigorous audit of recent spoils and the 
 **Ioannes Grammatikos Byzantios**
 *   **Social:** Engaged in lighthearted interaction with Uvash Edzuson regarding the latter's recent physical transformations.
 
-**Vaelitharon "Vael" Sunshadow**
-*   **Alchemy/Ritual:** Performed a *Remove Curse* ritual on a silver coin (the Lucky Penny) to eliminate its distracting properties; paid for this service at a local temple.
+**Vaelethron "Vael" Sunshadow**
+*   **Town Actions/Magic:** Paid a local temple to cast *Remove Curse* on the cursed silver coin he could not set down, eliminating its distracting properties and turning it into a beneficial Lucky Penny; then spent another hour analyzing it.
 *   **Research/Training:** Investigated the costs of professional instruction for the *Search* and *Traps* skills, as well as the *Energy Reserve* advantage; confirmed that all three require formal training. Specifically, *Energy Reserve* training is priced at $40 per point.
 *   **Loot Management:** Conducted an extensive audit of recent spoils, proposing a redistribution plan to maximize Character Point (CP) gains for all members of the company.
 
@@ -49,16 +52,16 @@ The company spent the week engaged in a rigorous audit of recent spoils and the 
 *   **None this week.**
 
 ## 3. Lore & Discoveries
-*   **Stirge Lair Notes:** Recovered text details a failed expedition involving the Obsidian Gate, the Chamber of Life, and the Drowned Canyon. The notes recount the death of a hero named Gregor near the Troll Lift and the loss of an individual's spellbook to fire. (Source: Recovered adventuring notes).
-*   **Rumor 17:** Red Guardsmen in the Forum of Set have been overheard whispering about escaped slaves from the Guild of Service, though official company policy denies any such occurrence. (Source: Overheard conversation).
+*   **Stirge Lair Notes:** Recovered adventuring notes from the stirge lair detail a doomed expedition: the group found the Obsidian Gate barred and lacking the proper key, heard drums, and retreated to the Chamber of Life. Gregor urged braving the precincts of the Dead while Otto insisted on retrying the Obsidian Gates, before a hopping demon emerged from caves near the Sundered Span and drove them back. Gog lent them aid at a steep price, and Jasmine suggested retrying the Chasm; they found the entrance to the Drowned Canyon too formidable and retreated into a blocked route, where Gregor died fighting "the slimy ones" near the Troll Lift and was buried in a tomb beside two other fallen heroes including Kaitor. Otto led the survivors back to the chasm, lost his spellbook to fire, and fell at once while climbing; Jasmine heard "the howls of the white ones" (who fear light) as supplies ran low and fell, leaving the lone author claiming to know the way out. (Source: Recovered adventuring notes).
+*   **Rumor 17:** Red Guardsmen in the Forum of Set were overheard whispering about escaped slaves from the Guild of Service causing problems to the north; when offered help, the Red Guardsmen officiously denied that anyone had ever escaped the Guild of Service. (Source: Rumor 17).
 *   **The Was Stick:** This item holds low value as a curiosity because its use is restricted to Clerics of Set, a deity currently banned within the region. (Source: Item analysis).
 
 ## 4. World Rulings
-*   **Magic & Spells:** The "Jump" spell is categorized under the Magic skill rather than a standard DFRPG spell.
+*   **Magic & Spells:** The "Jump" spell is found in the *GURPS Magic* rulebook (not *DFRPG: Spells*).
 *   **Shield Mechanics:** Using a Large Shield without the *Shield-Wall Training* advantage imposes a -2 penalty to attacks. Medium shields do not carry this specific penalty.
-*   **Training Requirements:** The skills *Search* and *Traps*, as well as the *Energy Reserve* advantage, require formal training; experience gained through dungeon exploration does not substitute for professional instruction.
+*   **Training Requirements:** Vael required formal training for *Search*, *Traps*, and *Energy Reserve* because he had only used *Search* and *Traps* "a bit, but not a lot" in the dungeon.
 *   **Item Availability:** "Balanced" sticks/batons are not available for purchase or acquisition in the current market.
-*   **Trade & Commission:** Coinbase transactions involve a 70% commission fee.
+*   **Trade & Commission:** With Coinbase brokering sales, the party sells loot for 70% of list value (up from the standard 40%).
 
 ## 5. Item Intelligence
 *   **The Lucky Penny:** Formerly a cursed item that caused the bearer to be distracted by shiny objects; after a *Remove Curse* ritual, it is now considered "overly fixed" and functions as a beneficial magical coin.
@@ -69,7 +72,7 @@ The company spent the week engaged in a rigorous audit of recent spoils and the 
 
 ## 6. Tactical Planning
 *   The company is debating whether to sell recent treasures (such as the gold censer and Thoth statue) for immediate profit or to offer them as tribute to the dragon or local churches to ensure continued peace or favorable relations.
-*   Plans are being considered to return to the Great Cave to investigate the locked round metal door in the exploding hexagon hallway, the cave passages north of the Fidelity stone guardian, and potential leads behind the waterfall.
+*   The party is debating between returning to the Great Cave or exploring further behind the waterfall (where the locked round metal door in the exploding hexagon hallway and the earth-elemental cave passages are located), as well as investigating north of the Fidelity stone guardian.
 
 ## 7. Unresolved Threads
 *   Whether to employ a *Lockmaster* on the round metal door in the hexagon hallway.

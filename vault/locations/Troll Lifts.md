@@ -43,3 +43,4 @@ TBD
 - A senior operator at the far west control station was observed carrying a gold baton of office.
 - A route to the Troll Lifts and Arena exists through the acid pool room and tunnels.
 - [[locations/Halls of the Troll Thegn.md|Halls of the Troll Thegn]] is connected via lift.
+- The route through the acid pool room and tunnels begins in the area south of the Goblin Forum.

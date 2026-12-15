@@ -21,3 +21,4 @@ The main fortress of the [[Chasm Floor]]
 - [[factions/heqeti.md|Heqeti]] are an amphibious race also known as "hoppers".
 - Considered "purely evil."
 - Some have been encountered using primitive bone spears.
+- The species includes several types, with most being less intelligent "hoppers" but some being smarter.

@@ -109,6 +109,7 @@ His wife is [[npcs/Maat.md|Maat]], often symbolized by a feather.
 - Paratus, a former logothete, served as the Head of Thoth.
 - A vision from Thoth revealed that the archon Kentillian constructed a secret research compound in caves near the precincts of Set.
 - Ichthelon is a mummy priest of Thoth.
+- The Ghost of Ptirasa, a priestess of Thoth, was encountered in the ruins.
 
 ## Discord Insights
 

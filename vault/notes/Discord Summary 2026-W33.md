@@ -32,47 +32,50 @@ The week focused on the appraisal of recent spoils and investigating discrepanci
 **Uvash Edzuson**
 * **Town actions taken:** None this week.
 * **Alchemy/craft/research:** None this week.
-* **Equipment changes:** Received a piece of iron pyrite, previously mistaken for gold.
+* **Equipment changes:** Received back the chunk of iron pyrite (previously mistaken for gold) from Vael after appraisal.
 
 **Vallium Halcyon**
-* **Town actions taken:** Accompanied the company to Lucreon to seek professional appraisal of metals; Vael dropped coins into the temple's offering box to pay the fee.
+* **Town actions taken:** None this week.
 * **Alchemy/crafting attempts and results:** None this week.
-* **Research undertaken and findings:** Utilized Thoth's Platinum Scales to evaluate recent loot, discovering that while the scales are accurate for coins, metals, gems, and jewels, they provide wildly incorrect valuations for magic items and luxury goods.
+* **Research undertaken and findings:** Inquired what Thoth's Platinum Scales indicated for arcanum (learning it gives accurate weights and values around $500/lb). Proposed the Session 64 expedition plan and hypothesized that the dragon head statue might be enchanted to make pyrite appear as gold.
 * **Character advancement:** None this week.
-* **Equipment changes:** Carrying various gems, coins, magic mail, a magic knife, magic ropes, a magic wand, an Ioun Stone, and a map of unknown destination.
+* **Equipment changes:** None this week.
 
 **Ioannes Grammatikos Byzantios**
-* **Town actions taken:** Plans to visit Gosterwick to purchase 70 yards of cord ($7) and acquire a rock to obstruct the door to Akla-Chah's area.
+* **Town actions taken:** Noted plans to check with the APC before the upcoming shopping trip to see if anything is needed.
 * **Alchemy/crafting attempts and results:** None this week.
 * **Research undertaken and findings:** None this week.
-* **Character advancement:** Planning to acquire the *Levitation* spell to assist with party logistics; considering utilizing an Ioun Stone to facilitate reading secret languages.
-* **Equipment changes:** Plans to take a cowbell from the vampire area to integrate into a new alarm system using the Watcher.
+* **Character advancement:** Planning to raise Basic Speed to 6.00 (or acquire the *Levitation* spell when downtime permits); discussed sharing the Ioun Stone with Vael during downtime to read books in secret languages.
+* **Equipment changes:** None this week.
 
-**Vaelitharon "Vael" Sun/Shadow**
-* **Town actions taken:** Accompanied the company to Lucreon for metal appraisal.
+**Vaelethron "Vael" Sunshadow**
+* **Town actions taken:** Visited the Temple of Lucreon alone to appraise the suspected gold chunk (paying the $100 fee into the offering box; the priest confirmed it was iron pyrite worth ~$10). During brief downtime at the Beacon, cast *Shape Earth* to carve a channel under the password door, went to Gosterwick to buy 70 yards of cord ($7) and fetch a rock to obstruct the door to Akla-Chah's area, tied the cowbell from the vampire area to the Watcher with the cord running to Akla-Chah, tested the Watcher's movement and intruder behavior, and left the intruder alarm active (instructing Akla-Chah to call the command bracelet if it falls and Basil to alert her if he trips it).
 * **Alchemy/crafting attempts and results:** None this week.
-* **Research undertaken and findings:** Participated in the evaluation of loot using Thoth's Platinum Scales; noted the discrepancy between the scales' $500 valuation of pyrite and the priest's $10 valuation.
+* **Research undertaken and findings:** Spent hours testing coins, metals, gems, jewels, the Ioun Stone, and wine on Thoth's Platinum Scales, noting the discrepancy between the scales' $500 valuation of the pyrite and the Lucreon priest's $10 valuation, and finding the scales accurate for coins, metals, gems, and jewelry but wildly inaccurate for magic items and luxury goods.
 * **Character advancement:** None this week.
-* **Equipment changes:** Carrying various gems, coins, magic mail, a and a magic knife, magic ropes, a magic wand, an Ioun Stone, and a map of unknown destination.
+* **Equipment changes:** Purchased 70 yards of cord ($7) for the Beacon alarm; returned the iron pyrite to Uvash.
 
-**Lacrymosa (Mercenary)**
-* **Equipment changes:** Updated with Dark Vision [+15], Acute Vision [+9], and Fast-Draw (Nageteppo) [-12].
+**Lacrymosa (Grudge Brigade Mercenary)**
+* **Character advancement:** Dark Vision [15], Acute Vision +9 (up from +8) [2], and Fast-Draw (Nageteppo)-12 [1] (283 CP total).
 
-**Harfang (Familiar/Owl)**
-* **Equipment changes:** Updated with Stealth [-13] and Perception [13].
+**Harfang (Owl Familiar)**
+* **Character advancement:** Stealth-13 [1] and Perception 13 [5] (68 CP total).
 
-**Sanguinette (Familiar)**
-* **Equipment changes:** Updated with Acute Vision [+1] and Stealth [-14].
+**Sanguinette (Bat Familiar)**
+* **Character advancement:** Acute Vision +1 [2] and Stealth-14 [4] (68 CP total).
+
+**Party Loot (Session 63)**
+* Shared loot recorded from Session 63 included valuable gems, coins, magic mail, a magic knife, magic ropes, a magic wand, an Ioun Stone, a chunk of iron pyrite, and a map to an unknown location in the ruins.
 
 **Lore & Discoveries**
 * **Appraisal Fees:** The priests of Lucreon charge a $100 fee for the appraisal of metals, which is collected via an offering box that deposits funds directly into "Lucreon's Coin Bag." (Source: Priest of Lucreon).
-* **The Watcher's Limitations:** The construct known as the Watcher can be commanded to follow individuals or perform a dance, but it cannot be commanded to intentionally knock down obstacles or flee from intruders. (Source: GM Ruling).
-* **Arcanum Value:** Thoth's Platinum Scales provide accurate weights and values for Arcanum at approximately $5 and $500/lb respectively. (Source: Testing).
+* **The Watcher's Limitations:** The construct known as the Watcher can be commanded to follow individuals (friend or intruder) or perform a dance, but it cannot be commanded to intentionally knock down obstacles or flee from intruders. (Source: GM Ruling).
+* **Arcanum Value:** Thoth's Platinum Scales provide accurate weights and values of approximately $500/lb for arcanum. (Source: Testing).
 
 **World Rulings**
 * **Thoth's Platinum Scales:** The scales provide both weight and value for coins, metals, gems, and jewels with high accuracy. However, the scales are unreliable for magic items (e.g., valuing an Ioun Stone at only $50) and luxury goods (e.g., valuing a bottle of wine at $1).
-* **The Beacon Doors:** The password-protected doors within the Beacon seal so tightly that they possess no keyholes or handles, preventing any objects from passing through the seam unless a channel is physically carved beneath them.
-* **Analyze Magic Limitations:** The *Analyze Magic* spell does not provide specific information regarding whether a Staff of Power retains its secondary properties (such as +2 Resist or +0 DR) after its charges have been depleted.
+* **The Beacon Doors & Watcher Alarm:** The password-protected doors within the Beacon seal so tightly that they possess no keyholes or handles, preventing any objects from passing through the seam unless a channel is physically carved beneath them. Vael's tethered cowbell alarm works, but requires leaving all the iris doors open.
+* **Analyze Magic Limitations:** The *Analyze Magic* spell does not provide specific information regarding whether a Staff of Power retains its secondary properties (such as +2 Resist, +2 DR, and 1d Magical Bolt) after its charges have been depleted.
 
 **Tactical Planning**
 * **Proposed Expedition Route:** The party proposes using the Purple Rugs to travel to the Beacon, then utilizing the Green Rug to return to the dragon head statue room.
@@ -82,5 +85,4 @@ The week focused on the appraisal of recent spoils and investigating discrepanci
 
 **Unresolved Threads**
 * **The Pyrite Hypothesis:** Is the dragon head statue enchanted to make iron pyrite appear as gold to entice adventurers? The party intends to attempt to confirm this with *Analyze Magic*.
-* **The Intruder Alarm Test:** Will Vael's proposed alarm system—using a tethered cowbell and the Watcher to alert Akla-Chah—function as intended?
-* **Staff Durability:** Does the Staff of Power retain its defensive properties after all charges are spent?
+* **Staff Durability:** Does the Staff of Power retain its +2 Resist, +2 DR, and 1d Magical Bolt properties after all charges are spent?

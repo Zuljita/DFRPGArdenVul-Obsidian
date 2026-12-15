@@ -21,17 +21,17 @@ source_week: week-ending-2025-05-23-2300-central
 - Next Discord Summary: [[notes/Discord Summary 2025-W21.md|Discord Summary 2025-W21]]
 <!-- END AUTO NAV -->
 
-# Weekly Chronicle: The Company of the Long Stair
-**Week Ending 23rd of May, 2993 AE**
+# Weekly Chronicle: Right for Riches Company
+**Week Ending:** 2025-05-23
 
 ## 1. Summary
 Following a period of significant loot distribution and the acquisition of new assets, the company has entered a phase of intense preparation and debate regarding future expeditions. While research into local halfling factions has proven fruitless, the naming of a new logistical asset—a mule—and discussions regarding heavy armor upgrades have dominated the recent sessions. The company has successfully secured enough valuables (primarily tapestries and mirrors) to earn 1 XP.
 
 ## 2. Events & Actions by Character
 
-### Uvash Edzarysson
-* **Town Actions:** Evaluated the necessity of upgrading defensive equipment; specifically considering the purchase of a fine mail shirt and a helmet to mitigate the risk of cranial injuries. He is also weighing the option of wearing heavy leather armor currently held in the party's loot possessions, noting that a full suit of fine heavy leather costs 4,500 gold and weighs 27 lbs.
-* **Equipment Changes:** Currently assessing funds (estimated at 10,000 gold) for the acquisition of heavy armor.
+### Uvash Edzuson
+* **Town Actions:** Evaluated upgrading his defensive equipment, considering the purchase of chainmail, a mail shirt, or fine mail. Party-loot heavy leather suggested by Ioannes was ruled out by Vael as not dwarf-sized, and Uvash pushed back against Ioannes's advice to buy a helmet, feeling DR 3 was sufficient.
+* **Equipment Changes:** Assessing funds (estimated by Ioannes at roughly 10,000 gold) for potential armor upgrades.
 
 ### Vallium Halcyon
 * **Town Actions:** Actively participated in the strategic planning of upcoming expeditions, weighing the merits of various dungeon sectors.
@@ -40,10 +40,10 @@ Following a period of significant loot distribution and the acquisition of new a
 ### Ioannes Grammatikos Byzantios
 * **Alchemy and Crafting:** Successfully brewed a potion of major healing at a discounted rate.
 * **Research Results:** Conducted research into Roskelly and the "Doomed Bunch" of Halflings; however, no actionable intelligence was recovered from this endeavor.
-* **Town Actions:** Planning the procurement of additional potions (specifically strength and agility) for himself and the party to bolster combat efficacy.
+* **Town Actions:** Planning the procurement of additional potions (specifically strength and agility) for himself and the party to bolster combat efficacy. Advised Uvash on armor options, urging him to buy a helmet and quoting costs for a fine mail shirt ($9,450) and a full suit of fine heavy leather ($4,500, 27 lbs).
 
-### Vaelitharon Sunshadow
-* **Research/Analysis:** Utilized *Analyze Magic* and consulted with the Apothecary/Alchemist Professional Center (APC) to investigate a recently recovered shield. 
+### Vaelethron "Vael" Sunshadow
+* **Research/Analysis:** Utilized *Analyze Magic* and consulted with the Arcane Practitioners' Club (APC) to investigate a recently recovered shield. 
 * **Town Actions:** Planning to procure additional potions for himself.
 * **Equipment Changes:** Identified specific vulnerabilities in the party's new acquisitions.
 
@@ -60,8 +60,8 @@ Following a period of significant loot distribution and the acquisition of new a
 
 ## 5. Item Intelligence
 * **The Recovered Shield:** 
-    * **Properties:** A heavy metal shield weighing 30 lbs.
-    * **Revealed Information:** While highly effective against most standard threats, the shield possesses a notable weakness: it is significantly less effective when facing demons or devils. (Source: Vaelitharon Sunshadow via APC consultation).
+    * **Properties:** A medium metal shield weighing 30 lbs.
+    * **Revealed Information:** *Analyze Magic* gave fuzzy results indicating a curse; APC consultation confirmed that while highly effective against most standard threats, the shield is cursed to be weak when facing demons or devils. (Source: Vaelethron Sunshadow via APC consultation).
     * **Identification Cost:** The cost to identify the magical properties of this item was 100 gold.
 
 * **Inventorium Burdenus Mulex ("Bernie"):**

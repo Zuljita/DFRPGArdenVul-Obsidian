@@ -22,3 +22,5 @@ appears_in:
 
 ## Notes
 - A nest guarded by a giant lizard in the Great Cavern contained two regular eggs and one made of gold.
+- Giant lizards have ST 19 and HT 14.
+- Giant lizard eggs were sold to the Stunned Acolyte.

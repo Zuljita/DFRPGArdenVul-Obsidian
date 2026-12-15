@@ -25,13 +25,14 @@ source_week: week-ending-2026-03-06-2300-central
 **Date:** Week ending 2026-03-06
 
 ## 1. Summary
-The company engaged in a high-intensity "Alpha Strike" against the Cult of Set, resulting in significant combat casualties and the loss of an arm for Uvash Edzuson. While the party successfully struck at the cult's leadership, the encounter has left several tactical questions regarding the surrounding chasm and the identity of potential thieves.
+The Right for Riches Company engaged in a high-intensity "Alpha Strike" against the Cult of Set, resulting in significant combat casualties and a crippled/lost arm for Uvash Edzuson. While the party successfully struck into the cult's stronghold, the encounter has left several tactical questions regarding the surrounding chasm, remaining cultist leadership, and the identity of the rug thieves.
 
 ## 2. Events & Actions by Character
 
-### Uvash Edzuscson
-* **Combat Injuries:** Sustained a severe injury during the assault on the Cult of Set, resulting in the loss of an arm.
-* **Medical Considerations:** Discussed the use of *Restoration* to regrow the limb, noting that such magic requires a full month to take effect. The party also considered the utility of *Resist Pain* to mitigate ongoing trauma.
+### Uvash Edzuson
+* **Combat Injuries:** Sustained a severe arm injury during the assault on the Cult of Set.
+* **Medical Considerations (OOC):** Asked about spells to fix his arm (*Restoration*, *Stop Paralysis*); noted OOC that *Restoration* only works after a month, while Archon Shiva suggested *Resist Pain*.
+* **OOC Discussion:** Asked Archon Shiva how Merenuithiel (Lacrymosa) fires her heavy 23t bow unless chugging potions; also jokingly floated the idea of converting unarmed cultists alongside Ioannes.
 
 ### Vallium Halcyon
 * **Tactical Planning:** Formulated a comprehensive "To-Do" list for the exploration of the Forum of Set South Central region, focusing on scouting verticality and investigating nearby anomalies (the wood pile, the chimney, and the lever-adjacent hole).
@@ -39,27 +40,25 @@ The company engaged in a high-intensity "Alpha Strike" against the Cult of Set, 
 
 ### Ioannes Grammatikos Byzantios
 * **Combat Actions:** Participated in the primary assault against the Settite forces.
-* **Social/Religious Considerations:** Evaluated the possibility of converting unarmed cultists to the service of Demma, though the company ultimately dismissed this due to the logistical burdens of managing former enemies and the potential for religious complications.
+* **OOC Banter:** When Uvash's player jokingly floated converting unarmed cultists, Ioannes's player mocked the idea OOC over the prospect of sitting through endless confessions ("fifty Ave Demmas").
 
-### Vaelitharon "Verc" Sunshadow
-* **Equipment Observations:** Noted the extreme difficulty regarding the use of Merenuithiel’s bow (rated at 23t), suggesting the necessity of alchemical stimulants or drugs to manage the physical strain.
+### Vaelethron "Vael" Sunshadow
+* **Combat Actions:** Supported the assault on the Forum of Set, maintaining *Great Haste* on Chrysalis and casting *Mass Daze*.
 
-### Chrysalis
-* **Combat Status:** Remained under the effects of *Great Haste* through round 13 and again through round 17 of the engagement.
+### Chrysalis (Grudge Brigade Mercenary)
+* **Combat Status:** Received *Great Haste* from Vael during the engagement (tracked through round 17 and later through round 13 of subsequent combat).
 
 ## 3. Lore & Discoveries
-* **The Temple Meeting:** A vision/sketch revealed a male goblin and a human female conversing with a red-haired, middle-aged woman previously seen in the Temple of Set (Source: Greybrown's description of Vaelitharon's vision).
+* **The Temple Meeting:** A vision/sketch revealed a male goblin and a human female conversing with a red-haired, middle-aged woman previously seen in the Temple of Set (*Source: Greybrown's recap of Vaelethron's vision*).
 * **Casualty Report:** The individual known as Theodora has been confirmed dead.
 
 ## 4. World Rulings
-* **Sonic Interference:** The *Message* spell can be effectively countered or blocked by spells that produce silence, such as *Silence*.
-* **Unarmed Combat:** For the purposes of the *Berserk* effect/spell, a fist or unarmed strike is classified as a melee weapon.
-* **Magical Restoration:** The *Restoration* spell requires a duration of one month to successfully regrow lost limbs.
-* **Lore-Master Restrictions:** The *Hidden Lore* skill cannot be acquired by existing characters through the purchase of the Lore-Master piece; this acquisition is restricted to new characters unless the information is discovered through active play.
-* **Fatigue Management:** The *Awaken* spell serves as a cheaper, preemptive alternative to *Lend Energy* for addressing fatigue in combat, provided the subject has less than 1/3 FP remaining.
+* **Sonic Interference:** The *Message* spell is resisted/blocked by spells that block sound, such as *Silence*.
+* **Unarmed Combat:** For the purposes of the *Berserk* disadvantage, a fist counts as a melee weapon.
+* **Lore-Master Restrictions:** Existing characters cannot acquire *Hidden Lore* skills by buying the Lore-Master piece; *Hidden Lore* is restricted to new characters unless discovered in play.
 
 ## 5. Item Intelligence
-* **Merenuithiel’s Bow:** This heavy bow (2/3t) presents extreme physical challenges for the wielder. It is hypothesized that its use requires the consumption of alchemical drugs or potions, such as *Dawn*, to overcome the weight and strain.
+* **Merenuithiel’s (Lacrymosa's) Bows (OOC Note):** In an OOC exchange, Based Cosmo (Uvash) asked Archon Shiva how Merenuithiel fires her heavy 23t bow (*2F2F*) unless chugging potions. Archon Shiva replied "Drugs," while clarifying that she has been using *Dawn*—her lighter secondary bow, not a potion or drug—in the Forum of Set because the cultists lack enough HP and DR to justify the heavier 23t bow.
 
 ## 6. Tactical Planning
 The company has established several objectives for the exploration of the Forum of Set:
@@ -67,6 +66,7 @@ The company has established several objectives for the exploration of the Forum 
 * **Scouting:** Deploy a *Wizard Eye* or use a *Clairvoyance* potion to inspect the chimney for connections to other levels.
 * **Environmental Investigation:** Examine the wood pile in the current chamber and investigate the hole located adjacent to the two existing levers.
 * **Zombie Management:** Explore the zombie-occupied room; the company is considering using a fresh Settite corpse as a distraction to divert the undead from the party's path.
+* **Fatigue Management (OOC Rules Note):** Archon Shiva pointed out to the clerics that *Awaken* can serve as a cheaper, preemptive alternative to *Lend Energy* in combat for characters below 1/3 FP.
 
 ## 7. Unresolved Threads
 * **The Identity of the Human Female:** It remains unconfirmed if the woman in the vision is Jadeel or the deceased Theodora.

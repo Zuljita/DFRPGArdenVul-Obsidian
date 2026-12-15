@@ -5,6 +5,7 @@ tags:
   - second-chance
   - culture/thorcin
 aliases:
+  - Sir Sixth
   - Knight Sixth
   - Sixt
   - The Knight Sixth
@@ -31,6 +32,7 @@ Knight Sixth is a companion or associate of the knights who stopped [[Iris]] and
 
 ## Appearances
 - [[notes/Discord Summary 2025-W43.md|Discord Summary 2025-W43]] - Referenced as a missing companion being sought by fellow knights
+- [[sessions/Session 76 - Relke, Stiller, and Sir Sixth.md|Session 76 - Relke, Stiller, and Sir Sixth]]
 
 ## Related Topics
 - [[Second Chance]]

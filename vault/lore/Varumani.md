@@ -51,3 +51,4 @@ A [[library/copper slate, says -varumani- (in Mithric) -that is, troll- (in Arch
 - The dungeon level is [[locations/Halls of the Troll Thegn.md|Halls of the Troll Thegn]] — named by outsiders.
 - Session notes and historical lore retain "troll" as written, reflecting in-world outsider usage at the time.
 - An insignia of the II Legion (a sheep's head) was found on a cave floor under the stalls in the Varumani market.
+- They control both the Varumani Lifts and the Varumani Market.

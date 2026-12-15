@@ -21,7 +21,7 @@ source_week: week-ending-2025-03-28-2300-central
 - Next Discord Summary: [[notes/Discord Summary 2025-W13.md|Discord Summary 2025-W13]]
 <!-- END AUTO NAV -->
 
-# Weekly Chronicle: The Grudge Brigade
+# Weekly Chronicle: Arden Vul Expedition
 **Period Ending:** 2025-03-28
 
 ## 1. Summary
@@ -35,17 +35,18 @@ The company has successfully processed the spoils from the recent delve, resulti
 ### Vallium Halcyon
 * **Character Updates:** Continued maintenance of combat readiness and character records.
 
-### Ioannes Grammatics Byzantios
+### Ioannes Grammatikos Byzantios
 * **Training & Skills:** Following the recent expeditions, Ioannes has undergone rigorous training to improve utility skills. He has acquired levels in Climbing [1] and Gesture [1]. Furthermore, he has sought out instructors at the Baliff's Truncheon and near Totey Lake to achieve trained status in Search [1], Stealth [1], and Swimming [1].
 * **Research:** Ioannes has formally committed to a week-long research project regarding the history of Arden Vul, utilizing the library provided by the Arcane Practitioners Club. 
 * **Equipment & Wealth:** Maintains personal ledgers for all expenditures and incoming wealth.
 
-### Vaelitharon "Vael" Sunshadow
+### Vaelethron "Vael" Sunshadow
 * **Loot Management:** Has been appointed as the company's proxy for minor loot decisions, possessing the authority to authorize small expenditures (e.g., identification fees) and manage the sale of low-value items to facilitate XP gains.
 * **Equipment Changes:** Currently overseeing the containment of a cursed artifact within a secured wheelbarrow.
-* **Exploration:** During a recent search of a corpse, Vaelitharon discovered a *Scroll of See Secrets*.
+* **Exploration:** During a recent search of a corpse, Vael discovered a *Scroll of See Secrets*.
 
-### Mercenary (Un/Unspecified)
+### Ethereum "Coinbase" Thuringwador (Grudge Brigade Mercenary)
+* **Character Advancement:** Updated his sheet with Rapier Wit [5] (from his Social piece) ahead of his deployment.
 * **Rumor Distribution:** Provided intelligence regarding a singing grotto on the eighth level and the historical activities of the Cult of Set.
 
 ## 3. Lore & Discoveries
@@ -56,10 +57,10 @@ The company has successfully processed the spoils from the recent delve, resulti
 
 ## 4. World Rulings
 * **Research Mechanics:** Conducting research requires the Research skill, access to a library, and one week of time. A blind research roll is performed at the end of the week to determine if any rumors are uncovered.
-* **Clerical Services:** The cost of removing curses varies; clerics of the local temples offer "friendly" discount rates compared to standard book rates.
-* **Combat Mechanics (Blind Fighting):** A successful Blind Fighting roll eliminates the -2 penalty for parrying from the rear, effectively making it 0, provided that Peripheral Vision is active.
+* **Clerical Services:** The standard book rate for spells such as *Remove Curse* IS the "friendly cleric" rate (e.g., when Ioannes speaks for Vael at the Temple of Demma), while outsiders going alone pay a higher "heathen unbeliever rate."
+* **Combat Mechanics (Blind Fighting):** A successful Blind Fighting roll makes rear parries -2 and eliminates the -2 penalty for side parries (making side parries 0); unlike Peripheral Vision (which is always on), this requires making a Blind Fighting roll.
 * **Skill Acquisition:** Certain skills, such as Climbing, do not require formal training to increase in level. However, skills like Search, Stealth, and Swimming require specific instruction. The Gesture skill is considered accessible to all due to the high ambient noise near the local waterfalls.
-* **Elven Priesthood:** For a full elf, serving as a priest is considered an Unbelievable [1] feat, requiring either human upbringing or a highly unorthodox religious practice.
+* **Elven Priesthood:** For a full elf, serving as a priest requires an Unusual Background [1], following either a predominantly human deity or worshipping the elven deity Valborian in an unorthodox way.
 
 ## 5. Item Intelligence
 * **Cursed Torch**

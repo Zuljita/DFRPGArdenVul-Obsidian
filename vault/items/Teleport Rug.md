@@ -33,6 +33,8 @@ A rug teleports you **off** it to its partner; **you cannot carry a rug through 
 - A second set of these rugs was recovered from a hidden storeroom near the goblin market. ([[sessions/Session 35 - The Scepter - Flute of the Goblins.md|Session 35 - The Scepter / Flute of the Goblins]])
 - The party has used the rugs to descend toward the [[locations/Well of Light.md|Well of Light]].
 - The network is used to map the Rudishva teleporter pad network, specifically targeting R-J, R-L, R-M, R-N, and R-O. [[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]]
+- In Session 76, Vael used Pol's Recall to follow the group after using a rug to reach the Beacon, preventing the rug from being left behind.
+- The rugs are used as the first leg of a route to the [[locations/Cloister.md|Cloister]] and the Hub when combined with Rudishva Teleportation Pads R-B and R-D.
 
 ## History
 - Approximately 1400 years ago, a rug was used by [[npcs/Sligo the Devious.md|Sligo the Devious]] to send assassins to kill [[npcs/Leonidas of Archontos.md|Leonidas of Archontos]].
