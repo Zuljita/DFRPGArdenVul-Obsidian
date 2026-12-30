@@ -4,20 +4,28 @@ import sys
 from pathlib import Path
 
 VAULT = Path('vault')
+SKIP_DIRS = {'.obsidian', 'attachments', 'templates'}
+
 
 def all_md_files(root: Path):
-    return list(root.rglob('*.md'))
+    return [
+        p for p in root.rglob('*.md')
+        if not any(part in SKIP_DIRS for part in p.relative_to(root).parts)
+    ]
+
 
 def build_index(root: Path):
-    # index by basename (case-sensitive) for quick existence checks
+    # index by basename (case-sensitive) and lowercase stem for existence checks
     idx = {}
     for p in all_md_files(root):
         idx[p.name] = idx.get(p.name, []) + [p]
     return idx
 
+
 LINK_RE = re.compile(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]")
 
-def check_file(path: Path, idx):
+
+def check_file(path: Path, idx, vault_root: Path = VAULT):
     unbalanced = []
     missing = []
     with path.open('r', encoding='utf-8', errors='ignore') as f:
@@ -27,38 +35,52 @@ def check_file(path: Path, idx):
             if opens != closes:
                 unbalanced.append((i, line.rstrip('\n')))
             for m in LINK_RE.finditer(line):
-                target = m.group(1)
-                # Ignore external links and headers
-                if target.startswith(('http://', 'https://', '#')):
+                raw_target = m.group(1).strip()
+                # Ignore external links and same-page headers
+                if raw_target.startswith(('http://', 'https://', '#')):
                     continue
-                # If target is a path with extension, check existence directly
-                if target.endswith('.md'):
-                    # resolve relative to vault root
-                    abs_path = VAULT / target
+                target = raw_target.split('#', 1)[0].strip()
+                if not target:
+                    continue
+                # Explicit path with file extension (e.g. .md, .png, .jpg, .pdf)
+                if Path(target).suffix:
+                    abs_path = vault_root / target
+                    if not abs_path.exists():
+                        missing.append((i, target))
+                elif '/' in target:
+                    abs_path = vault_root / (target + '.md')
                     if not abs_path.exists():
                         missing.append((i, target))
                 else:
-                    # No extension; if includes a folder, check direct path; else by basename
-                    if '/' in target:
-                        abs_path = VAULT / (target + '.md')
-                        if not abs_path.exists():
-                            missing.append((i, target))
-                    else:
-                        name = target + '.md'
-                        if name not in idx:
-                            missing.append((i, target))
+                    name = target + '.md'
+                    if name not in idx:
+                        missing.append((i, target))
     return unbalanced, missing
+
+
+def expand_paths(raw_paths):
+    expanded = []
+    for raw in raw_paths:
+        if raw == '--all':
+            expanded.extend(sorted(all_md_files(VAULT)))
+            continue
+        p = Path(raw)
+        if not p.exists():
+            print(f"[skip] {raw} (not found)")
+            continue
+        if p.is_dir():
+            expanded.extend(sorted(all_md_files(p)))
+        else:
+            expanded.append(p)
+    return expanded
+
 
 def main(paths):
     idx = build_index(VAULT)
-    for p in paths:
-        path = Path(p)
-        if not path.exists():
-            print(f"[skip] {p} (not found)")
-            continue
-        unbalanced, missing = check_file(path, idx)
+    for path in expand_paths(paths):
+        unbalanced, missing = check_file(path, idx, VAULT)
         if unbalanced or missing:
-            print(f"\n== {p} ==")
+            print(f"\n== {path} ==")
         if unbalanced:
             print("-- Unbalanced lines --")
             for i, line in unbalanced:
@@ -72,6 +94,7 @@ def main(paths):
                     continue
                 seen.add((i, t))
                 print(f"{i:5}: {t}")
+
 
 if __name__ == '__main__':
     if len(sys.argv) == 1:
