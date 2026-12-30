@@ -19,6 +19,7 @@ A power supply disc used to activate the Rudishva glyph on devices such as the G
 - The *Power Supply Charger* is a plasteel cylinder (4' long, 2' diameter) used to recharge Lesser Power Supplies.
 - Selling these to local buyers may reveal Rudishva secrets; full value is only obtainable from those with complementary technology or instruction.
 - The charger contains a Greater Power Supply, but opening it requires Keyed Tool Number 7 and carries a high risk of fatal electric shock.
+- The charger's four slots use color indicators to show status: blue is inactive, yellow is active, and purple is fully charged.
 
 ## Sources
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]

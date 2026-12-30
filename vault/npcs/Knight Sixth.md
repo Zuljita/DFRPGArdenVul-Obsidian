@@ -17,9 +17,11 @@ aliases:
 Knight Sixth (also referred to as "Sixt") is a member of an order of knights who wear amazing armor and have pale, scarred faces. They are associated with the adventuring group [[Second Chance]].
 
 His order has offered payment for information regarding his whereabouts.
+- His order is known as the Sun-Scarred Knights.
 
 ## Description
 Knight Sixth is a companion or associate of the knights who stopped [[Iris]] and her group from [[Second Chance]]. One of these knights demanded to know if Iris had seen their companion, Knight Sixth.
+- He previously reported that he and his varlets were investigating an area but were swarmed by slime zombies, which killed both varlets and incapacitated him.
 
 ## Appearance
 - Wears "amazing armor"

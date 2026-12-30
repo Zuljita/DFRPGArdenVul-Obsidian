@@ -19,3 +19,4 @@ The Emperor's own guard unit. The third cohort was wiped out in Arden Vul during
 - Evidence from *Ancient Incriminating Information* suggests Emperor Marcion V may have been fathered by Taxiarch Lucius of the Imperial Tagmata, and that the [[factions/Cult of Set.md|Cult of Set]] was bribed to suppress this fact.
 - A survivor's memoir claims that guardsmen of the tagmata were eliminated by summoned demons during the Adrienic Expedition.
 - A hypothesis suggests the "Mailed Fist" insignia found on beastman equipment may represent the third cohort of the Imperial Tagmata.
+- Certain beastman populations maintain a historical connection to this cohort. ([[notes/Discord Summary 2026-W00.md|Discord Summary 2026-W00]])

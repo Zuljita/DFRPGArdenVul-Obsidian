@@ -20,6 +20,8 @@ A faction of beings, including crew members of the Shining Beacon, who are allie
 - Captain Leil-Jor presented awards to two Varuda during Duty Awards 6532.
 - Vaelitharon Sunshadow can recognize Varuda anatomy on sight after studying *Biological Systems: an Owner’s Manual*.
 - The slab depicts four beings: a Rudishva, a Varumani, a Varuda, and a 'Traitorous Eater of Its Own Toxic Filth.'
+- The Varuda, along with the Varumani, are cited in Kaliyani historical grievances as contributing to population imbalances.
+- The *Personal Diary of Mol-Priv* records the morale officer's frustrations regarding disrespect from various groups, including the Varuda.
 
 ## Sources
 - [[sessions/Session 31 - I Want to Believe.md|Session 31 - I Want to Believe]]

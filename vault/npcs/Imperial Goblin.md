@@ -36,6 +36,8 @@ TBD
 - [[Ashe Maykum]] is an [[npcs/Imperial Goblin.md|Imperial Goblin]].
 - [[npcs/Dobby.md|Dobby]] was an Imperial Goblin thief.
 - Frigg was an Imperial Goblin wizard and an apprentice to Vul.
+- [[npcs/Wicktrimmer.md|Wicktrimmer]] is an Imperial Goblin merchant and banker. ([[sessions/Session 43a - Alpha Strike on the Cult of Set.md|Session 43a]])
+- Kegfiller the Proedros is an Imperial Goblin. ([[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]])
 
 ## Sessions
 - [[sessions/Session 49 - Demons and Mummies.md|Session 49 - Demons and Mummies]]

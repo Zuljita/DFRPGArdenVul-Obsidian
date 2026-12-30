@@ -127,5 +127,7 @@ They plan to visit Basil Choumnos in the Tower of Pol, and use his teleporter to
 <!-- BEGIN AUTO NAV -->
 - Previous Session: [[sessions/Session 76 - Relke, Stiller, and Sir Sixth.md|Session 76 - Relke, Stiller, and Sir Sixth]]
 - Next Session: [[sessions/Session 78 - The Ring of Jagri-Naz.md|Session 78 - The Ring of Jagri-Naz]]
+- Previous Discord Summary: [[notes/Discord Summary 2026-W47.md|Discord Summary 2026-W47]]
+- Next Discord Summary: [[notes/Discord Summary 2026-W48.md|Discord Summary 2026-W48]]
 - Original Source: https://dfwhiterock.blogspot.com/2026/11/dfrpg-arden-vul-session-77-forge-of.html
 <!-- END AUTO NAV -->

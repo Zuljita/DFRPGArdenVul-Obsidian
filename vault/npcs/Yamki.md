@@ -16,6 +16,7 @@ Massive four‑armed baboon chieftain encountered near the [[locations/Howling C
 - [[sessions/Session 21 - The Library of Thoth.md|Session 21 - The Library of Thoth]]
 - [[sessions/Session 22 - The Oracle of Thoth and The Litany of Light.md|Session 22 - The Oracle of Thoth and The Litany of Light]]
 - [[sessions/Session 28 - Teleport Rugs and Baboons.md|Session 28 - Teleport Rugs and Baboons]]
+- [[sessions/Session 64 - Looting Behind the Fireball Traps.md|Session 64 - Looting Behind the Fireball Traps]]
 
 ## History
 - [[sessions/Session 29 - The Tower of Scrutiny.md|Session 29 - The Tower of Scrutiny]] — # DFRPG [[locations/Arden Vul.md|Arden Vul]] Session 29: [[locations/Tower of Scrutiny.md|The Tower of Scrutiny]] Date: Horasday, 26th of Besemios, 2993 AE Weather: Cool, cloudy, chance of r...

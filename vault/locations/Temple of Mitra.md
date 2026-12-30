@@ -18,6 +18,8 @@ The temple contains torches and 'Continual Light areas'.
 
 ## Discord Insights
 
-- Ioannes finds a book about ghosts here. ([[notes/Discord Summary 2025-W22.md|Discord Summary 2025-W22]])
+- Ioannes finds a [[notes/book about ghosts.md|book about ghosts]] here, describing ghosts as real entities often left by those who died horribly or with an uncompleted task, ranging from benign to very dangerous. ([[notes/Discord Summary 2025-W22.md|Discord Summary 2025-W22]])
 - Associated with the prominent 'Library of Mitra'. ([[notes/Discord Summary 2025-W46.md|Discord Summary 2025-W46]])
 - The recovery of Lytta (later identified as Versania) involved a significant donation to the temple to restore her sanity. ([[notes/Discord Summary 2025-W24.md|Discord Summary 2025-W24]])
+- The temples on the Hill of the Gods, including Mitra, are staffed by full-time clerics. ([[notes/Discord Summary 2025-W12.md|Discord Summary 2025-W12]])
+- Known as the primary temple in Gosterwick capable of performing *Resurrection* for a substantial donation ([[sessions/Session 58 - Vertical Exploration.md|Session 58]]).

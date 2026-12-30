@@ -18,6 +18,9 @@ His military force includes ogre guards and warriors led by officers such as Kil
 
 Beastman soldiers are noted to harbor deep animosity toward goblins.
 
+- An adventurer named Thar reported a garbled rumor that "King Weston the Bold" (King [[npcs/Weskenim.md|Weskenim]]) of the Goblins had lost a magic scepter essential to his legitimacy, though some suspect the search may be a ruse. ([[notes/Discord Summary 2026-W45.md|Discord Summary 2026-W45]])
+- The court also employs [[npcs/Temrin.md|Temrin]] as the royal artist.
+
 ## Sessions
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]
 - [[sessions/Session 43c - Looting the Cult of Set.md|Session 43c]]
@@ -27,3 +30,4 @@ Beastman soldiers are noted to harbor deep animosity toward goblins.
 - [[sessions/Session 23c - Set Jailbreak and Down to Goblintown.md|Session 23c - Set Jailbreak and Down to Goblintown]]
 - [[sessions/Session 42a - Neferet.md|Session 42a - Neferet]]
 - [[sessions/Session 49 - Demons and Mummies.md|Session 49 - Demons and Mummies]]
+- [[sessions/Session 51 - The Vengeance Aspect.md|Session 51 - The Vengeance Aspect]]

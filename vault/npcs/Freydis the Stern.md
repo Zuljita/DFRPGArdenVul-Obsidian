@@ -26,10 +26,12 @@ She is a key figure in the administration of [[Gosterwick]].
 - Received a letter from Vael regarding stone gifted to the town ([[sessions/Session 35 - The Scepter - Flute of the Goblins.md|Session 35]])
 - Offered condolences regarding Susarra's murder and promised to pass inquiries to Lady Alexia [[sessions/Session 24a - Revenge on the Set Cult.md|Session 24a]]
 - Sold four minor healing potions to Ioannes [[notes/Discord Summary 2025-W45.md|Discord Summary 2025-W45]]
+- Capped Ioannes's purchases of minor healing potions at four per week to save stock for others, hinting the limit could be raised if progress is made toward finding Lady Alexia's Regalia ([[notes/Discord Summary 2025-W46.md|Discord Summary 2025-W46]])
 
 ## Sessions
 - [[sessions/Session 35 - The Scepter - Flute of the Goblins.md|Session 35 - The Scepter - Flute of the Goblins]]
 - [[sessions/Session 24a - Revenge on the Set Cult.md|Session 24a]]
+- [[sessions/Session 8a - Never Trust a Scorpion.md|Session 8a - Never Trust a Scorpion]]
 
 ## Discord Insights
 

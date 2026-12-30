@@ -34,9 +34,16 @@ The faction is currently threatened by Kerbog Khan, who reportedly kidnaps Varum
 
 The faction includes some mages.
 
+They were defeated by Marius Tricotor in 1043 AEP.
+
+The Rudishva produced three primary models via 'matrix cards' in specialized pits: Model A (creative and loyal), Model D (aggressive and obedient), and Model G (independent).
+
 ## Culture
 - Varumani crew historically subsisted on ration cakes, with a noted preference for the "flying desert avian" flavor. ([[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]])
 - *Varumani* is a spoken language; party members have studied it under [[npcs/Akla-Chah.md|Akla-Chah]]. ([[notes/Discord Summary 2026-W18.md|Discord Summary 2026-W18]], [[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]])
+- They maintain the Varumani Vats near teleporter R-K.
+- Varumani Hunters have been engaged to hunt kaliyani near the Forum of Set (Session 69).
+- An insignia of the II Legion (a sheep's head) was found on a cave floor under the stalls in the Varumani market.
 
 ## Leadership
 - [[npcs/Varboka.md|Varboka]] — the Thegn; rules all loyal Varumani of Arden Vul.

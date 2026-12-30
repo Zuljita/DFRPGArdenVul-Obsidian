@@ -20,6 +20,9 @@ appears_in:
 - Charged extra for immediate service/haste [[sessions/Session 54 - The Tomb of Marius.md|Session 54]]
 - Supervised by Ioannes while replacing all cat-hostile doorknobs in the Arcane Practitioners' Club with cat-operable levers at the request of his cat, Onyx [[sessions/Session 58 - Vertical Exploration.md|Session 58]]
 - Commissioned a copy of a newly acquired key (Page Reference 442) for $10 [[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]]
+- Participated in chess instruction/matches with Vallium, including a week where Vallium suffered four consecutive losses at a cost of $50 [[notes/Discord Summary 2026-W43.md|Discord Summary 2026-W43]].
+- Vallium achieved his first victory against him during a match in week 45 (record of 2-1-1) [[notes/Discord Summary 2026-W45.md|Discord Summary 2026-W45]].
+- Duplicated two keys (AV438 & AV1085) for Vallium at a cost of $20 ([[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]]).
 
 ## Notes
 

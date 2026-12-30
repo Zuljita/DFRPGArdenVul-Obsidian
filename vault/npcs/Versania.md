@@ -26,5 +26,6 @@ A woman found living behind the waterfall, initially appearing as a dirty, starv
 - She was a woman-at-arms from [[Narsileon]] who was part of an expedition to explore [[Arden Vul]].
 - Is currently volunteering at the House of the Gods.
 - Survived in the caves for several years by fishing.
-- Traded her "seeing belt" (a Belt of Dwarvenkind) to the party for food and rescue; the belt granted Night Vision, extra fatigue points, extra lifting strength, and poison resistance.
-- Her *Cure Insanity* spell was funded by a $400 donation from Uvash Edzuson to the Temple of Mitra.
+- Traded her "seeing belt" (a Belt of Dwarvenkind) to the party for food and rescue; the belt granted Night Vision, extra fatigue points, extra lifting strength, poison resistance, and a very nice beard.
+- Arrived in the grotto after falling into the plunge pool while fooling around with other mercenaries and being sucked in by a strong current.
+- Her $1,000 *Cure Insanity* donation to the Temple of Mitra was comprised of contributions from Uvash Edzuson ($200), Vallium Halcyon ($200), Ioannes Grammatikos Byzantios ($200), and the Grudge Brigade ($400).

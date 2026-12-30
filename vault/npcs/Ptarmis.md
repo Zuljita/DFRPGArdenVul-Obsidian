@@ -43,6 +43,7 @@ Mysterious [[npcs/Thoth.md|Thoth]]‑aligned wizard tied to the fungal caverns n
 - This historical context is confusing, as the party has met a man named [[npcs/Ptarmis.md|Ptarmis]] who is currently alive.
 - A sarcophagus has been found with an inscription for a "[[npcs/Ptarmis.md|Ptarmis]] loyal servant of [[npcs/Thoth.md|Thoth]]."
 - **Rumor:** A rumor states that the great Thothian wizard [[npcs/Ptarmis.md|Ptarmis]] built a secret tomb for himself amid a huge forest of colossal mushrooms on the second level from the surface. The explorers who found the cavern were driven back by [[Sheep-headed Critters]].
+- Historical research suggests he was active during the early days of Arden Vul, approximately 2,000 years ago.
 
 ## Hook
 A name shared across centuries: hermit wizard or the echo of a Thothian master?

@@ -26,3 +26,4 @@ TBD
 - During [[sessions/Session 43a - Alpha Strike on the Cult of Set.md|Session 43a]], Vael used his new Glass Wall spell to look through the stone roof over the stairs to verify that nobody was around.
 - Vael used his new Glass Wall spell to look through the stone roof over the stairs to verify no one was around during [[sessions/Session 43a - Alpha Strike on the Cult of Set.md|Session 43a]].
 - Leads down to the Goblin Forum ([[sessions/Session 52a - Ichthelon and the Temple of Thoth.md|Session 52a]]).
+- During [[sessions/Session 45 - Purple Mist and the Drowned Canyon.md|Session 45]], the group traveled down the Sighing Stair from Upper Goblintown to the Goblin Forum.

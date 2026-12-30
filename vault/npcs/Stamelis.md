@@ -26,6 +26,7 @@ aliases:
 - [[sessions/Session 39 - Diving for the Yellow Card.md|Session 39 - Diving for the Yellow Card]]
 - [[sessions/Session 34c - Burglary and Death.md|Session 34c - Burglary and Death]]
 - [[sessions/Session 52b and 53 - Behir, Varumani, and the Surgical Construct.md|Session 52b and 53 - Behir, Varumani, and the Surgical Construct]]
+- [[sessions/Session 52a - Ichthelon and the Temple of Thoth.md|Session 52a - Ichthelon and the Temple of Thoth]]
 
 ## Roles & Influence
 - Guardian‑scholar of the [[Library of Thoth]]; dispenses lore, procedures, and cautions.
@@ -47,6 +48,7 @@ aliases:
 - Former human librarian of Thoth, Chief Librarian of the Arden Vul Chapter, and later a Head of Thoth and Librarian Emeritus. ([[notes/Discord Summary 2026-W01.md|Discord Summary 2026-W01]])
 - He is greatly pained by Uvash sorting books differently than he had asked Basil to, believing Thothian Mithric alphabetical order is a holy sacrament. ([[notes/Discord Summary 2026-W04.md|Discord Summary 2026-W04]])
 - Senior priests had permission to use them, and their activation squares were made of fragile Arcanum-enriched glass.
+- Showed no excitement regarding any of the Settite titles when consulted about the Library of Set book list.
 
 ## Portraits
 

@@ -42,6 +42,7 @@ Thothian Teleportation Rings are magical devices created by the priests of [[Tho
 - The network includes destinations such as Archon's Palace, Citadel Donjon Cellar, and the Hall of Seeing.
 - The network was mapped by testing combinations of colored glass squares using Scry Gate spells and a Returning Pebble equipped with Continual Light and Trace.
 - The network also includes destinations such as the Glory of Thoth, the Summoning Chamber, and the Sanctum of Thoth.
+- The network also includes destinations such as the Bridge of Set and the Hall of Shrines.
 
 ## Historical Context
 - Created by Thothian priests for transportation and communication
@@ -54,6 +55,7 @@ Thothian Teleportation Rings are magical devices created by the priests of [[Tho
 - Rings in the [[Library of Thoth]] (controlled by senior priests)
 - Beacon teleporter rings (networked system)
 - Rings referenced in the Secret Library correspondence
+- A ring located south of the [[locations/Forum of Set.md|Goblin Forum]] that connects to the [[locations/Well of Light.md|Well of Light]]
 
 ## Appearances
 - [[sessions/Session 28 - Teleport Rugs and Baboons.md|Session 28 - Teleport Rugs and Baboons]]

@@ -54,6 +54,7 @@ The [[Beacon]] (official name: the Shining Beacon) is a crashed [[Rudishva]] sta
 The ship is not yet operational — it requires fuel to fly. Known systems include the Repli-Cube (food/goods replication), the Point Defense Array, view screens capable of displaying remote locations inside Arden Vul, and an auditorium with a northern hologram dais. The surviving crew member [[Akla-Chah]] serves as an onboard AI advisor accessible via Vael's Red Rudishva Command Bracelet. A second Command Bracelet exists and its location was mapped by the goblin artist [[Temrin]].
 
 The Five Fingers of Destiny were caught scouting above the Beacon; Vael and Ioannes subsequently researched anti-scrying and anti-teleportation countermeasures, with Ioannes locating a text on lead-lined walls as a solution ([[sessions/Session 46 - The Arena Lord and the Inn of the Lost.md|Session 46]]).
+- Uses a recharger stolen from Kerbog Khan to rotate and recharge power cells for the company's energy-dependent equipment.
 
 ### Teleport Rug Network
 

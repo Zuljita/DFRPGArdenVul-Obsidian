@@ -29,6 +29,9 @@ aliases:
 - A legal document (a writ) exists authorizing Asrotelion to apprehend the Rogue Wizard Cerbactos (also known as Kerbog Khan). ([[notes/Discord Summary 2026-W42.md|Discord Summary 2026-W42]])
 - The ruins include the Great Chasm and the Well of Light, which contains baboons and giant 4-armed baboons.
 - A ruined tower near the base of the waterfall is inhabited by a ghost.
+- Geleg reported that the Obsidian Gates are easy to find by descending from the Thoth priests' domain to the cave of Gog, but warned not to touch the doors. [[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]]
+- Research into the history of dwarves within Arden Vul revealed that a group from Kazildor, led by Thuckar Gypsum, served as sappers and assassins. [[notes/Discord Summary 2026-W46.md|Discord Summary 2026-W46]]
+- Archontean (urban/ruling class) and Thorcin (rural/working class) are commonly spoken near Arden Vul. [[lore/Announcing DFRPG Arden Vul.md|Announcing DFRPG Arden Vul]]
 
 ## Discord Insights
 

@@ -107,10 +107,10 @@ flowchart LR
   n_Gosterwick ---|road| n_Narsileon
   n_Halls_of_the_Troll_Thegn ---|lift| n_Troll_Lifts
   n_Temple_of_Set ---|passage| n_Temple_of_Thoth
+  n_Druid_s_Retreat ---|passage| n_Well_of_Light
   n_Forum_of_Set ---|passage| n_Upper_Goblintown
   n_Forum_of_Set ---|passage| n_Temple_of_Set
   n_Howling_Caves ---|passage| n_Well_of_Light
-  n_Druid_s_Retreat ---|passage| n_Well_of_Light
   n_Forum_of_Set ---|passage| n_Goblin_Market
   n_Cliff_Face ---|passage| n_Howling_Caves
   n_Arden_Vul ---|contains| n_Obelisk

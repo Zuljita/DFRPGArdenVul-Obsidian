@@ -18,3 +18,4 @@ A valley that was under the control of [[Arden Vul]].
 - The only survivors of the encounter were two young men who had been kept back to hold horses.
 - Following the attack, Lord Burdock forbade subjects from using the Long Stair and discouraged outsiders from using the valley as a base for exploration.
 - During their flight from the dragon, the survivors lost most of their horses and baggage.
+- The **Burdock's Valley Local [1]** perk provides extra rumors, an area map, and default Area Knowledge.

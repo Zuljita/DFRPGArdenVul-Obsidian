@@ -35,12 +35,15 @@ According to [[Akla-Chah]], the [[factions/Rudishva.md|Rudishva]] have several f
 - **Command Tablet:** An oval-shaped object covered with Rudishva glyphs and small displays, which fits into the command chair on the Beacon's bridge. ([[notes/Discord Summary 2026-W00.md|Discord Summary 2026-W00]])
 - **Black Card:** A device that Akla-Chah believes is a security key to some form of Rudishva technology.
 - Progress has been made in mapping the Rudishva teleporter network. ([[sessions/Session 71 - Exploring the Rudishva Teleportation Network.md|Session 71]])
+- The teleporter network includes pads R-B (to the Cloister), R-D (to the Hub), and the Obsidian Gates NW network (including R-L, R-M, R-N, and R-O).
+- **Space Travel Fuel:** Research into the data crystal *Creating D3He Reactions From Native Minerals* confirmed that Rudishva technology produced a fuel to allow their shuttle to travel through space.
 
 ## History
 - [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]: Akla-Chah, a Rudishva hologram therapist, has been tutoring Vaelitharon Sunshadow in the written script and vocabulary of the [[factions/Rudishva.md|Rudishva]].
 - [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]: The party attempted to open a round door on the Arden level using Rudishva IDs; Vael's orange ID worked, but Vallium's brown ID did not.
 - Akla-Chah believes Salorikus (one of the survivors named in *The Ancient Ones*) is probably Psalor-Ki, the first Rudishva born on this planet — a very big deal at the time.
 - Uvash undertook research on Rudishva artifacts. ([[lore/Rudishva Artifact Research.md|Rudishva Artifact Research]])
+- Vaelitharon Sunshadow studied the *Laboratory Notes of Spiv-Kol* in an attempt to understand Rudishva scientific methodology. ([[notes/Discord Summary 2026-W46.md|Discord Summary 2026-W46]])
 
 ## Notes
 
@@ -51,4 +54,4 @@ According to [[Akla-Chah]], the [[factions/Rudishva.md|Rudishva]] have several f
 ## Appears In
 - [[sessions/Session 31 - I Want to Believe.md|Session 31 - I Want to Believe]]
 - [[sessions/Session 32 - Fast Exploration.md|Session 32 - Fast Exploration]]
-
+- [[sessions/Session 75 - Sky Sled, Mushrooms, and Statues.md|Session 75 - Sky Sled, Mushrooms, and Statues]]

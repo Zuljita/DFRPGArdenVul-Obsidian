@@ -35,6 +35,7 @@ A rug teleports you **off** it to its partner; **you cannot carry a rug through 
 - The network is used to map the Rudishva teleporter pad network, specifically targeting R-J, R-L, R-M, R-N, and R-O. [[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]]
 - In Session 76, Vael used Pol's Recall to follow the group after using a rug to reach the Beacon, preventing the rug from being left behind.
 - The rugs are used as the first leg of a route to the [[locations/Cloister.md|Cloister]] and the Hub when combined with Rudishva Teleportation Pads R-B and R-D.
+- In Session 28, a rug was transported into the [[locations/Well of Light.md|Well of Light]] shaft by using the *Levitation* spell.
 
 ## History
 - Approximately 1400 years ago, a rug was used by [[npcs/Sligo the Devious.md|Sligo the Devious]] to send assassins to kill [[npcs/Leonidas of Archontos.md|Leonidas of Archontos]].
@@ -53,3 +54,5 @@ A rug teleports you **off** it to its partner; **you cannot carry a rug through 
 - [[sessions/Session 48 - Thothian Teleportation Rings.md|Session 48 - Thothian Teleportation Rings]]
 - [[sessions/Session 51 - The Vengeance Aspect.md|Session 51 - The Vengeance Aspect]]
 - [[sessions/Session 52a - Ichthelon and the Temple of Thoth.md|Session 52a - Ichthelon and the Temple of Thoth]]
+- [[sessions/Session 76 - Relke, Stiller, and Sir Sixth.md|Session 76 - Relke, Stiller, and Sir Sixth]]
+- [[sessions/Session 78 - The Ring of Jagri-Naz.md|Session 78 - The Ring of Jagri-Naz]]

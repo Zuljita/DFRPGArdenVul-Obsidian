@@ -45,12 +45,16 @@ As the head of the [[Rarities Factor]], [[npcs/Wicktrimmer.md|Wicktrimmer]] offe
 - Provides various supplies, including trapfinding kits.
 - Considers the Imperial Rescript highly valuable ($1000).
 - He offers payment in gold, silver, platinum, gems, or a letter of deposit.
+- [[Lady Alexia Basileon]] holds the right of first refusal on magic items he sells.
+- A noble in [[locations/Narsileon.md|Narsileon]] holds the right of second refusal on magic items he sells.
 
 ## Notable Interactions
 - **The Larel Artifacts:** [[npcs/Wicktrimmer.md|Wicktrimmer]]'s interest in collecting led him to negotiate a major deal with the Right for Riches Company for [[Larel's Pin]]. His motivation was partly personal, as he wanted to prove the existence of the legendary Larel to his old friend [[Balthazar the Blue]].
 - **Enemies of the Party:** He provided intelligence on the murder of [[Susarra]], attributing it to the [[Cult of Set]]. He also advised the party to be cautious of local politics involving [[Lady Alexia Basileon]], her half-brother [[Lord Iskander Burdock]], and the [[Drome]] in [[locations/Narsileon.md|Narsileon]], led by [[Keko the Lame]].
 - **Teleportation:** He is extremely interested in acquiring a reliable method of long-range (400-mile) teleportation to improve his business logistics.
 - Provided information on a halfling named Jenks and a cleric named Klibo, though he refused to provide further details.
+- Vael purchased a trapfinding kit from him on the condition that the transaction would never be mentioned again.
+- Reported no unusual magical arrivals in [[Gosterwick]] prior to the murder of [[Susarra]], suggesting her killer was either a Settite or an out-of-town assassin without notable magic.
 
 ## Relationships
 - [[Lady Alexia Basileon]]: mutual respect; aligned on town order and trade vitality.

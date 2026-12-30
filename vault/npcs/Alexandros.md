@@ -22,6 +22,7 @@ Alexandros is an aged human librarian who served the [[factions/Cult of Set.md|C
 - Is the author of "On the Location of Priscus Pulcher" - a book in his own collection.
 - Can read the secret language of [[npcs/Set.md|Set]].
 - Helped translate Mithric writing on a skeleton's notes containing information about many ancient nobles.
+- Came down the hall during [[sessions/Session 49 - Demons and Mummies.md|Session 49]] to complain about noise and warn the party that a nearby room was dangerous.
 
 ## Appears In
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]

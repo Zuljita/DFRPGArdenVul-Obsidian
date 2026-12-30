@@ -22,3 +22,5 @@ related_entities:
 - The party plans to return to the temple at night. ([[notes/Temple.md|Temple]])
 - Worshipers often bring offerings of seeds, bread, and woven charms to honor her blessings. ([[npcs/Demma.md|Demma]])
 - The goddess's sacred weapon is the flail, symbolizing both the harvest and divine retribution. ([[npcs/Demma.md|Demma]])
+- It contains a 30’x10’ plot of magically fertile earth that receives magical rainfall twice daily, producing ripe crops regardless of the season. ([[notes/Discord Summary 2025-W09.md|Discord Summary 2025-W09]])
+- A 15’ tall statue of the goddess stands at its center. ([[notes/Discord Summary 2025-W09.md|Discord Summary 2025-W09]])

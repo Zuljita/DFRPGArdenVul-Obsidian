@@ -40,6 +40,7 @@ TBD
 - [[sessions/Session 30 - The Tomb of Theskalon.md]]
 - Lycandus's remains were discovered via *Continual Light* rocks held at the top of a pit; his remains are otherwise hidden by illusions.
 - Ptarmis claims authority over the Fungal Foresters. [[notes/Discord Summary 2025-W42.md|Discord Summary 2025-W42]]
+- Amhit has discovered the Obsidian Gates but has been unable to teleport behind them. [[notes/Discord Summary 2025-W42.md|Discord Summary 2025-W42]]
 
 ## Discord Insights
 

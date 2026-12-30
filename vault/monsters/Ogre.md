@@ -24,6 +24,8 @@ None specified.
 ## Notes
 Often found in lairs with treasure, sometimes accompanied by other monstrous humanoids.
 - An ogre boatman offers passage underneath the Halls.
+- They have been known to cook halflings.
+- Ogre guards patrol varumani territory and check for passports.
 
 ## Sessions
 - [[sessions/Session 15 - The Great Cavern Re-Revisited.md|Session 15 - The Great Cavern Re-Revisited]]

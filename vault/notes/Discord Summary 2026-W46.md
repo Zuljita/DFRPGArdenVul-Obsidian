@@ -18,7 +18,7 @@ source_week: week-ending-2026-11-20-2300-central
 
 <!-- BEGIN AUTO NAV -->
 - Previous Discord Summary: [[notes/Discord Summary 2026-W45.md|Discord Summary 2026-W45]]
-- Next Discord Summary: (none)
+- Next Discord Summary: [[notes/Discord Summary 2026-W47.md|Discord Summary 2026-W47]]
 <!-- END AUTO NAV -->
 
 # Weekly Knowledge Base: Arden Vul

@@ -53,6 +53,7 @@ This page consolidates all the rumors found throughout the vault.
 - There are growing rumors of a "cult" among the goblins centered around the "GOAT," involving the sale of shards from a destroyed statue.
 - A massive road, built for creatures larger than humans, runs for a mile through the caverns.
 - On the eighth level underground, a grotto filled with giant carved heads can be found; singing the correct tune leads to treasure, while the wrong tune results in death.
+- Geleg claims the Obsidian Gates are easy to find (if impossible to open) by descending from the Thoth priests' domain to the cave of Gog, but warns not to touch the doors or they will regret it.
 
 ## Location Rumors
 

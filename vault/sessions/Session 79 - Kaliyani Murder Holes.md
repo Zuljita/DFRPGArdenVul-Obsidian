@@ -172,6 +172,8 @@ They plan to get Lacrymosa resurrected.  Then they plan to explore more of the l
 
 <!-- BEGIN AUTO NAV -->
 - Previous Session: [[sessions/Session 78 - The Ring of Jagri-Naz.md|Session 78 - The Ring of Jagri-Naz]]
-- Next Session: (none)
+- Next Session: [[sessions/Session 80 - Druid's Retreat.md|Session 80 - Druid's Retreat]]
+- Previous Discord Summary: [[notes/Discord Summary 2026-W49.md|Discord Summary 2026-W49]]
+- Next Discord Summary: [[notes/Discord Summary 2026-W50.md|Discord Summary 2026-W50]]
 - Original Source: https://dfwhiterock.blogspot.com/2026/12/dfrpg-arden-vul-session-79-kaliyani.html
 <!-- END AUTO NAV -->

@@ -19,3 +19,5 @@ Messages can reach the location in less than a day, though items travel slowly.
 The Rarities Factor branch provides banking, letters of credit, and shipping via mule caravan.
 
 Due to a deal regarding [[items/Larel's Pin.md|Larel's Pin]], the Rarities Factor branch offers free storage for the party.
+- The Narsileon Warrant confirms that Cerbactos (Kerbog Khan) is a wanted man in Narsileon, facing charges of theft and treason.
+- Kerbog Khan's bounty can be collected at the College of Cinders / House of Sight.

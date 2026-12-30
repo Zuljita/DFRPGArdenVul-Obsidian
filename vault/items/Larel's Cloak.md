@@ -19,6 +19,8 @@ tags:
 - Identification was aided by a critical success on a Per+Magery roll.
 - When worn in conjunction with Bracers of Force (DR 3), total protection is increased to DR 5.
 - The cloak is multi-colored.
+- Does not stack with a Ring of Protection for DR.
+- Provides +3 Charisma, which stacks with the [[items/Amulet of Voice.md|Amulet of the Silver Tongue]]'s Voice bonus.
 
 ## Sessions
 - [[sessions/Session 24b - The Set Cult Strikes Back, Larel's Stuff, and the Hall of Shrines.md|Session 24b - The Set Cult Strikes Back, Larel's Stuff, and the Hall of Shrines]]

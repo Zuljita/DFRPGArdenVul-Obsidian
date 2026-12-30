@@ -104,6 +104,7 @@ Ioannes Grammatikos Byzantios is a 32-year-old Archontean cleric of [[Demma]] an
 ## History
 
 Ioannes came to [[Gosterwick]] as a trained cleric, researcher, and exorcist with cross-traditional credentials in Thothian, Settite, and Demman theology — an unusual breadth that reflects his scholarly temperament rather than any ideological promiscuity. His earliest delves with what would become the Right for Riches company established his core role: healer, researcher, and handler of anything that screams at people from the spirit world. He was present for the company's first encounter with the [[Haunted Tower]] ghost, their discovery of the [[Thothian Teleportation Rings]], their sustained campaign against the [[Cult of Set]], and major undead operations including the wraith-clearing assault in Session 50 that relied on his Affect Spirits spell as its tactical centerpiece. He found [[Onyx]] in the [[Great Cavern]] on Session 11 after the cat's previous owner [[Lyra]] was killed by a lizard. In Session 54 a fountain in [[Arden Vul]] granted him a permanent +1 ST, a modest but meaningful physical improvement for a character who has always been better at thinking than fighting.
+- He contributed $2,600 toward the burial of the eight ancient Tomb of Marius Oathkeepers and was asked to officiate the ceremony.
 
 ## Notes
 
@@ -121,6 +122,9 @@ Ioannes came to [[Gosterwick]] as a trained cleric, researcher, and exorcist wit
 - Studied *Laelius's Linguistic Primer* and a *Translation of 250 Rudishva Glyphs to Mithric*, noting the extreme difficulty of mastering the alien Rudishva tongue.
 - Research into the history of dwarves in Arden Vul discovered that a group from Kazildor, led by Thuckar Gypsum, served as sappers and assassins for the Sortians during the Civil War, utilizing silence magic to tunnel through walls.
 - Recently learned the *Detect Magic*, *Seek Magic*, and *Seeker* spells.
+- Recently learned the *Curse* and *Resist Acid* spells ([[notes/Discord Summary 2026-W45.md|Discord Summary 2026-W45]]).
+- Conducted research into the Floating Bronze Head, uncovering an account of the Empire seizing a Sortian Portable Sage during the civil war and how followers of Priscus Pulcher trapped a learned sage's soul within a bronze floating head.
+- Successfully brewed a Greater Healing Potion.
 
 ## Portraits
 - ![[attachments/discord/Ioannes character updates/1354658076149420112-adventurer.jpeg]] — A character portrait of Ioannes.

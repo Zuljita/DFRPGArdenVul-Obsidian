@@ -27,6 +27,13 @@ Basil is a young Archontean man from [[locations/Narsileon.md|Narsileon]], rescu
 - During the expansion of the Annex library, Basil helped dump excess stone into a vacant lot next to the Arcane Practitioner's Club.
 - Serves as the primary salaried employee of the Right for Riches Company, handling logistics, library maintenance, and base security at the Beacon.
 - During downtime recorded in [[notes/Discord Summary 2026-W00.md|Discord Summary 2026-W00]], Vallium Halcyon assisted him with the organization of equipment at the Beacon.
+- Learned to operate a captured laser pistol and practices shooting dragonfly targets with it. ([[notes/Discord Summary 2026-W26.md|Discord Summary 2026-W26]])
+- Tasked with sourcing chickens for potential tribute to the Varumani. ([[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]])
+- Received a $100 signing bonus, $100 for cleaning supplies/food, $30 for a backup glow vial, and a weekly *Daylight* stone from Vaelethron. ([[notes/Discord Summary 2025-W51.md|Discord Summary 2025-W51]])
+- Requested permission to use the chalkboard; Vaelethron arranged a spare writing kit and daily reading practice with Akla-Chah and Stamelis. ([[notes/Discord Summary 2025-W51.md|Discord Summary 2025-W51]])
+- Ran Vael's errand to Chairduster the jeweler, using Vael's $500 to commission a fancy dragon-tribute chessboard. ([[notes/Discord Summary 2026-W05.md|Discord Summary 2026-W05]])
+- His weekly cost is $175 ($100 salary plus $75 for food and lodging, which includes a shared bunkroom at the Yellow Cloak Inn on his day off). ([[notes/Discord Summary 2025-W51.md|Discord Summary 2025-W51]])
+- Expressed interest in seeing Archontos someday, but will not leave Akla-Chah unguarded for too long until the company hires more staff.
 
 ## Appears In
 - [[sessions/Session 38 - Another Attack on the Temple of Set.md|Session 38 - Another Attack on the Temple of Set]]

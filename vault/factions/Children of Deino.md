@@ -31,3 +31,6 @@ Referenced in early delves; a named group within the Halls' wider ecosystem.
 - The faction's leader, "Mother", is a wizard [[npcs/Deino.md|Deino]].
 - In Session 37, Deino indicated that a tagma of troopers could be sent to assist in the battle against the dragon.
 - Deino offered to send a tagma of troopers to assist in the battle against the dragon [[sessions/Session 37 - Deino and the Eyeballs.md|Session 37]].
+- Returning rescued beastmen from Androsia's lair to the faction is intended to gain permanent right of passage.
+- Count Skleros serves as a beastman commander.
+- Some beastmen were observed within a caged-off area in the northern part of the Great Cavern.

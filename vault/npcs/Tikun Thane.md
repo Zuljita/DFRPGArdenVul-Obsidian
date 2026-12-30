@@ -24,6 +24,7 @@ A hostile wizard based in the [[locations/Tower of the Ape.md|Tower of the Ape]]
 - His base at the [[locations/Tower of the Ape.md|Tower of the Ape]] contains a deactivated teleporter that connects to the ruins of Arden Vul.
 - Avoided entering the Howling Caves while [[npcs/The Master.md|The Master]] was present.
 - Is one of the figures who oversees auctions along the slave route. ([[notes/Discord Summary 2026-W03.md|Discord Summary 2026-W03]])
+- Used a teleportation portal to transport captives like Basil from the [[locations/Forum of Set.md|Forum of Set]] to the Tower of the Ape, where training as Disciplined included being whipped by an instructor upon losing matches.
 
 ## Sessions
 - [[sessions/Session 34a - Hunting the Thane.md|Session 34a - Hunting the Thane]]

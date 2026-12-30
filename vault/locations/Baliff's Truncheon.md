@@ -32,6 +32,7 @@ TBD
 - A place to find instructors for skills such as Search, Stealth, and Swimming.
 - Vallium once bought drinks for shady-looking people here while searching for information about Phlebotomas Plumthorn. ([[sessions/Session 4 - Cheese and Crackers and Thoth and Demons.md|Session 4]])
 - Vallium purchased several barrels of moonshine from Egill here for the goblins.
+- Klibo is 'Not Welcome' in Gosterwick following an incident at the tavern. ([[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]])
 
 ## Discord Insights
 

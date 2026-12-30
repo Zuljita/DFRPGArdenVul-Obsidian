@@ -16,6 +16,7 @@ related_entities:
 - A drunk guard informed Vallium that the item is one of several powerful artifacts in the dungeon, noting that Gog, the Sage of the Middle Levels, is a key source for its location.
 - News was gathered that Lord Burdock recently acquired a map leading to the Bone Ring of Jagri-Naz and the Iron Circlet of Ghanor. [[notes/Discord Summary 2025-W47.md|Discord Summary 2025-W47]]
 - Found on a skeletal hand in a room with magically-animated heads.
+- Created by the ancient sorcerer Jarnegus Argenteus (also known as Jarnegus the Silver; his name later became corrupted to "Jagri-Naz"), and allegedly fashioned from his own smallest finger and toe bones.
 
 ## Notes
 - Traditionally worn on the left thumb by archons (though Irene Bellatrix wore it on a neck chain) and described as "creepy as fuck".

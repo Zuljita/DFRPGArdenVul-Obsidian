@@ -20,6 +20,7 @@ Exploration, treasure acquisition, survival.
 - [[npcs/Heliagabulus.md|Heliagabulus]]
 - [[npcs/Yvette.md|Yvette]]
 - [[npcs/Isidor.md|Isidor]] (halfling adventurer)
+- [[npcs/Helga.md|Helga]]
 
 ## Notes
 They are a recurring presence in the delves into [[Arden Vul]].

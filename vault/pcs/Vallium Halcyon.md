@@ -87,6 +87,8 @@ In [[sessions/Session 47 - The No Mana Zone.md|Session 47]], he and Ioannes met 
 - Arranged for the storage of several intelligent/unusual blades ([[items/Mistral.md|Mistral]], Cers, and an unnamed eye-bladed sword) in a secure location separate from Basil.
 - Commissioned the duplication of two keys (AV438 & AV1085) from [[npcs/Theopilos.md|Theopilos]] at a cost of $20.
 - Acquired a full suit of hard dragon hide armor from Nikandros.
+- Successfully brewed an Elixir of Health ([[notes/Discord Summary 2026-W46.md|Discord Summary 2026-W46]]).
+- Researched basilisks, discovering they are horned snakes capable of petrifying targets with their gaze ([[notes/Discord Summary 2026-W46.md|Discord Summary 2026-W46]]).
 
 ## Goals & Hooks
 
