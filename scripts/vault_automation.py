@@ -4531,7 +4531,7 @@ VAULT_WALK_DIRS = ("npcs", "pcs", "locations", "factions", "items", "monsters", 
 
 
 def vault_walk_eligible_articles() -> list[str]:
-    """Sorted repo-relative paths of every walkable article."""
+    """Sorted repo-relative paths of every walkable article (excluding redirects)."""
     paths: list[str] = []
     for sub in VAULT_WALK_DIRS:
         root = VAULT / sub
@@ -4540,6 +4540,11 @@ def vault_walk_eligible_articles() -> list[str]:
         for p in sorted(root.glob("*.md")):
             if p.stem.lower() in {"index", "readme"}:
                 continue
+            try:
+                if is_redirect_article(read_text(p)):
+                    continue
+            except Exception:
+                pass
             paths.append(p.relative_to(ROOT).as_posix())
     return paths
 
@@ -4686,7 +4691,8 @@ def metadata_proposal_value(proposal_type: str, value: str) -> str | None:
     if proposal_type == "add_identity_hint":
         return value if len(value) >= 4 and "[[" not in value and "]]" not in value else None
     if proposal_type == "add_alias":
-        if "/" in value or "[[" in value or "]]" in value or len(value.split()) > 8:
+        value = sanitize_alias_value(value)
+        if not value or "/" in value or "[[" in value or "]]" in value or len(value.split()) > 8:
             return None
         return value
     return None
@@ -4836,12 +4842,296 @@ def verify_metadata_edit_proposals(
     return out
 
 
-def add_frontmatter_list_item(text: str, key: str, value: str) -> tuple[str, bool, str]:
+OOC_PLANNING_SECTION_NAMES = {
+    "tactical planning",
+    "unresolved threads",
+    "next week",
+    "gm's comments",
+    "the plan",
+}
+
+OOC_PLANNING_CLAIM_RE = re.compile(
+    r"(?i)\b(?:"
+    r"an unresolved (?:thread|question) exists|"
+    r"there is an unresolved (?:thread|question)|"
+    r"the (?:party|company|group) (?:plans|planned|intends|intended) to|"
+    r"future plans involve|"
+    r"a (?:planned route|survey plan) (?:to|includes)|"
+    r"there has been discussion regarding threatening"
+    r")\b"
+)
+
+LATEX_MATH_ARTIFACT_RE = re.compile(
+    r"\$\\[A-Za-z]+|\$[A-Za-z][A-Za-z0-9 _-]{0,40}\$"
+)
+
+YAML_SPECIAL_SCALAR_RE = re.compile(r'[:#\[\]{},&*!|>\'"%@`]|^(?:[-?]\s)|\s$')
+YAML_RESERVED_LITERALS = {"true", "false", "null", "yes", "no", "on", "off", "~"}
+
+
+def sanitize_alias_value(raw: str) -> str:
+    """Strip leading markdown bullet prefixes, surrounding quotes, and extra spaces."""
+    s = str(raw or "").strip()
+    if "\n" in s or "\r" in s:
+        return ""
+    while True:
+        updated = re.sub(r"^(?:[-*•]+)\s+", "", s).strip()
+        if len(updated) >= 2 and updated[0] == updated[-1] and updated[0] in {'"', "'"}:
+            updated = updated[1:-1].strip()
+        if updated == s:
+            break
+        s = updated
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def yaml_safe_scalar(value: str) -> str:
+    """Format a scalar string so PyYAML and Quartz always parse it cleanly as a string."""
+    s = str(value or "").strip()
+    if not s:
+        return ""
+    if s.lower() in YAML_RESERVED_LITERALS or YAML_SPECIAL_SCALAR_RE.search(s):
+        return json.dumps(s, ensure_ascii=False)
+    return s
+
+
+def is_redirect_article(text: str) -> bool:
+    """Return True if frontmatter marks this page as a redirect stub."""
+    fm_match = re.match(r"^---\n(.*?)\n---\n", text, re.DOTALL)
+    if not fm_match:
+        return False
+    fm_raw = fm_match.group(1)
+    if YAML_AVAILABLE and yaml is not None:
+        try:
+            parsed = yaml.safe_load(fm_raw)
+        except Exception:
+            parsed = None
+        if isinstance(parsed, dict):
+            if str(parsed.get("status", "")).strip().lower() == "redirect":
+                return True
+            if parsed.get("redirect_to"):
+                return True
+            tags = parsed.get("tags")
+            if isinstance(tags, list) and any(str(t).strip().lower() == "redirect" for t in tags if t is not None):
+                return True
+    return bool(re.search(r"^(?:status:\s*redirect|redirect_to:\s*\S+)", fm_raw, re.MULTILINE))
+
+
+def validate_frontmatter_yaml(text: str) -> tuple[bool, str]:
+    """Ensure frontmatter parses cleanly as YAML and tags/aliases contain only non-empty scalars."""
+    fm_match = re.match(r"^---\n(.*?)\n---\n", text, re.DOTALL)
+    if not fm_match:
+        return False, "missing or unclosed YAML frontmatter"
+    fm_raw = fm_match.group(1)
+    if not YAML_AVAILABLE or yaml is None:
+        return True, "yaml unavailable"
+    try:
+        parsed = yaml.safe_load(fm_raw)
+    except Exception as exc:
+        return False, f"invalid YAML frontmatter: {exc}"
+    if not isinstance(parsed, dict):
+        return False, "YAML frontmatter must be a mapping"
+    for key in ("tags", "aliases"):
+        val = parsed.get(key)
+        if val is None:
+            continue
+        if not isinstance(val, list):
+            return False, f"frontmatter '{key}' must be a list"
+        for item in val:
+            if not isinstance(item, (str, int, float)) or not str(item).strip():
+                return False, f"frontmatter '{key}' contains invalid/empty entry: {item!r}"
+    return True, "ok"
+
+
+def is_ooc_planning_section(section: str) -> bool:
+    """Return True if a source section name is an OOC tactical planning / meta section."""
+    norm = _normalize_heading_title(section or "")
+    if not norm:
+        return False
+    return norm in OOC_PLANNING_SECTION_NAMES or any(
+        norm.startswith(name + " ") or norm.startswith(name + ":")
+        for name in OOC_PLANNING_SECTION_NAMES
+    )
+
+
+def strip_ooc_planning_sections(text: str) -> str:
+    """Remove Tactical Planning / Unresolved Threads / Next Week / GM's Comments blocks
+    from source text before literal chunk extraction."""
+    lines = text.splitlines(keepends=True)
+    out: list[str] = []
+    skipping = False
+    for line in lines:
+        stripped = line.strip()
+        h_match = re.match(r"^#{1,6}\s+(.+?)\s*$", stripped)
+        bold_hdr = re.fullmatch(r"\*\*([^*]+)\*\*", stripped)
+        heading_text = h_match.group(1) if h_match else (bold_hdr.group(1) if bold_hdr else None)
+        if heading_text is not None:
+            if is_ooc_planning_section(heading_text):
+                skipping = True
+                continue
+            elif skipping:
+                skipping = False
+        if not skipping:
+            out.append(line)
+    return "".join(out)
+
+
+def is_ooc_planning_claim(text: str) -> bool:
+    """Return True if a proposed bullet states an OOC future plan or unresolved thread."""
+    return bool(OOC_PLANNING_CLAIM_RE.search(text or ""))
+
+
+def has_latex_math_artifact(text: str) -> bool:
+    """Detect stray LaTeX math tokens like $Fist$ or $\\text{Action}$ without matching currency."""
+    return bool(LATEX_MATH_ARTIFACT_RE.search(text or ""))
+
+
+def _vault_entity_index(vault_root: Path | None = None) -> tuple[set[str], dict[str, set[str]], dict[str, set[str]], dict[str, str]]:
+    """Index all files under vault_root for deterministic wikilink and alias collision checks.
+    Returns (all_rel_paths, stems_by_lower, aliases_by_lower, redirect_targets)."""
+    vroot = vault_root or VAULT
+    all_rel: set[str] = set()
+    stems: dict[str, set[str]] = {}
+    aliases: dict[str, set[str]] = {}
+    redirect_targets: dict[str, str] = {}
+    if not vroot.exists():
+        return all_rel, stems, aliases, redirect_targets
+    skip_dirs = {".obsidian", "templates"}
+    for p in vroot.rglob("*"):
+        if not p.is_file():
+            continue
+        rel = p.relative_to(vroot).as_posix()
+        if any(part in skip_dirs for part in p.relative_to(vroot).parts):
+            continue
+        all_rel.add(rel)
+        if p.suffix != ".md":
+            continue
+        stems.setdefault(p.stem.lower(), set()).add(rel)
+        try:
+            content = p.read_text(encoding="utf-8", errors="ignore")
+        except Exception:
+            continue
+        fm_match = re.match(r"^---\n(.*?)\n---\n", content, re.DOTALL)
+        if not fm_match:
+            continue
+        fm_raw = fm_match.group(1)
+        redir_m = re.search(r"^redirect_to:\s*(.+)$", fm_raw, re.MULTILINE)
+        if redir_m:
+            redir_val = redir_m.group(1).strip().strip("\"'")
+            if redir_val.startswith("vault/"):
+                redir_val = redir_val[6:]
+            redirect_targets[rel] = redir_val
+            continue
+        if re.search(r"^status:\s*redirect\b", fm_raw, re.MULTILINE):
+            redirect_targets[rel] = ""
+            continue
+        for alias in frontmatter_list(content, "aliases"):
+            clean = sanitize_alias_value(alias)
+            if clean:
+                aliases.setdefault(clean.lower(), set()).add(rel)
+    return all_rel, stems, aliases, redirect_targets
+
+
+def validate_proposed_wikilinks(text: str, vault_root: Path | None = None) -> tuple[bool, str]:
+    """Deterministically verify every wikilink in proposed text resolves to a real vault target."""
+    if text.count("[[") != text.count("]]"):
+        return False, "unbalanced wikilink brackets"
+    links = re.findall(r"\[\[([^\]]+)\]\]", text)
+    if not links:
+        return True, "ok"
+    for inner in links:
+        if "[[" in inner:
+            return False, f"nested wikilink brackets in [[{inner}]]"
+        if re.search(r" {3,}", inner):
+            return False, f"garbled whitespace inside wikilink [[{inner}]]"
+    vroot = vault_root or VAULT
+    if not vroot.exists():
+        return True, "vault root absent"
+    all_rel, stems, aliases, _ = _vault_entity_index(vroot)
+    for inner in links:
+        raw_target = inner.split("|", 1)[0].strip()
+        if raw_target.startswith(("http://", "https://", "#")):
+            continue
+        target = raw_target.split("#", 1)[0].strip()
+        if not target:
+            continue
+        if "/" in target:
+            if target in all_rel or (target + ".md") in all_rel:
+                continue
+            return False, f"broken wikilink path: {target}"
+        else:
+            key = target.lower()
+            if key in stems or key in aliases or (target + ".md") in all_rel:
+                continue
+            return False, f"unresolved bare wikilink: {target}"
+    return True, "ok"
+
+
+def validate_alias_for_article(
+    alias_raw: str,
+    article_path: str | None = None,
+    article_title: str = "",
+    vault_root: Path | None = None,
+) -> tuple[str | None, str]:
+    """Sanitize an alias and verify it does not collide with another canonical vault page."""
+    alias_clean = sanitize_alias_value(alias_raw)
+    if not alias_clean:
+        return None, "empty or invalid alias"
+    if "/" in alias_clean or "[[" in alias_clean or "]]" in alias_clean:
+        return None, f"illegal characters in alias '{alias_clean}'"
+    if has_latex_math_artifact(alias_clean):
+        return None, f"LaTeX math artifact in alias '{alias_clean}'"
+    if len(alias_clean.split()) > 8:
+        return None, f"alias '{alias_clean}' too long"
+    title_plain = re.sub(r"\[\[(?:[^\]|]+\|)?([^\]]+)\]\]", r"\1", article_title or "").strip()
+    if title_plain and len(alias_clean) > len(title_plain) + 10:
+        return None, f"alias '{alias_clean}' looks like a sub-entity of '{title_plain}' — skipped"
+    vroot = vault_root or VAULT
+    if vroot.exists():
+        _all_rel, stems, aliases, redirect_targets = _vault_entity_index(vroot)
+        current_rel: str | None = None
+        if article_path:
+            ap = str(article_path).strip()
+            current_rel = ap[6:] if ap.startswith("vault/") else ap
+        key = alias_clean.lower()
+        for existing_rel in stems.get(key, set()):
+            if current_rel and existing_rel == current_rel:
+                continue
+            # Allow aliasing a redirect stub that redirects to this exact page
+            if existing_rel in redirect_targets:
+                if current_rel and redirect_targets[existing_rel] == current_rel:
+                    continue
+                if redirect_targets[existing_rel] == "":
+                    continue
+            return None, f"alias '{alias_clean}' collides with existing canonical page '{existing_rel}'"
+        for existing_rel in aliases.get(key, set()):
+            if current_rel and existing_rel == current_rel:
+                continue
+            return None, f"alias '{alias_clean}' already belongs to canonical page '{existing_rel}'"
+    return alias_clean, "ok"
+
+
+def add_frontmatter_list_item(
+    text: str,
+    key: str,
+    value: str,
+    article_path: str | None = None,
+) -> tuple[str, bool, str]:
     fm_match = re.match(r"^---\n(.*?)\n---\n", text, re.DOTALL)
     if not fm_match:
         return text, False, "no frontmatter"
-    if value.lower() in {item.lower() for item in frontmatter_list(text, key)}:
+    if is_redirect_article(text):
+        return text, False, "redirect page skipped"
+    clean_value = str(value or "").strip()
+    if key == "aliases":
+        validated, reason = validate_alias_for_article(clean_value, article_path=article_path)
+        if not validated:
+            return text, False, reason
+        clean_value = validated
+    if not clean_value:
+        return text, False, "empty value"
+    if clean_value.lower() in {sanitize_alias_value(item).lower() for item in frontmatter_list(text, key)}:
         return text, False, "already present"
+    yaml_value = yaml_safe_scalar(clean_value)
     fm = fm_match.group(1)
     rest = text[fm_match.end():]
     match = re.search(rf"^{re.escape(key)}:[ \t]*(.*)$", fm, re.MULTILINE)
@@ -4852,16 +5142,20 @@ def add_frontmatter_list_item(text: str, key: str, value: str) -> tuple[str, boo
             remainder = fm[match.end():]
             following_list = re.match(r"\n(?P<indent>\s*)-\s+", remainder)
             indent = following_list.group("indent") if following_list else "  "
-            replacement = f"{key}:\n{indent}- {value}"
+            replacement = f"{key}:\n{indent}- {yaml_value}"
         elif inline.startswith("[") and inline.endswith("]"):
             items = [part.strip() for part in inline[1:-1].split(",") if part.strip()]
-            replacement = f"{key}: [{', '.join(items + [value])}]"
+            replacement = f"{key}: [{', '.join(items + [yaml_value])}]"
         else:
-            replacement = line + f"\n  - {value}"
+            replacement = line + f"\n  - {yaml_value}"
         fm = fm.replace(line, replacement, 1)
     else:
-        fm = fm.rstrip() + f"\n{key}:\n  - {value}"
-    return "---\n" + fm + "\n---\n" + rest, True, f"added {key}"
+        fm = fm.rstrip() + f"\n{key}:\n  - {yaml_value}"
+    candidate = "---\n" + fm + "\n---\n" + rest
+    ok_yaml, yaml_reason = validate_frontmatter_yaml(candidate)
+    if not ok_yaml:
+        return text, False, yaml_reason
+    return candidate, True, f"added {key}"
 
 
 def apply_verified_metadata_edits(
@@ -4905,7 +5199,7 @@ def apply_verified_metadata_edits(
             value = metadata_proposal_value(str(item.get("proposal_type", "")), str(item.get("value", "")))
             if not key or not value:
                 continue
-            text, changed, _reason = add_frontmatter_list_item(text, key, value)
+            text, changed, _reason = add_frontmatter_list_item(text, key, value, article_path=article_path)
             if changed:
                 applied += 1
         if applied and apply_changes:
@@ -5470,6 +5764,8 @@ def gather_article_research_chunks(
                 continue
             if primary_only and not is_primary_citable_source(h_path):
                 continue
+            if is_ooc_planning_section(str(h.get("section") or "")):
+                continue
             key = (h.get("path"), h.get("section"))
             if key in seen:
                 continue
@@ -5506,10 +5802,10 @@ def article_literal_phrases(item: ArticleQueueItem) -> list[str]:
 
 
 def curated_summary_literal_hits(item: ArticleQueueItem, max_hits: int = 4, width: int = 900) -> list[dict]:
-    """Surface exact title-bearing digest excerpts before semantic retrieval."""
+    """Surface exact title-bearing digest excerpts before semantic retrieval (excluding OOC planning sections)."""
     hits: list[dict] = []
     for path in reversed(all_discord_summary_paths()):
-        text = read_text(path)
+        text = strip_ooc_planning_sections(read_text(path))
         lower = text.lower()
         for phrase in article_literal_phrases(item):
             index = lower.find(phrase.lower())
@@ -5694,6 +5990,8 @@ def expand_article_research_chunks(
             continue
         for hit in hits:
             if primary_only and not is_primary_citable_source(str(hit.get("path") or "")):
+                continue
+            if is_ooc_planning_section(str(hit.get("section") or "")):
                 continue
             key = (hit.get("path"), hit.get("section"), hit.get("text"))
             if key in seen:
@@ -5904,12 +6202,17 @@ def build_article_edit_proposals(
             sources: list[dict] = []
             for src in (raw.get("sources") or []):
                 if isinstance(src, dict) and is_citable_article_source(str(src.get("path", ""))):
+                    sec = str(src.get("section", ""))
+                    if is_ooc_planning_section(sec):
+                        continue
                     sources.append({
                         "path": str(src.get("path", "")),
-                        "section": str(src.get("section", "")),
+                        "section": sec,
                         "excerpt": str(src.get("excerpt", ""))[:400],
                     })
             if not sources or not proposed_text or not target_section:
+                continue
+            if has_latex_math_artifact(proposed_text) or is_ooc_planning_claim(proposed_text):
                 continue
             proposal_id = hashlib.sha1(
                 f"{item.path}|{addition_type}|{target_section}|{proposed_text}".encode("utf-8")
@@ -6346,12 +6649,37 @@ def retire_proposals_for_path(article_rel_path: str) -> int:
     return retired
 
 
-def apply_article_edit_to_text(text: str, edit: dict) -> tuple[str, bool, str]:
+def apply_article_edit_to_text(
+    text: str,
+    edit: dict,
+    article_path: str | None = None,
+) -> tuple[str, bool, str]:
+    if is_redirect_article(text):
+        return text, False, "redirect page skipped"
     addition_type = edit.get("addition_type", "")
     target_section = edit.get("target_section", "")
     proposed_text = (edit.get("proposed_text", "") or "").rstrip()
     if not proposed_text:
         return text, False, "empty proposed_text"
+    # Reject proposals sourced exclusively from OOC tactical planning sections
+    edit_sources = edit.get("sources") or []
+    if edit_sources and all(
+        isinstance(src, dict) and is_ooc_planning_section(str(src.get("section", "")))
+        for src in edit_sources
+    ):
+        return text, False, "OOC tactical planning source rejected"
+    if has_latex_math_artifact(proposed_text):
+        return text, False, "LaTeX math artifact rejected"
+    if addition_type in {"append_bullet_to_section", "extend_summary"}:
+        if is_ooc_planning_claim(proposed_text):
+            return text, False, "OOC tactical planning claim rejected"
+        ok_links, link_reason = validate_proposed_wikilinks(proposed_text)
+        if not ok_links:
+            return text, False, link_reason
+        proposed_text = re.sub(r" {3,}", " ", proposed_text)
+    if addition_type == "append_bullet_to_section":
+        if "\n" not in proposed_text and not re.match(r"^\s*[-*]\s+", proposed_text):
+            proposed_text = "- " + proposed_text.lstrip()
     if proposed_text in text:
         return text, False, "already present"
     # Near-duplicate check: use token-set similarity against ALL lines (bullets and
@@ -6405,37 +6733,44 @@ def apply_article_edit_to_text(text: str, edit: dict) -> tuple[str, bool, str]:
         fm_match = re.match(r"^---\n(.*?)\n---\n", text, re.DOTALL)
         if not fm_match:
             return text, False, "no frontmatter"
-        alias_text = proposed_text.strip()
-        fm = fm_match.group(1)
         rest = text[fm_match.end():]
-        if re.search(rf"(^|\s){re.escape(alias_text)}(\s|$)", fm):
-            return text, False, "alias already present"
-        # Reject aliases that look like sub-entities (e.g. "Tasha's Tailor Shop" aliased to "Gosterwick"):
-        # if the proposed alias is longer than the article title, it's likely a sub-location name.
         h1_match = re.search(r"^#\s+(.+)$", rest, re.MULTILINE)
         article_title = h1_match.group(1).strip() if h1_match else ""
-        title_plain = re.sub(r"\[\[(?:[^\]|]+\|)?([^\]]+)\]\]", r"\1", article_title).strip()
-        if title_plain and len(alias_text) > len(title_plain) + 10:
-            return text, False, f"alias '{alias_text}' looks like a sub-entity of '{title_plain}' — skipped"
+        resolved_path = article_path or edit.get("article_path")
+        alias_clean, reason = validate_alias_for_article(
+            proposed_text,
+            article_path=resolved_path,
+            article_title=article_title,
+        )
+        if not alias_clean:
+            return text, False, reason
+        fm = fm_match.group(1)
+        if alias_clean.lower() in {sanitize_alias_value(a).lower() for a in frontmatter_list(text, "aliases")}:
+            return text, False, "alias already present"
+        yaml_alias = yaml_safe_scalar(alias_clean)
         am = re.search(r"^aliases:[ \t]*(.*)$", fm, re.MULTILINE)
         if am:
             line = am.group(0)
             value = am.group(1).strip()
             if value in ("", "[]"):
-                new_line = f"aliases:\n  - {alias_text}"
+                new_line = f"aliases:\n  - {yaml_alias}"
                 new_fm = fm.replace(line, new_line, 1)
             elif value.startswith("[") and value.endswith("]"):
                 inner = value[1:-1].strip()
                 items = [s.strip() for s in inner.split(",") if s.strip()] if inner else []
-                items.append(alias_text)
+                items.append(yaml_alias)
                 new_line = f"aliases: [{', '.join(items)}]"
                 new_fm = fm.replace(line, new_line, 1)
             else:
-                new_line = line + f"\n  - {alias_text}"
+                new_line = line + f"\n  - {yaml_alias}"
                 new_fm = fm.replace(line, new_line, 1)
         else:
-            new_fm = fm.rstrip() + f"\naliases:\n  - {alias_text}"
-        return "---\n" + new_fm + "\n---\n" + rest, True, "added alias"
+            new_fm = fm.rstrip() + f"\naliases:\n  - {yaml_alias}"
+        candidate = "---\n" + new_fm + "\n---\n" + rest
+        ok_yaml, yaml_reason = validate_frontmatter_yaml(candidate)
+        if not ok_yaml:
+            return text, False, yaml_reason
+        return candidate, True, "added alias"
     if addition_type == "extend_summary":
         pat = re.compile(r"^## Summary\s*$", re.MULTILINE)
         m = pat.search(text)
@@ -7026,7 +7361,7 @@ def apply_verified_article_edits(
         applied = 0
         per_edit: list[dict] = []
         for v in edits:
-            new_text, changed, reason = apply_article_edit_to_text(text, v)
+            new_text, changed, reason = apply_article_edit_to_text(text, v, article_path=article_path)
             per_edit.append({
                 "proposal_id": v.get("proposal_id"),
                 "addition_type": v.get("addition_type"),
