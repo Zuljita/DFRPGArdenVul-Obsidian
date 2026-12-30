@@ -22,6 +22,7 @@ Listed in the **Architecture** section of [[lore/The Book of Priors.md|The Book 
 - An individual named [[Amhit]] found the Gates but was unable to teleport behind them.
 - Contains a green dragon's hoard.
 - A way to open the Gates is through the sequence: Lockmaster, Shape Earth, Blink.
+- They can be reached by descending from the Thoth priests' domain to the cave of Gog.
 
 ## Inhabitants
 

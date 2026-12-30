@@ -110,6 +110,7 @@ His wife is [[npcs/Maat.md|Maat]], often symbolized by a feather.
 - A vision from Thoth revealed that the archon Kentillian constructed a secret research compound in caves near the precincts of Set.
 - Ichthelon is a mummy priest of Thoth.
 - The Ghost of Ptirasa, a priestess of Thoth, was encountered in the ruins.
+- A rumor from Geleg suggests that the Obsidian Gates can be found by descending from the Thoth priests' domain to the cave of Gog.
 
 ## Discord Insights
 

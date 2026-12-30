@@ -31,6 +31,8 @@ A fortified tower complex connected to the caverns south of the [[locations/Howl
 - Searching the library revealed that approximately half of the books were missing.
 - Uvash Edzuson fell in combat during the encounter at the tower.
 - The basement wizard's lab contained some remaining lab equipment and several broken pieces of magical items.
+- Vallium commissioned copies of keys for the tower's upper floor and basement cells from Theopilos.
+- The initial encounter in the arrival room involved three human guards wielding scimitars and three trained albino baboons with spears.
 
 ## Sessions
 - [[sessions/Session 34a - Hunting the Thane.md|Session 34a - Hunting the Thane]]

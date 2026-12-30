@@ -31,6 +31,8 @@ A rare and valuable gemstone, glowing faintly with an inner light, rumored to en
 
 ## Notes
 - The sale to [[npcs/Lady Alexia Basileon.md|Lady Alexia]] (the Green Lady) was negotiated for 25,000 gold and the political title of 'Warden of Vetucaster' for all group members. ([[notes/Discord Summary 2025-W14.md|Discord Summary 2025-W14]])
+- [[notes/Green Lady.md|Lady Alexia]] is the owner and ruler of the town of Gosterwick.
+- Professional identifications were performed at the [[Arcane Practitioners' Club]] after Vaelethron paid for them out of pocket. ([[notes/Discord Summary 2025-W14.md|Discord Summary 2025-W14]])
 
 ## Properties
 

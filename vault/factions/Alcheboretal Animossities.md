@@ -25,6 +25,7 @@ Their initial successful product is [[items/Living Wheelbarrow.md|Living Wheelba
 - Available colors include Fungus White, Moss Green, and Yellow Rattle.
 - The [[items/Living Wheelbarrow.md|Living Wheelbarrow]] can carry 360 pounds and ignores difficult terrain.
 - Pushing or pulling it requires only a quarter of the strength necessary for a ground-based wheelbarrow.
+- The [[items/Living Wheelbarrow.md|Living Wheelbarrow]] can be easily raised or lowered across flights of stairs or vertical shafts through simple caster concentration.
 
 ## Members
 

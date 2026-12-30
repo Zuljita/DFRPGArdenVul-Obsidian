@@ -21,6 +21,10 @@ Specific pads, such as R-B and R-D, can be used to reach the Cloister and the Hu
 
 The network can also be used to navigate toward the Rudishva Forge.
 
+The network includes node R-S, which can be used to travel to the Relke area.
+
+Nodes R-B and R-C can be used to reach the Engine Room.
+
 ## Sources
 - [[notes/Discord Summary 2026-W15.md|Discord Summary 2026-W15]]
 - [[notes/Discord Summary 2026-W16.md|Discord Summary 2026-W16]]

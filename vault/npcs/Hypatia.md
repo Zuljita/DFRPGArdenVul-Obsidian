@@ -13,6 +13,8 @@ An alchemist based in Archontos who is currently working on reverse-engineering 
 
 She has an assistant named Zoe.
 
+She has previously provided a recipe for a Potion of Longevity, which requires vampire blood as an ingredient.
+
 ## Sources
 - [[sessions/Session 78 - The Ring of Jagri-Naz.md|Session 78 - The Ring of Jagri-Naz]]
 - [[notes/Discord Summary 2026-W45.md|Discord Summary 2026-W45]]

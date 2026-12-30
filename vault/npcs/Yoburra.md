@@ -22,6 +22,7 @@ Yoburra is a Varumani ambassador who has been involved in diplomatic and trade a
 - Expressed interest in purchasing more food from the company in the future.
 - 9' tall, stands erect, with brown skin, black eyes with no pupils, less pronounced eye ridges, wears mail and carries a huge greatsword.
 - Involved in discussions regarding a suspected Varumani passport.
+- Returned to his card game with junior ambassadors after discussing food prices with Vael.
 
 ## Appears In
 - [[sessions/Session 43c - Looting the Cult of Set.md|Session 43c - Looting the Cult of Set]]

@@ -52,6 +52,8 @@ A door marked "Entrance Forbidden — This means you!" (Varumani script) leads s
 - Confirmed connection to the Drowned Canyon via a constructed spillway visible from a passage near the Varumani Lifts barrier.
 - The tomb's map indicates undiscovered rooms located to the south, within the cold region of the Halls.
 - After testing the copied key in the door, Vallium gave it to the Knight Commander.
+- Uvash Edzuson contributed $2,600 toward the burial of the eight ancient Oathkeepers.
+- [[notes/Active Action Items.md|Open Mystery]]: Investigate whether Archon Marius remains active or animate within the Halls.
 
 ## Sessions
 - [[sessions/Session 54 - The Tomb of Marius.md|Session 54 - The Tomb of Marius]]

@@ -35,9 +35,13 @@ Spotted on the Beacon island; told Vallium the Five Fingers were heading to the 
 ## Notes
 - Can be treated as distinct from [[npcs/Roger.md|Roger]] (former Kronos employee) until confirmed otherwise.
 - Leads a group sometimes called "Five Fingers of Destiny" despite having six members (as of Session 37).
+- Appearance: Short, stout, smiley with good teeth, smells of pomade; wears loose colorful robes with a turban; goofy.
+- Adventurers in his party include [[npcs/Jenks.md|Jenks]], Lucrotus, Tressa, Adelrod, and Hixonius.
 
 ## Appears In
 - [[sessions/Session 37 - Deino and the Eyeballs.md|Session 37 - Deino and the Eyeballs]]
 - [[sessions/Session 39 - Diving for the Yellow Card.md|Session 39 - Diving for the Yellow Card]]
 - [[sessions/Session 41 - Theft and Counter-Theft.md|Session 41 - Theft and Counter-Theft]]
 - [[sessions/Session 45 - Purple Mist and the Drowned Canyon.md|Session 45 - Purple Mist and the Drowned Canyon]]
+- [[sessions/Session 47 - The No Mana Zone.md|Session 47 - The No Mana Zone]]
+- [[sessions/Session 69 - Clearing the Path to the Forum.md|Session 69 - Clearing the Path to the Forum]]

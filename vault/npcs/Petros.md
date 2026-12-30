@@ -26,3 +26,4 @@ Acts as a guide and trainer.
 
 - "Petros" is possibly a fake name.
 - He provides practical "Streetwise" training, which includes giving tours of less savory parts of town and offering pointers on anonymous selling.
+- Visited the Arcane Practitioners' Club (APC) to provide training.

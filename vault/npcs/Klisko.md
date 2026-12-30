@@ -20,6 +20,7 @@ appears_in:
 - Part of the Second Chance Company adventuring party, alongside Geleg, Tresti, and Samantha the Red.
 - He was the sole survivor of a battle to the west involving a gang of thuggish adventurers.
 - His previous adventuring group was led by a fighter named Balthar, who had a mustache and a beard.
+- His party was killed by massive fireballs triggered when a halfling thief attempted to pry the gem eyes from a statue during a confrontation with thuggish adventurers.
 
 ## Discord Insights
 

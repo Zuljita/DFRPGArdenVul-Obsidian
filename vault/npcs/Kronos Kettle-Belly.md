@@ -14,12 +14,15 @@ The inn provides beds, meals, and a place to sell treasure.
 
 He is the former employer of [[npcs/Roger.md|Roger]] and [[npcs/Roger's Cousin.md|Roger's Cousin]].
 
+The inn serves as a fortified roadhouse located within the ruins.
+
 ## Appears In
 - [[sessions/Session 4 - Cheese and Crackers and Thoth and Demons.md|Session 4 - Cheese and Crackers and Thoth and Demons]]
 - [[sessions/Session 10 - Baboons, Ghouls, and a Mule.md|Session 10 - Baboons, Ghouls, and a Mule]]
 - [[sessions/Session 19 - The Pool of Donkey Ears.md|Session 19 - The Pool of Donkey Ears]]
 - [[sessions/Session 8b and 9 - Muirasso's Tomb and the Broken Head.md|Sessions 8b and 9 - Muirasso's Tomb and the Broken Head]]
 - [[sessions/Session 23a - Gelatinous Cube and Slime Kraken.md|Session 23a - Gelatinous Cube and Slime Kraken]]
+- [[sessions/Session 63 - Angry Constructs.md|Session 63 - Angry Constructs]]
 
 ## History
 - He is a Thorcin innkeeper.

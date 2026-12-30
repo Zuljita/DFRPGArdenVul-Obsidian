@@ -26,6 +26,7 @@ None specified.
 Described as small with spotted caps.
 - Willing to trade Cloud Cap mushrooms in exchange for a living wheelbarrow.
 - They permit passage through their territory if visitors are respectful and peaceful and only take small amounts of mushrooms for food.
+- They communicate using a mushroom language.
 
 ## Sessions
 - [[sessions/Session 25 - Looking for the Back Door to the Forum of Set.md|Session 25 - Looking for the Back Door to the Forum of Set]]

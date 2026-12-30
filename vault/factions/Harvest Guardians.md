@@ -22,3 +22,4 @@ They are trained in flail combat, which they wield as symbols of the harvest and
 
 ## Notes
 They will act against those who hoard food, abuse their households, or twist magic for selfish ends.
+- Sworn to defend the temple's resources and assist the faithful.

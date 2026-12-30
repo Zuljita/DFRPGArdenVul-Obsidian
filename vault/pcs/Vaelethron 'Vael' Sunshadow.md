@@ -105,6 +105,7 @@ Vaelitharon "Vael" Sunshadow is a 47-year-old half-elven mage who studied magic 
 - [[sessions/Session 46 - The Arena Lord and the Inn of the Lost.md|Session 46]]: investigated the Arena Lord (possibly the surviving crew member Crellik-Var) and researched defenses against the Five Fingers of Destiny scrying the Beacon.
 - [[sessions/Session 52b and 53 - Behir, Varumani, and the Surgical Construct.md|Session 52b and 53]]: called Akla-Chah on the command bracelet to interpret Rudishva console readouts during a Varumani medical emergency. Found a previously unseen button in the Beacon's auditorium that activated view screens displaying unknown locations including an underground pyramid.
 - [[sessions/Session 55 - Varboka the Varumani Thegn.md|Session 55]]: negotiated the Kerbog Khan contract with Varboka. Earlier in the session, spotted and spoke to one of Kerbog Khan's dragonfly constructs in the slime pits — Khan's voice emerged from it; Vael told him not to follow them. Refused to sell the Rudishva Command Bracelet to either the lift operator Trijax or Varboka.
+- Celebrated the completion of "The Captain's Broadside" by sharing wine with [[npcs/Chairduster.md|Chairduster]], during which he smashed a $100 bottle against the counter and tipped Chairduster $50.
 
 ## Notes
 - Has previously prepared several *Gaseous Form* potions, which are currently stored at the beacon.

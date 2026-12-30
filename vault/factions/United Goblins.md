@@ -25,6 +25,8 @@ Passage through their territory is permitted provided donations of food, alcohol
 - [[npcs/Palestrim.md|Palestrim]]
 - [[npcs/Temrin.md|Temrin]]
 - [[npcs/Gribble.md|Gribble]]
+- [[npcs/Bottleneck.md|Bottleneck]]
+- [[npcs/Skimmel.md|Skimmel]]
 
 ## Sessions
 - [[sessions/Session 44 - Clearing the Goblin Forum.md|Session 44 - Clearing the Goblin Forum]]

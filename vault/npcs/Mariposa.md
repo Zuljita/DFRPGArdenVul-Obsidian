@@ -17,6 +17,7 @@ She was trapped in a Bead of Force sphere in Session 42a alongside Thronebreaker
 - Damaged by a second Bead of Force in Session 42a and treated by Ioannes with Stop Bleeding.
 - Freed from the force sphere early by Vael's Blink Other and immediately resumed pursuit of Neferet.
 - A shadow was also trapped in the sphere with her.
+- Character advancement (Discord Summary 2026-W38): Cloak skill increased to 15, Lifting Strength increased by +2.
 
 ## Appears In
 - [[sessions/Session 22 - The Oracle of Thoth and The Litany of Light.md|Session 22 - The Oracle of Thoth and The Litany of Light]]

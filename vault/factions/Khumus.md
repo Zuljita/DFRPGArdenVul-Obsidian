@@ -30,3 +30,5 @@ TBD
 - Kunda and The Silent, Khumus adventurers
 
 ## Sessions
+- [[sessions/Session 61 - Exploring Rudishva Teleporters.md|Session 61 - Exploring Rudishva Teleporters]]
+- [[sessions/Session 68 - Ambushed!.md|Session 68 - Ambushed!]]

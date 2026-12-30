@@ -16,6 +16,7 @@ It burns continuously without a fuel source, providing both warmth and light wit
 
 It is valued at $2,500 (p.164).
 - They have been found in Archontean-style bedrooms and used to melt ice.
+- They are heavy bronze items weighing 75 lb (not super portable).
 
 ## Sources
 - [[sessions/Session 36 - Rescuing Deino's Kids.md|Session 36 - Rescuing Deino's Kids]]

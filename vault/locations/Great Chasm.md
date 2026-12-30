@@ -30,3 +30,4 @@ aliases:
 - The edge facing the halfling rooms features an opening or "window" that is not at floor level, rather than a continuous wall.
 - Side passages found south of the Varumani Lifts lead to a secondary chasm to the east.
 - A route exists via stairs on the side of the Great Chasm.
+- A landing overlooking a large room containing a 20' tall statue of a nataraja and a pool at the bottom full of red liquid was discovered.

@@ -37,6 +37,7 @@ TBD
 - The Exarch of Narsileon named [[npcs/Lord Burdock.md|Iskander Lord Burdock]] after his father. [[notes/Discord Summary 2026-W35.md|Discord Summary 2026-W35]]
 - The author Yeng of Narsileon has expressed disdain for the rise of the Imperial Goblin, Kegfiller. [[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]]
 - [[npcs/Lord Burdock.md|Iskander Lord Burdock]] also rules Castleton and Castle Burdock, and holds Newcastle near Newmarket. [[notes/Discord Summary 2026-W35.md|Discord Summary 2026-W35]]
+- Rumors from Narsileon describe the "Sodality of the Fist," a secret bare-knuckle fighting organization led by a member of the Vislok clan that recruits fighters for arena duels in Arden Vul. ([[notes/Discord Summary 2026-W47.md|Discord Summary 2026-W47]])
 
 ## Notes
 

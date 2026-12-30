@@ -35,6 +35,9 @@ A knightly order active within the Halls of Arden Vul, focused on maintaining pe
 - [[npcs/Scarred Knight Huguette.md|Huguette]] is described as a large, angry woman with magical armor and an axe.
 - It is unconfirmed whether the Sun-Scarred Knights are related to the historical Order of Subterranean Knights.
 - [[npcs/Scarred Knight Huguette.md|Huguette]] is subordinate to [[npcs/Sir Sorrow.md|Sir Sorrow]].
+- Members have been described as pale, scarred-faced knights in amazing armor who are searching for a knight named Sixth.
+- Uvash Edzuson attempted to research the order but found no records regarding them.
+- A Thorcin adventurer named Iris of the "Second Chance" group reported being stopped by members of the order while they searched for a knight named Sixth. [[notes/Discord Summary 2025-W43.md|Discord Summary 2025-W43]]
 
 ## Sessions
 

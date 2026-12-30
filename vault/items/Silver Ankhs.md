@@ -22,6 +22,7 @@ Found by the party during an exploration.
 
 ## Notes
 - They are larger than the iron ankh recovered during recent delves. [[notes/Discord Summary 2025-W19.md|Discord Summary 2025-W19]]
+- Previous attempts to use them on the obelisk have yielded no results. ([[notes/Discord Summary 2025-W39.md|Discord Summary 2025-W39]])
 
 ## Sessions
 - [[sessions/Session 3 - Dragons and Baboons and Beastmen, Oh My!.md|Session 3 - Dragons and Baboons and Beastmen, Oh My!]]

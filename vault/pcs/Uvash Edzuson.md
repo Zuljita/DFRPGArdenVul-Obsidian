@@ -36,6 +36,7 @@ His research into Tenebrous Worms revealed that their bristles contain paralysis
 - **Maintain contact with the broader Zodarrim clergy.** He met [[Gedrick Malachite]], a senior priest of Zodarrim, in Newmarket during Session 14, and [[Hallsted]] of the Survivors of the Stone in Session 32. Both represent threads to the wider dwarven world that could pull Uvash toward or away from Gosterwick.
 - **Manage the debt of his own resurrection.** His death in Session 34c required a substantial financial donation to the Church of Mitra and the cooperative effort of all clerics of both Mitra and Demma in town. That social and material cost has not been fully explored as a hook.
 - A warrant has been issued for Kerbog Khan's arrest in Narsileon on charges of theft and treason, bearing the seals of The Collegium of Cinder and Keko.
+- Solicit masons for the construction of the *Hitchhiker's Temple to Zodarrim* ([[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]]).
 
 ## Relationships
 
@@ -56,6 +57,8 @@ Uvash joined the Right for Riches Company at its founding and has been present f
 That separation proved costly. After Onyx fetched him from the service to deal with a burglary and fire at the party apartment, Uvash rejoined the others for a follow-up assault on the Tower and was struck down by a Disciplined fighter's scimitar — a fatal blow that left him the first PC death of the campaign. Ioannes carried his body to the Church of Mitra, where [[Jador the Just]] performed a full Resurrection requiring a large donation and the combined effort of all the clerics of Mitra and Demma in town. Uvash was restored, exhausted, and returned to the dungeon the same night.
 
 He has since continued in his dual roles as front-line combat cleric and parish builder. By early 2026 the congregation had grown to three converts, his family had relocated from Khazildor, and the party had struck a deal with Varboka the Varumani Thegn to eliminate [[Kerbog Khan]] — a mission that will require finding the construct before it can be carried out.
+- His resurrection in Session 34c required a $15,000 donation, which was paid from his personal funds.
+- While navigating the Obsidian Gates NW, Uvash was attacked by an Assassin Vine plant tentacle.
 
 ## Notes
 
@@ -68,6 +71,11 @@ He has since continued in his dual roles as front-line combat cleric and parish 
 - His study of *Rudishva Devices* provided critical warnings regarding the dangers of unguided experimentation with Rudishva technology.
 - Successfully discovered the recipe for an *Acid Grenade*, which is noted for its ability to destroy most standard locks.
 - Received laser pistol training from [[npcs/Basil.md|Basil]]. ([[notes/Discord Summary 2026-W28.md|Discord Summary 2026-W28]])
+- Hosted a lavish dinner at "The Stunned Acolyte" for two ($500) and attempted to purchase alchemical or research tomes or specialists in Gosterwick.
+- Reported a personal treasury of approximately $66,700 ([[notes/Discord Summary 2026-W14.md|Discord Summary 2026-W14]]).
+- Attempted to brew a Potion of Might, but the attempt failed and increased the cost of materials by 10%.
+- Attempted to use Alchemy to determine if stronger acid could be brewed to burn out the massive door lock. [[notes/Discord Summary 2026-W45.md|Discord Summary 2026-W45]]
+- Sought out specialists capable of crafting oversized lockpicks or heavy-duty portable rams, but none were found. [[notes/Discord Summary 2026-W45.md|Discord Summary 2026-W45]]
 
 ## Appears In
 - [[sessions/Session 1 - First Visit to the Ruins of Arden Vul.md|Session 1 - First Visit to the Ruins of Arden Vul]]

@@ -33,6 +33,7 @@ The Club aims to provide magical services for a fee and operate as a center for 
 The club's building is located within the theoretical boundaries of [[Gosterwick]], and will be inside the new town wall when it is finished, but is currently situated far from other buildings.
 - There is a vacant lot located next to the club.
 - A vacant lot exists next to the club, which was recently used for dumping excess stone from the expansion of the Annex of the Beacon.
+- A cemetery is located approximately 50 yards to the west, and the nearest inhabited buildings are roughly 50 yards to the northeast.
 
 ## Leadership & Members
 - [[npcs/Lyssandra Astorion.md|Lyssandra Astorion]]: An older, practical mage who appears to be the senior partner. She is interested in acquiring new spells.
@@ -53,5 +54,6 @@ TBD
 - A fire occurred on the top floor of the club, which Lyssandra Astorion extinguished using spells; the fire reportedly started in one of the member apartments.
 - Members renting apartments are prohibited from keeping explosive or flammable items powerful enough to damage the building in their rooms.
 - A fire on the top floor was extinguished by Lyssandra Astorion using spells.
+- [[pcs/Ioannes Grammatikos Byzantios.md|Ioannes]] conducted extensive research at the club with assistance from Pelteon, studying works such as the *Grimoire of Infamous Items Used By Nefarious Wizards*, *Summoning From the Beyond*, *Sorcerous Properties of Gems*, and *Principles of Comedy*.
 
 ## Sessions

@@ -34,6 +34,7 @@ She is played by Archon Shiva.
 - Wields dual long staves with specialized parrying capabilities at range 2-3; her spear is equipped with a $880 power item providing 7 FP.
 - Successfully parried an attack from Yrtol in Session 13 using her glowing blue staff.
 - **Character Advancement (2026-W38):** Will increased to 11; Lifting Strength increased from 1 to 2; acquired Weapon Master advantage (specializing in the simultaneous use of Staff and Longstaff); Enhanced Parry (Staff) increased from +1 to +2; Innate Attack (Projectile) decreased to -11; Staff proficiency increased from 20 to 22.
+- **Character Advancement (2026-W15):** Added *Everyone's a Critical* [15], HT 11 [10], *Dragon Skin* [5] (5 CP), and ST 12 [2]; selected as the mercenary for Session 48's NMZ delve.
 
 ## Actions in Sessions 42a–42b
 

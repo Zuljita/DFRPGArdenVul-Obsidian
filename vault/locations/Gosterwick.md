@@ -72,6 +72,8 @@ Source: `#worldbuilding / Gosterwick`, dripton, 2025-03-16 (messages `1351034478
 - The Gosterwick criminal element includes the House of the Benevolent Brotherhood, a thieves' guild, with contact established via a receptionist named Shirley.
 - Local agents known as the "Shirleys" operate using a complex system of dead drops to maintain anonymity.
 - Rumors have been heard of beastmen searching for a shrine to their ancestor, a dog named Rex, who is now worshipped as a god. [[notes/Discord Summary 2026-W46.md|Discord Summary 2026-W46]]
+- [[pcs/Ioannes Grammatikos Byzantios.md|Ioannes]] delivered custom footwear to Pelteon, feathers to Lyssandra, and a portion of tuna to Onyx. ([[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]])
+- **Drome** — An organization in Gosterwick that might not communicate much with its Narsileon counterpart.
 
 ## Discord Insights
 

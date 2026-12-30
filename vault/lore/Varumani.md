@@ -52,3 +52,5 @@ A [[library/copper slate, says -varumani- (in Mithric) -that is, troll- (in Arch
 - Session notes and historical lore retain "troll" as written, reflecting in-world outsider usage at the time.
 - An insignia of the II Legion (a sheep's head) was found on a cave floor under the stalls in the Varumani market.
 - They control both the Varumani Lifts and the Varumani Market.
+- They maintain the Varumani Vats near teleporter R-K.
+- There are Varumani Hunters who have been engaged to hunt kaliyani near the Forum of Set. [[sessions/Session 69 - Clearing the Path to the Forum.md|Session 69]]

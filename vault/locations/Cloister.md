@@ -30,7 +30,10 @@ The oversized GnuCoder units in the library were found powered off.
 
 A one-way door leading to the Cloister level was propped open during Session 47.
 - During Session 67, the party noticed that a dust ionizer robot in the Cloister was inert and no longer cleaning.
-- A secret door leads from the Cloister to a hole in the ceiling.
+- A secret door leads from the Cloister to a hole in the ceiling, which can be used to reach the Dripping Chamber near the Temple of Set. ([[sessions/Session 69 - Clearing the Path to the Forum.md|Session 69]])
+- From the acid pool and Chaos Sweat rooms, moving east leads toward the Glory of Thoth map to enter the Goblin Warrens. ([[notes/Discord Summary 2026-W44.md|Discord Summary 2026-W44]])
+- A secret door leads from the Cloister to the western part of that level.
+- The Rudishva Teleportation Pads R-B and R-D can be used to reach the Cloister and the Hub.
 
 ## Sources
 - [[sessions/Session 52a - Ichthelon and the Temple of Thoth.md|Session 52a - Ichthelon and the Temple of Thoth]]

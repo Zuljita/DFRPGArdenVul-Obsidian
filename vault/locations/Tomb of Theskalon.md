@@ -27,3 +27,4 @@ aliases:
 - The Tomb of Theskalon
 - Loot recovered during this session included orange objects and slavers' gear.
 - Vael used the Seek Earth spell to sense platinum to the northwest.
+- Combat included two one-sided fights against a single bat-worm and four surprised Settite slavers.

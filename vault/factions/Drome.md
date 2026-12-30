@@ -20,6 +20,7 @@ The [[factions/Drome.md|Drome]] is a powerful and officially sanctioned organiza
 ## History
 Following the imperial ban on the worship of [[Set]] in 1839 AEP, the [[factions/Drome.md|Drome]] claimed to have successfully eliminated the [[Cult of Set]] everywhere in the Empire.
 - The organization’s jurisdiction includes the eradication of the Cult of Set within Arden Vul. ([[notes/Discord Summary 2025-W37.md|Discord Summary 2025-W37]])
+- A report from the Archon of Arden Vul to the Logothete of the Drome in Archontos claimed that survivors of an extinct race reside within Arden Vul.
 
 ## Known Sub-factions
 - **[[House of Sight]]**: The operational base of the [[factions/Drome.md|Drome]] in [[Gosterwick]].
@@ -27,6 +28,7 @@ Following the imperial ban on the worship of [[Set]] in 1839 AEP, the [[factions
 ## Leadership & Members
 - [[Audun Yellow-Eyes]]: A logothete of the House of Sight who acted as a liaison with the party.
 - [[Keko the Lame]]: Logothete of the Drome in Narsileon.
+- Audun Yellow-Eyes is considered a candidate for the Drome post by Lady Alexia, though his appointment by Keko the Lame remains unconfirmed.
 
 ## Allies & Rivals
 - [[Cult of Set]] (historical enemies)

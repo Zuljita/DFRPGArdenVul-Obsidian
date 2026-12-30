@@ -25,6 +25,7 @@ A ubiquitous magic item for adventurers. The party possesses one.
 - A thief was observed using a Bag of Holding to transport a stolen rug. [[notes/Discord Summary 2026-W06.md|Discord Summary 2026-W06]]
 - Identified as a critical strategic asset for bulk loot extraction during prolonged delves. [[notes/Discord Summary 2025-W38.md|Discord Summary 2025-W38]]
 - Retained by the company for bulk transport rather than being sold. [[notes/Discord Summary 2025-W38.md|Discord Summary 2025-W38]]
+- A Scarab of Protection from Death Magic was recovered inside it during a recent delve. [[notes/Discord Summary 2025-W38.md|Discord Summary 2025-W38]]
 
 ## Sessions
 - [[sessions/Session 5 - Parleys and The Great Cavern.md|Session 5 - Parleys and The Great Cavern]]

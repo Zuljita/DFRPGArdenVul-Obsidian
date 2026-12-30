@@ -212,5 +212,7 @@ They plan to return the Ring of Jagri-Naz to Lady Alexia, then try using the Rud
 <!-- BEGIN AUTO NAV -->
 - Previous Session: [[sessions/Session 77 - The Forge of Zhorak.md|Session 77 - The Forge of Zhorak]]
 - Next Session: [[sessions/Session 79 - Kaliyani Murder Holes.md|Session 79 - Kaliyani Murder Holes]]
+- Previous Discord Summary: [[notes/Discord Summary 2026-W48.md|Discord Summary 2026-W48]]
+- Next Discord Summary: [[notes/Discord Summary 2026-W49.md|Discord Summary 2026-W49]]
 - Original Source: https://dfwhiterock.blogspot.com/2026/12/dfrpg-arden-vul-session-78-ring-of.html
 <!-- END AUTO NAV -->

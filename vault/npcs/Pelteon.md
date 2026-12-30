@@ -31,6 +31,8 @@ A young, vain mage and co-owner of the [[Arcane Practitioners' Club]]. She was f
 - Identified the Shortsword (Luck Blade Variant) as a fine and balanced weapon that assists in resisting spells, though it has no remaining "Wishes" to grant.
 - Noted that she found the variations between pairs of custom footwear difficult to distinguish. ([[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]])
 - Ioannes scheduled an appointment with her for a "milk date." ([[notes/Discord Summary 2025-W42.md|Discord Summary 2025-W42]])
+- Identified the *Cloak of the Bat*.
+- Ioannes found a pair of shoes for her at the shop of Leto in Archontos. [[sessions/Session 70 - Shopping in Archontos.md|Session 70 - Shopping in Archontos]]
 
 ## Sessions
 

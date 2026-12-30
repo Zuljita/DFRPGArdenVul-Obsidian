@@ -12,6 +12,7 @@ Subterranean fungal creatures inhabiting a bioluminescent cave ecosystem on the 
 - Inhabit a cave filled with giant fungi and other subterranean plant life, adjacent to a secret door the Foresters themselves were unaware of.
 - Speak their own language; communicate via Gift of Tongues.
 - Trade in mushrooms (e.g. cloud caps), though supplies are reduced because beastmen keep taking them. ([[sessions/Session 25 - Looking for the Back Door to the Forum of Set.md|Session 25]])
+- The lead forester expressed interest in trading cloud cap mushrooms for the party's wheelbarrow.
 
 ## Leadership & Members
 - Led or represented by a "lead forester" who negotiated with the party.

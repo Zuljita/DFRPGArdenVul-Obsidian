@@ -37,6 +37,7 @@ Though the Empire survived with smaller borders and spell use was eventually ope
 - Information about them is found in the [[Book of Priors]] and in old books in the [[Library of Mitra]].
 - Their leader, [[Priscus Pulcher]], is said to have resembled the statues known as "The Philosopher".
 - It is unclear whether Priscus Pulcher resembled "The Philosopher" or if the statue was modeled after him later in his life.
+- Research found in the Library of Thoth includes a book that advises funding a mission to find and destroy any surviving Sortian statues and eyes to prevent their use for evil.
 
 ## Discord Insights
 

@@ -21,6 +21,7 @@ Roger is a former employee of Kronos Kettle-Belly.
 - **[[npcs/Roger the Rapier.md|Roger the Rapier]]** — leader and mage
 - **[[npcs/Jenks.md|Jenks]]** — halfling member; skilled with a sling and capable of finding/disabling traps
 - The group consists of six members (as of Session 37).
+- **Lucrotus**, **Tressa**, **Adelrod**, and **Hixonius** — adventurers in the group (as of Session 69)
 
 ## Key Events
 
@@ -39,3 +40,4 @@ Met the Right for Riches company at the Glory of Weskenim to exchange intelligen
 - [[sessions/Session 39 - Diving for the Yellow Card.md|Session 39 - Diving for the Yellow Card]]
 - [[sessions/Session 41 - Theft and Counter-Theft.md|Session 41 - Theft and Counter-Theft]]
 - [[sessions/Session 45 - Purple Mist and the Drowned Canyon.md|Session 45 - Purple Mist and the Drowned Canyon]]
+- [[sessions/Session 47 - The No Mana Zone.md|Session 47 - The No Mana Zone]]

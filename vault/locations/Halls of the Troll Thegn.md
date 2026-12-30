@@ -32,6 +32,8 @@ An area within the [[Halls of Arden Vul]], ruled by the Varumani [[npcs/Varboka.
 - They are considered the most powerful faction in the Halls.
 - Renegade Varumani who operate outside the Thegn's authority have been encountered as hostiles (Session 52b/53).
 - They eventually became loyal Imperial subjects to Marius Tricotor.
+- An insignia of the II Legion (a sheep's head) was found on a cave floor under the stalls in the Varumani market.
+- They maintain the Varumani Vats near teleporter R-K.
 
 ## Maps
 - ![[attachments/discord/screenshots/1512666877011300444-image.png]] — A dungeon map showing the layout of the Court of the Troll Thegn.

@@ -24,6 +24,8 @@ The Inn of the Lost is an underground inn located on the Arena Level of the Hall
 - Bunkroom with shared beds.
 - Dining room with food and drink.
 - Common room (tends to be empty on Spectacle Days, when guests are at the Arena).
+- Mushroom-based snacks are available.
+- The dining room is a place where guests can tip the bard to play music.
 
 ## Location Notes
 - A large door is marked with a sign in Mithric ("House of Isocorax") before the passage turns toward the inn entrance.

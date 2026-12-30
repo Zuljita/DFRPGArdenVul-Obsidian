@@ -44,6 +44,9 @@ TBD
 - Lord Burdock holds Newcastle near Newmarket. [[notes/Discord Summary 2026-W35.md|Discord Summary 2026-W35]]
 - There is widespread speculation that Lord Burdock intends to invade Newmarket when the twenty-year peace treaty expires next year.
 - Pelteon has traveled to Newmarket via Wicktrimmer’s flying disk to procure supplies and books for the Arcane Practitioners' Club.
+- Newcastle is a tower within Newmarket that was seized by Lord Burdock's men years ago, though he does not control the town itself.
+- Wicktrimmer's factor also maintains branches in Gosterwick and Narsileon.
+- Lord Burdock rules Castleton and Castle Burdock (and surrounding lands). [[notes/Discord Summary 2026-W35.md|Discord Summary 2026-W35]]
 
 ## Discord Insights
 

@@ -19,6 +19,7 @@ A mostly intact, large square tower (40' square and 45' tall) located on the eas
 
 ## Residents
 - At least three recent corpses (two humans in scale armor, one halfling in leather armor).
+- Bodies have been found on the roof.
 
 ## Notes
 - Has huge bronze double doors that appear magical and have keyholes, but the party decided not to interact with them due to potential traps.

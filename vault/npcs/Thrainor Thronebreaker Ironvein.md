@@ -32,6 +32,9 @@ He was also hired by the group for a mission to the Great Cavern in Session 11, 
 - Uses a meteoric axe to cut through things.
 - Can facilitate quick exits using well-timed Intimidate checks.
 - Noted for high proficiency in the Prospecting skill. [[notes/Discord Summary 2025-W48.md|Discord Summary 2025-W48]]
+- Received *Blur* (Level 4) from Vael [[notes/Discord Summary 2026-W07.md|Discord Summary 2026-W07]]
+- Achieved a campaign-first 4th class piece (Finesse Warrior) [[notes/Discord Summary 2026-W21.md|Discord Summary 2026-W21]].
+- Reached 261 CP, learning *Purify Water-10* and *Create Water-10* [[notes/Discord Summary 2026-W22.md|Discord Summary 2026-W22]]
 
 ## Actions in Sessions 42a–42b
 
@@ -57,6 +60,8 @@ He was also hired by the group for a mission to the Great Cavern in Session 11, 
 - [[sessions/Session 42a - Neferet.md|Session 42a - Neferet]]
 - [[sessions/Session 42b - Neferet and the Wraiths.md|Session 42b - Neferet and the Wraiths]]
 - [[sessions/Session 39 - Diving for the Yellow Card.md|Session 39 - Diving for the Yellow Card]]
+- [[sessions/Session 54 - The Tomb of Marius.md|Session 54 - The Tomb of Marius]]
+- [[sessions/Session 55 - Varboka the Varumani Thegn.md|Session 55 - Varboka the Varumani Thegn]]
 
 ## Earlier Appearances
 - [[sessions/Session 11 - The Great Cavern Redux.md|Session 11 - The Great Cavern Redux]]
@@ -65,6 +70,8 @@ He was also hired by the group for a mission to the Great Cavern in Session 11, 
 
 ## Notable Traits
 Works alongside the party and other delvers in the Great Cavern region. Noted for brute strength and practical problem-solving when faced with traps, doors, and heavy obstacles.
+- Specialized in demolition and heavy axes [[notes/Discord Summary 2025-W19.md|Discord Summary 2025-W19]].
+- Utilized for tasks requiring heavy lifting or the destruction of obstacles like obelisks [[notes/Discord Summary 2026-W03.md|Discord Summary 2026-W03]]
 
 ## Character Sheets
 - ![[attachments/discord/character-sheets/1370886719360073788-Thronebreaker_152-2.png]] — A screenshot of the character sheet for Thronebreaker.

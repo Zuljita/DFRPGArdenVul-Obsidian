@@ -69,6 +69,12 @@ In [[sessions/Session 40 - Taking Command.md|Session 40]], Vael found the **Comm
 - The iris doors possess a safety mechanism: if an object or living being is placed within the door's path, the door will cease its closing motion to prevent injury.
 - The structure is situated on a low island within the river; vertical tunneling beneath it is known to cause immediate flooding.
 - A mapping expedition has targeted specific teleporter pads within the network, including R-J, R-L, R-M, R-N, and R-O. [[notes/Discord Summary 2026-W40.md|Discord Summary 2026-W40]]
+- The northern marble-floored sector maintains a stable temperature, whereas the southern granite-floored sector fluctuates with the outdoor climate; the stone door separating these sectors is lockable via magic or physical key.
+- The exit via the stairs is obstructed by a thick stone cap that requires *Shape Earth* or heavy mining to breach.
+- The facility lacks a privy and relies on Akla-Chah’s machine for food and drink.
+- Contains a book titled *Thirty Uses for Arcanum* (unread).
+- **Library Books**: Includes *Notes on the Rudishva Spirits*, two Rudishva language primers, *On the Wars*, *Practical Animal Magic*, *Rudishva Devices*, and texts on Arcanum and gems.
+- **Teleporter Pads**: Includes R-B (to the Cloister) and R-D (to the Hub).
 
 ## Teleporter Route (Discovered Session 45)
 A Rudishva command chamber south-east of the Beacon area contains four teleporters:
